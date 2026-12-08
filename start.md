@@ -61,7 +61,7 @@ Para voltar a ficar só no seu computador: rode o **stop** e depois o **start** 
 
 > **Cuidado:** no modo rede, **qualquer pessoa no mesmo Wi-Fi** pode abrir e **alterar** seus presets (não tem senha). Em casa, tudo bem. Em rede pública ou de visitantes (igreja, café, hotel), use o start normal. Se algo for alterado sem querer, as cópias ficam em `presets/historico/`.
 
-> Copiou a pasta do Windows para o Ubuntu (ou o contrário)? Apague a pasta `app/node_modules` antes do primeiro start no outro sistema: ela é reinstalada sozinha, do jeito certo para aquele sistema.
+> Copiou a pasta do Windows para o Ubuntu (ou o contrário)? Não precisa fazer nada: o start percebe e reinstala a pasta `app/node_modules` do jeito certo para aquele sistema.
 
 ## Bom saber
 

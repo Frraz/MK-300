@@ -61,11 +61,23 @@ if (await respondendo()) {
 const antigo = lerPid();
 if (antigo && !vivo(antigo)) { fs.rmSync(PID, { force: true }); fs.rmSync(MODO, { force: true }); }
 
-if (!fs.existsSync(path.join(APP, 'node_modules', 'vite'))) {
-  console.log('Primeira vez: instalando as dependências (precisa de internet, leva 1–2 minutos)…');
+// node_modules é por sistema: uma pasta copiada do Windows não roda no Linux (e vice-versa).
+const MODULOS = path.join(APP, 'node_modules');
+const MARCA = path.join(MODULOS, '.mk300-plataforma');
+const plataforma = `${process.platform}-${process.arch}`;
+const marcaAtual = fs.existsSync(MARCA) ? fs.readFileSync(MARCA, 'utf8').trim() : null;
+const temVite = fs.existsSync(path.join(MODULOS, 'vite'));
+if (!temVite || (marcaAtual && marcaAtual !== plataforma)) {
+  if (temVite) {
+    console.log(`As dependências foram instaladas em outro sistema (${marcaAtual}). Reinstalando para ${plataforma}…`);
+    fs.rmSync(MODULOS, { recursive: true, force: true });
+  } else {
+    console.log('Primeira vez: instalando as dependências (precisa de internet, leva 1–2 minutos)…');
+  }
   const r = spawnSync('npm', ['install', '--no-audit', '--no-fund'], { cwd: APP, stdio: 'inherit', shell: true });
   if (r.status !== 0) { console.error('A instalação falhou. Veja a mensagem acima.'); process.exit(1); }
 }
+if (marcaAtual !== plataforma) fs.writeFileSync(MARCA, plataforma + '\n');
 
 if (rede) liberarFirewallWindows();
 

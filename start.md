@@ -76,3 +76,5 @@ Para voltar a ficar só no seu computador: rode o **stop** e depois o **start** 
 - Editou um `.md` do guia? O app mostra a mudança na hora, sem reiniciar.
 - Atalhos: **Ctrl+K** (ou `/`) busca presets, modelos e capítulos; no editor, **Ctrl+S** salva e **Ctrl+Z** desfaz.
 - Deu problema? O registro fica em `app/.mk300.log`.
+- `app/node_modules` é de cada computador (Windows e Ubuntu têm binários diferentes) e não vai para o git. Se você copiar a pasta de um sistema para o outro, o start percebe e reinstala as dependências sozinho.
+- Ficam só no computador, fora do GitHub: `Downloads/` (apps M-EFCS e M-UPGRADE), `Prints/` e `temp/` (veja `.gitignore`).

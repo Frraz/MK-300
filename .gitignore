@@ -1,0 +1,13 @@
+# Apps e firmware baixados do site da M-VAVE (ficam só nos PCs)
+Downloads/
+# Rascunhos e capturas de tela locais
+temp/
+Prints/
+# Node / build
+node_modules/
+dist/
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

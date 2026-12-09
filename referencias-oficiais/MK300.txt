@@ -1,0 +1,295 @@
+--------MK300 2026 11 23 V76--------------
+
+CN：
+功能
+更新踩钉指示灯。面对面板，踩钉灯环分为正上、左下和右下三段，呈正三角排列。在演奏页，灯位和颜色提示踩钉的短按功能。
+模块开关只亮上方灯段，颜色对应模块，开关前后同色。单独控制 AMP 时亮蓝色，控制多个模块时亮灰色。
+带状态的功能用左下灯段表示功能，上方灯段表示状态。例如，鼓机的左下灯段亮橙色，上方灯段在播放时亮绿色、停止时亮深灰色。
+界面入口的左下和右下两段灯亮同一种颜色。例如，鼓机页入口亮橙色。
+更新 Preset List（预设列表） 界面。默认同时短按 FS2 + CtrlA 打开或退出列表。同屏显示四个音色的名称、编号和颜色，A、B、C、D 依次对应 FS1、FS2、CtrlA、CtrlB。普通预设和快照各自分组浏览。
+在列表中，同时短按 FS1 + FS2 浏览上一组，CtrlA + CtrlB 浏览下一组。浏览其他组时，屏幕显示 PENDING，四个踩钉的灯环同步闪蓝光，仍可用当前音色演奏。踩下目标音色对应的踩钉后才会切换，选中踩钉的整圈灯环亮起该音色的颜色。
+改进固件恢复模式，现在可在主程序启动前进入。关机后按住 CtrlA + CtrlB 开机，看到屏幕显示 RECOVERY 后松开。
+优化
+优化延迟（DLY）和混响（REV）的处理性能，修复高负载下效果声可能持续静音的问题。
+在上位机修改当前预设的名称或颜色时，设备的演奏页会同步更新。
+AMP / DS 中的 AM5 模型改用红色图标，便于与 NAM 模型区分。
+修正全局 EQ 的频响曲线，使曲线与屏幕上的 ±20 dB 刻度一致。
+BUG修复
+修复重新进入 FX → Whammy 时，Oct1 / Oct2 模式误显示 Mix 的问题。Mix 仅在 MBody 模式下显示。
+修复加载 DLY → Pattern（单声道延迟）时，设备可能卡死的问题。
+修复从上位机恢复出厂全局设置后，屏幕已显示 001、实际仍是原音色的问题。现在会载入 001 号预设，调音器的基准音高、旁通音量和鼓机节奏也会同步恢复默认。点击上位机的「刷新」即可查看恢复结果。
+修复切换到快照后，短按 PARA 有时无法翻到 EQ、鼓机和踏板设置页的问题。
+杂项
+从 Ver 075 升级前，请备份音色和全局设置。升级后，系统BLE可能需要重新配对。
+
+EN：
+Features
+Updated footswitch indicator LEDs. Facing the panel, the footswitch LED ring is divided into three segments — top, bottom-left, and bottom-right — arranged in an equilateral triangle. On the Play page, the LED position and color indicate the short-press function of each footswitch.
+Module on/off lights only the top segment, with the color matching the module; the color stays the same whether the module is on or off. When controlling AMP alone, it lights blue; when controlling multiple modules, it lights gray.
+Functions with status use the bottom-left segment for the function and the top segment for the status. For example, the drum machine's bottom-left segment lights orange, while the top segment lights green when playing and dark gray when stopped.
+Interface entry points light both the bottom-left and bottom-right segments in the same color. For example, the drum machine page entry lights orange.
+Updated the Preset List interface. By default, short-press FS2 + CtrlA simultaneously to open or exit the list. Four presets are displayed on screen at once — name, number, and color — with A, B, C, D corresponding to FS1, FS2, CtrlA, and CtrlB respectively. Regular presets and snapshots are browsed in separate groups.
+Within the list, short-press FS1 + FS2 simultaneously to browse the previous group, and CtrlA + CtrlB to browse the next group. When browsing other groups, the screen shows PENDING and all four footswitch LED rings flash blue in sync — you can still play with the current tone. The preset only switches once you press the footswitch corresponding to the target preset, at which point the full LED ring of the selected footswitch lights up in that preset's color.
+Improved firmware recovery mode — it can now be entered before the main program starts. Power off, then hold CtrlA + CtrlB while powering on; release once the screen displays RECOVERY.
+Improvements
+Optimized delay (DLY) and reverb (REV) processing performance, fixing the issue where the effect signal could stay muted under high load.
+When modifying the current preset name or color from the editor software, the device's Play page now updates synchronously.
+The AM5 model in AMP / DS now uses a red icon to make it easier to distinguish from NAM models.
+Corrected the global EQ frequency response curve so it aligns with the ±20 dB scale on screen.
+Bug Fixes
+Fixed an issue where re-entering FX → Whammy incorrectly showed Mix for Oct1 / Oct2 modes. Mix is only displayed in MBody mode.
+Fixed an issue where the device could freeze when loading DLY → Pattern (mono delay).
+Fixed an issue where after restoring factory global settings from the editor software, the screen showed 001 but the actual tone remained unchanged. Preset 001 is now properly loaded, and the tuner reference pitch, bypass volume, and drum machine pattern are also restored to defaults. Click "Refresh" in the editor software to see the restoration results.
+Fixed an issue where after switching to a snapshot, short-pressing PARA sometimes could not navigate to EQ, drum machine, and pedal settings pages.
+Miscellaneous
+Before upgrading from Ver 075, please back up your presets and global settings. After upgrading, system BLE may need to be re-paired.
+
+
+
+
+
+
+
+
+--------MK300 2026 10 12 V75--------------
+CN：
+1、尾音控制：
+ 延迟、混响可独立设置尾音溢出
+ 支持关闭 / 自动 / 强制同步三种模式
+2、新增全局 TAP 功能：在 GLOB → Global BPM 界面下，可通过连续点按 FS4 设置全局 BPM。
+3、新增 MIDI Clock 接收同步：可接收外部 MIDI 时钟，更新全局 BPM。
+开启 Global Sync 后，启用节拍同步的效果及鼓机跟随全局 BPM；关闭后，预设继续使用自身的速度设置。
+4、噪声门效果 AI Gate、AI Gate MS、Hard Gate、Soft Gate、Pro Gate 新增 Detect 参数，可选择用于判断开关门的信号来源。
+5、优化噪声门的开启、释放及门限附近响应，调整 Soft Gate 的衰减曲线与 Pro Gate 的时间参数范围。
+6、优化延迟、混响的处理效率，降低立体声混响、Spring 混响及模型运行缓冲的内存占用。
+7、AMP 及 DS 模型的 Reso 参数默认值由 50 调整为 0。
+
+EN：
+1. Tail Control：
+Delay and reverb tails can be independently configured to spill over.
+Three modes supported: Off / Auto / Force Sync.
+2. Global TAP function added: In the GLOB → Global BPM screen, tap FS4 repeatedly to set the global BPM.
+3. MIDI Clock receive sync added: The unit can now receive external MIDI Clock to update the global BPM. With Global Sync enabled, tempo-synced effects and the drum machine follow the global BPM; with it disabled, presets continue to use their own tempo settings.
+4. Noise gate effects — AI Gate, AI Gate MS, Hard Gate, Soft Gate, and Pro Gate — now include a Detect parameter for selecting the signal source used to trigger gate open/close.
+5. Improved the attack, release, and threshold response of the noise gates; adjusted the decay curve of Soft Gate and the time parameter ranges of Pro Gate.
+6. Optimized delay and reverb processing efficiency, reducing the memory footprint of stereo reverb, Spring reverb, and model processing buffers.
+7. The default value of the Reso parameter in AMP and DS models has been changed from 50 to 0.
+
+
+
+
+
+
+--------MK300 2026 09 28 V74--------------
+
+CN：
+1、功能
+调整 Looper 模式下的脚踏功能：短按 FS1 / FS2 可切换至上一个 / 下一个预设，长按保留原有鼓机和 Looper 操作。
+2、优化
+优化踏板 / 旋钮（Knob）控制响应：慢速调节更加平滑，减少参数跳变与抖动，更容易准确到达参数范围的两端。
+优化 AMP / DS 模型列表：增加模型类型提示，改善长名称的显示与滚动效果。
+优化输入电平表：显示经过 Input Gain 调节后的输入电平，方便观察增益调整后的电平与过载情况。
+3、BUG修复
+修复导入快照并覆盖当前快照时，名称、颜色、效果链、参数及控制映射未及时刷新的问题。
+修复效果界面刷新时可能覆盖刚修改的参数的问题。
+修复连续接收大量 MIDI PC / CC 指令时可能导致设备运行异常的问题，提升高频 MIDI 控制的稳定性。
+修复 BLE 连接状态指示：连接成功后，蓝牙指示灯保持常亮，便于确认连接状态。
+修复提示弹窗可能被其他界面遮挡的问题，确保弹窗显示在最上层。
+
+EN：
+1、Features
+Adjusted footswitch behavior in Looper mode: A short press on FS1 / FS2 now switches to the previous / next preset, while long-press retains the original drum machine and Looper operations.
+2、Improvements
+Improved pedal / knob response: Slow adjustments are now smoother, with fewer parameter jumps and jitter, making it easier to reach the extremes of a parameter range accurately.
+Improved AMP / DS model list: Added model-type labels, and improved the display and scrolling of long names.
+Improved input level meter: Now displays the input level after Input Gain adjustment, making it easier to observe the resulting level and check for clipping.
+3、Bug Fixes
+Fixed an issue where the name, color, effect chain, parameters, and control mappings did not refresh in time when importing a snapshot and overwriting the current one.
+Fixed an issue where refreshing the effect screen could overwrite parameters that had just been modified.
+Fixed an issue where receiving a large burst of MIDI PC / CC messages could cause abnormal behavior; improved stability under high-frequency MIDI control.
+Fixed the BLE connection status indicator: after a successful connection, the Bluetooth LED stays solid on, making the connection state easier to confirm.
+Fixed an issue where pop-up dialogs could be covered by other screens; dialogs are now always displayed on top.
+
+
+
+
+
+--------MK300 2026 09 07 V73--------------
+
+CN：
+1、新增对NAM A2模型的原生支持
+2、DS模块新加入的12个正向白盒模型
+3、新增输入增益 (Input Gain)功能
+4、新增USB Rec Level模式
+5、新增可配置的组合键 (Comb Key)功能
+注意：此次更新会会重置glob设置
+
+EN：
+1.Added Native support for NAM A2 models
+
+2.Added 12 new positive white-box models to the DS module
+
+3.Added Input Gain feature
+
+4.Added USB Rec Level mode
+
+5.Added configurable Combination Key (Comb Key) function
+
+Note: This update will reset all global settings.
+
+
+
+
+--------MK300 2026 05 07 V72--------------
+CN：修复了一些BUG
+
+EN：Fixed some bugs
+
+--------MK300 2026 04 24 V71--------------
+CN：
+1、新增Whammy（音高推杆效果器）
+2、Octave / Pitch Pro 算法升级，音质改善
+3、新增Global BPM
+可以在Glob界面中找到
+4、新增部分新的MIDI控制功能
+
+
+EN：
+1. Added Whammy (Pitch Pusher Effect Tool)
+2. Octave/Pitch Pro algorithm upgrade, sound quality improvement
+3. Add Global BPM
+You can find it in the Glob interface
+4、Added some new MIDI control functions
+
+
+
+
+
+---------MK300_2025_10 15 V67------------
+
+CN：
+1、修复了 am4 reso/pres/bright调节失灵问题   
+如要保持无音色变化 请将am4三个参数调节为 reso 0  pres 50   bright 100
+2、模块FX新增效果Pitch shifter
+3、优化了pitch效果，取值范围从1 ~ 24，-24 ~ 1，修改为0 ~24 ， -24 ~ 0.
+
+
+EN：
+1. Fixed the issue of am4 reso/pres/bright adjustment failure. 
+To maintain no tone changes, please adjust the three parameters of am4 to resco 0 pres 50 brightness 100
+2. Module FX adds new effect Pitch shifter
+3.Optimized the pitch effect, with values ranging from 1~24, -24~1, modified to 0~24, -24~0
+
+
+
+---------MK300_2025_10 14 V65------------
+CN：
+1、优化了电量显示
+2、优化了EFCS软件上对预设的保存功能
+
+EN：
+1. Optimized battery display
+2. Optimized the preset save function on EFCS software
+
+
+
+---------MK300_2025_09 18 V64------------
+
+CN：
+1、AMP、DS、CAB在成功试听后,不再覆盖效果列表的第一项，而是会新增一个 PC AMP(PC DS或PC CAB) 的选项，而原有的效果列表及顺序将保持不变。这意味着在试听完成后，你可以在设备上灵活选择本地或者试听导入的采样文件。
+
+2、对于AMP、DS、CAB模块，快照模式下会新增一个额外的选项Snap Shot，可以灵活选择本地或者快照文件中的采样文件。
+
+3、移除快照模式下独立的踏板参数。现在系统将会统一使用普通模式的踏板参数，这意味着进入快照模式后，不再需要额外校正踏板。
+
+EN：
+
+1. After successful trial listening, AMP, DS, and CAB will no longer overwrite the first item in the effects list, but will add an option for PC AMP (PC DS or PC CAB), while the original effects list and order will remain unchanged. This means that after the trial listening is completed, you can flexibly choose between local or imported sampling files on the device.
+
+2. For AMP, DS, and CAB modules, an additional option called Snap Shot will be added in snapshot mode, allowing for flexible selection of sampling files from local or snapshot files.
+
+3. Remove independent pedal parameters in snapshot mode. Now the system will uniformly use the pedal parameters in normal mode, which means that after entering snapshot mode, there is no need to calibrate the pedal separately.
+
+
+
+
+
+
+---------MK300_2025_09 05 V63------------
+CN：
+1、新增Delay和MOD的一些立体声效果
+2、新增快照（MK300SnapShot）是包含包含了鼓机、Looper、全局EQ等全局参数的完整预设。并随时调用，每一个快照相当于音色存档点。可以在社区中进行下载然后在更新后的efcs中导入
+3、新增对AM4模型的支持
+4、模块新增三个参数：
+Reso    调节低频响应
+Pres    调节临场度
+Bright  调节亮度
+具体操作请参照视频，注意：第一次保存的时候需要储存和新增的数据会较多，所以会停留在保存在那几秒钟，这个时候不要进行其他操作。
+
+EN：
+
+1. Add some stereo effects for Delay and MOD
+
+2. The newly added snapshot (MK300SnapShot) includes drum machines Looper、 Complete preset of global parameters such as global EQ. And it can be called at any time, each snapshot is equivalent to a tone save point. You can download it in the community and import it in the updated efcs
+
+3. Added support for AM4 model
+
+4. Three new parameters have been added to the module:
+
+Reso     Regulates low-frequency response
+
+Pres      Adjusts the presence
+
+Bright   Adjusts brightness
+
+Please refer to the video for specific instructions. Note that when saving for the first time, there will be a lot of data to be stored and added, so it will only be saved for a few seconds. Do not perform any other operations at this time.
+
+
+
+
+---------MK300_2025_07 14 V61------------
+CN：
+1、USB audio 增加了一个听湿录干的功能(Dry)
+2、新增USB录音音量控制(USB Rec Vol)，可以根据你的需求调节电脑和手机OTG内录的音量
+3、去除 pedal2 的前面两个参数
+4、USB设备描述修改:Sinco-audio >> USB-audio  
+                                Sinco-Midi >> USB-Midi
+5、修复了一些bug
+
+EN：
+1. USB audio has added a function for listening to humidity and recording dryness (Dry)
+2. Added USB recording volume control (USB Rec Vol), which can adjust the volume of OTG recording on your computer and phone according to your needs
+3. Remove the first two parameters of pedal2
+4. USB device description modified: Sinco audio>>USB audio
+Sinco-Midi >> USB-Midi
+5. Fixed some bugs
+
+
+----------MK300_2025_06 06 V60------------
+
+Module GATE adds AI Ms Gate effect
+
+Optimization of noise reduction module: Modifications have been made to address the issues of missing sound heads and occasional noise failures.
+
+
+
+
+
+----------MK300_2025_05_22 V59------------
+
+1. Newly added box head box for testing and repair during startup. It takes 3 minutes to complete the first update and start up. If there are any problems, we will start repairing them.
+2. The efcs software supports simultaneous listening of AMP, IR, and DS modules
+3. Two new options have been added to the other option in the glob interface, allowing for the setting of left and right channel reversals
+4. Looper and reverb modules have added stereo effects.
+5. Optimized noise reduction. Optimized the impact of Public frequency noise on the product
+
+
+
+----------MK300_2025_04_11 V56------------
+
+1、Fixed some bugs
+2、Support the use of EFCS software for both PC and APP versions
+
+
+
+

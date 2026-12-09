@@ -1,0 +1,39 @@
+{
+  "name": "mk300-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "App local da M-VAVE MK-300: presets, editor, base de dados V076 e guia",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "stop": "node scripts/stop.mjs",
+    "dev": "vite",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "telas": "node scripts/telas.mjs",
+    "fichas": "node scripts/gerar-fichas.mjs",
+    "teste:interface": "node scripts/teste-interface.mjs",
+    "teste:pedaleira": "node scripts/teste-pedaleira.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.18.7",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.65.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

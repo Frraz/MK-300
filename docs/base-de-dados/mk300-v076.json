@@ -1,0 +1,6694 @@
+{
+ "firmware": "V076",
+ "data": "2026-12-07",
+ "legendaStatus": {
+  "tela": "visto nos prints do app MK300 v76 (07/12/2026)",
+  "aparelho": "conferido pelo usuário na pedaleira V076 (06/12/2026)",
+  "oficial": "documento oficial M-VAVE, ainda não visto na tela da V076",
+  "duvida": "incerto: conferir na tela antes de usar"
+ },
+ "ordemCadeia": [
+  "WAH",
+  "FX",
+  "GATE",
+  "DS",
+  "AMP",
+  "CAB",
+  "EQ",
+  "MOD",
+  "REV",
+  "DLY",
+  "VOL"
+ ],
+ "porPreset": [
+  {
+   "nome": "Preset Vol",
+   "faixa": "0–100",
+   "status": "tela"
+  },
+  {
+   "nome": "Pan",
+   "faixa": "L…C…R",
+   "status": "tela"
+  },
+  {
+   "nome": "BPM",
+   "faixa": "número, com TAP",
+   "status": "tela"
+  }
+ ],
+ "modulos": {
+  "WAH": {
+   "status": "tela",
+   "nota": "",
+   "modelos": [
+    {
+     "tela": "X-Wah",
+     "nome": "X-Wah",
+     "params": [
+      "Value",
+      "Gain",
+      "Level"
+     ],
+     "ps": "tela",
+     "padrao": "Value 50 · Gain 50 · Level 50",
+     "ordem": 1
+    },
+    {
+     "tela": "Funk-Wah",
+     "nome": "Funk-Wah",
+     "params": [
+      "Value",
+      "Gain",
+      "Level"
+     ],
+     "ps": "oficial",
+     "ordem": 2
+    },
+    {
+     "tela": "Slide-Wah",
+     "nome": "Slide-Wah",
+     "params": [
+      "Value",
+      "Gain",
+      "Level"
+     ],
+     "ps": "oficial",
+     "ordem": 3
+    },
+    {
+     "tela": "Cry-Wah",
+     "nome": "Cry-Wah",
+     "params": [
+      "Value",
+      "Gain",
+      "Level"
+     ],
+     "ps": "oficial",
+     "ordem": 4
+    },
+    {
+     "tela": "Wah-Wah",
+     "nome": "Wah-Wah",
+     "params": [
+      "Speed",
+      "Q",
+      "Mix",
+      "Width",
+      "Level",
+      "Sync"
+     ],
+     "ps": "oficial",
+     "nota": "auto-wah",
+     "ordem": 5
+    },
+    {
+     "tela": "Sense-Wah",
+     "nome": "Sense-Wah",
+     "params": [
+      "Sense",
+      "Attack",
+      "Q",
+      "fPeak",
+      "Mix",
+      "Width",
+      "Level"
+     ],
+     "ps": "oficial",
+     "nota": "touch wah / envelope",
+     "ordem": 6
+    }
+   ],
+   "contagem": 6
+  },
+  "FX": {
+   "status": "tela",
+   "nota": "",
+   "modelos": [
+    {
+     "tela": "Wah-Wah",
+     "nome": "Wah-Wah",
+     "params": [
+      "Speed",
+      "Q",
+      "Mix",
+      "Width",
+      "Level",
+      "Sync"
+     ],
+     "ps": "oficial",
+     "ordem": 1
+    },
+    {
+     "tela": "Lofi",
+     "nome": "Lofi",
+     "params": [
+      "Bit",
+      "filter",
+      "Level"
+     ],
+     "ps": "oficial",
+     "ordem": 2
+    },
+    {
+     "tela": "Sense-Wah",
+     "nome": "Sense-Wah",
+     "params": [
+      "Sense",
+      "Attack",
+      "Q",
+      "fPeak",
+      "Mix",
+      "Width",
+      "Level"
+     ],
+     "ps": "oficial",
+     "ordem": 3
+    },
+    {
+     "tela": "Boost",
+     "nome": "Boost",
+     "params": [
+      "Gain",
+      "Level"
+     ],
+     "ps": "oficial",
+     "ordem": 4
+    },
+    {
+     "tela": "A Boost",
+     "nome": "A Boost",
+     "params": [
+      "Gain",
+      "Bass",
+      "Mid",
+      "Treble",
+      "Level"
+     ],
+     "ps": "oficial",
+     "nota": "ênfase nos agudos",
+     "ordem": 5
+    },
+    {
+     "tela": "E Boost",
+     "nome": "E Boost",
+     "params": [
+      "Gain",
+      "Bass",
+      "Mid",
+      "Treble",
+      "Level"
+     ],
+     "ps": "oficial",
+     "nota": "ênfase nos médios",
+     "ordem": 6
+    },
+    {
+     "tela": "B Boost",
+     "nome": "B Boost",
+     "params": [
+      "Gain",
+      "Bass",
+      "Mid",
+      "Treble",
+      "Level"
+     ],
+     "ps": "oficial",
+     "nota": "ênfase nos graves",
+     "ordem": 7
+    },
+    {
+     "tela": "Boost ED",
+     "nome": "Boost ED",
+     "params": [
+      "Gain",
+      "Grit",
+      "Level"
+     ],
+     "ps": "oficial",
+     "ordem": 8
+    },
+    {
+     "tela": "Compress",
+     "nome": "Compress",
+     "params": [
+      "Sustain",
+      "Attack",
+      "Level",
+      "Blend"
+     ],
+     "ps": "tela",
+     "padrao": "exemplo na tela: Sustain 27 · Attack 56 · Level 55 · Blend 100",
+     "nota": "O PDF antigo chamava Level de \"Wet Level\"; a tela da V076 mostra Level.",
+     "ordem": 9
+    },
+    {
+     "tela": "Compress Pro",
+     "nome": "Compress Pro",
+     "params": [
+      "Ratio",
+      "Gain",
+      "Knee",
+      "Thd",
+      "Attack",
+      "Level",
+      "Blend"
+     ],
+     "ps": "duvida",
+     "nota": "PDF: \"Wet Level\". Pelo Compress, a tela deve mostrar \"Level\". Confirmar.",
+     "ordem": 10
+    },
+    {
+     "tela": "F Compress",
+     "nome": "F Compress",
+     "params": [
+      "Ratio",
+      "Gain",
+      "Knee",
+      "Thd",
+      "Attack",
+      "Tone",
+      "Level",
+      "Blend"
+     ],
+     "ps": "duvida",
+     "nota": "PDF: \"Wet Level\". Confirmar o nome na tela.",
+     "ordem": 11
+    },
+    {
+     "tela": "Pitch",
+     "nome": "Pitch",
+     "params": [
+      "High Pitch",
+      "Low Pitch",
+      "High Level",
+      "Low Level",
+      "Dry Level"
+     ],
+     "ps": "oficial",
+     "nota": "harmonizador de 2 vozes",
+     "ordem": 12
+    },
+    {
+     "tela": "Octave",
+     "nome": "Octave",
+     "params": [
+      "High Level",
+      "Low Level",
+      "Dry Level"
+     ],
+     "ps": "oficial",
+     "ordem": 13
+    },
+    {
+     "tela": "Ring",
+     "nome": "Ring",
+     "params": [
+      "Freq",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "ordem": 14
+    },
+    {
+     "tela": "Pitch shifter",
+     "nome": "Pitch shifter",
+     "params": [
+      "Semi"
+     ],
+     "ps": "oficial",
+     "faixas": {
+      "Semi": "−24 a +24 semitons"
+     },
+     "nota": "V067. Para transpor (ex.: Drop D → Drop B = Semi −3).",
+     "ordem": 15
+    },
+    {
+     "tela": "Whammy",
+     "nome": "Whammy",
+     "params": [
+      "Mode",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "nota": "V071. Mode Oct1 / Oct2 / MBody; Mix só aparece em MBody (nota V076). Posição do pedal via Pedal 1 B.",
+     "ordem": 16
+    }
+   ],
+   "contagem": 16
+  },
+  "GATE": {
+   "status": "tela",
+   "nota": "São 8 modelos. NÃO existe \"AI Ms Gate Gen2\" (não aparece no app, no editor nem nas notas oficiais). Detect (V075): Input ou PreGate.",
+   "modelos": [
+    {
+     "tela": "AI Gate",
+     "nome": "AI Gate",
+     "params": [
+      "Gate",
+      "Bias",
+      "Detect"
+     ],
+     "ps": "tela",
+     "padrao": "Gate 50 · Bias 0 · Detect Input",
+     "ordem": 1
+    },
+    {
+     "tela": "Soft Gate",
+     "nome": "Soft Gate",
+     "params": [
+      "Thd",
+      "Detect"
+     ],
+     "ps": "oficial",
+     "ordem": 2
+    },
+    {
+     "tela": "Hard Gate",
+     "nome": "Hard Gate",
+     "params": [
+      "Thd",
+      "Detect"
+     ],
+     "ps": "oficial",
+     "ordem": 3
+    },
+    {
+     "tela": "Pro Gate",
+     "nome": "Pro Gate",
+     "params": [
+      "Att",
+      "Rel",
+      "Thd",
+      "Kw",
+      "Ratio",
+      "Detect"
+     ],
+     "ps": "oficial",
+     "nota": "V075 mudou a faixa dos tempos (Att/Rel).",
+     "ordem": 4
+    },
+    {
+     "tela": "Compress",
+     "nome": "Compress",
+     "params": [
+      "Sustain",
+      "Attack",
+      "Level",
+      "Blend"
+     ],
+     "ps": "tela",
+     "nota": "igual ao Compress do FX",
+     "ordem": 5
+    },
+    {
+     "tela": "Compress Pro",
+     "nome": "Compress Pro",
+     "params": [
+      "Ratio",
+      "Gain",
+      "Knee",
+      "Thd",
+      "Attack",
+      "Level",
+      "Blend"
+     ],
+     "ps": "duvida",
+     "nota": "igual ao do FX",
+     "ordem": 6
+    },
+    {
+     "tela": "F Compress",
+     "nome": "F Compress",
+     "params": [
+      "Ratio",
+      "Gain",
+      "Knee",
+      "Thd",
+      "Attack",
+      "Tone",
+      "Level",
+      "Blend"
+     ],
+     "ps": "duvida",
+     "nota": "igual ao do FX",
+     "ordem": 7
+    },
+    {
+     "tela": "AI Ms Gate",
+     "nome": "AI Ms Gate",
+     "params": [
+      "Gate",
+      "Bias",
+      "Detect"
+     ],
+     "ps": "oficial",
+     "nota": "V060; nas notas aparece também como \"AI Gate MS\".",
+     "ordem": 8
+    }
+   ],
+   "contagem": 8
+  },
+  "DS": {
+   "status": "tela",
+   "nota": "Na lista, os 12 MW vêm PRIMEIRO (sem número), depois as 40 capturas numeradas 1–40. Total 52. Capturas importadas pelo editor aparecem como item extra (\"PC DS\").",
+   "modelos": [
+    {
+     "tela": "MW-808",
+     "tipo": "MW",
+     "nome": "MW-808",
+     "base": "Ibanez TS808",
+     "params": [
+      "Gain",
+      "Tone",
+      "Level"
+     ],
+     "ps": "oficial",
+     "padrao": "Gain 0 · Tone 50 · Level 100",
+     "ordem": 1
+    },
+    {
+     "tela": "MW-GOLD",
+     "tipo": "MW",
+     "nome": "MW-GOLD",
+     "base": "Klon Centaur",
+     "params": [
+      "Gain",
+      "Tone",
+      "Level"
+     ],
+     "ps": "oficial",
+     "padrao": "Gain 50 · Tone 50 · Level 70",
+     "ordem": 2
+    },
+    {
+     "tela": "MW-OCD",
+     "tipo": "MW",
+     "nome": "MW-OCD",
+     "base": "Fulltone OCD",
+     "params": [
+      "Gain",
+      "Tone",
+      "Type",
+      "Mode",
+      "Level"
+     ],
+     "ps": "oficial",
+     "padrao": "Gain 50 · Tone 50 · Type LP (LP/HP) · Mode 1 (1–2) · Level 70",
+     "ordem": 3
+    },
+    {
+     "tela": "MW-SD1",
+     "tipo": "MW",
+     "nome": "MW-SD1",
+     "base": "BOSS SD-1",
+     "params": [
+      "Gain",
+      "Tone",
+      "Level"
+     ],
+     "ps": "oficial",
+     "padrao": "Gain 50 · Tone 50 · Level 70",
+     "ordem": 4
+    },
+    {
+     "tela": "MW-DS1",
+     "tipo": "MW",
+     "nome": "MW-DS1",
+     "base": "BOSS DS-1",
+     "params": [
+      "Gain",
+      "Tone",
+      "Level"
+     ],
+     "ps": "oficial",
+     "padrao": "Gain 70 · Tone 50 · Level 50",
+     "ordem": 5
+    },
+    {
+     "tela": "MW-RAT",
+     "tipo": "MW",
+     "nome": "MW-RAT",
+     "base": "ProCo RAT",
+     "params": [
+      "Gain",
+      "Filter",
+      "Level"
+     ],
+     "ps": "oficial",
+     "padrao": "Gain 50 · Filter 40 · Level 60",
+     "ordem": 6
+    },
+    {
+     "tela": "MW-XEP",
+     "tipo": "MW",
+     "nome": "MW-XEP",
+     "base": "Xotic EP Booster",
+     "params": [
+      "Gain",
+      "Boost",
+      "Bright"
+     ],
+     "ps": "oficial",
+     "padrao": "Gain 50 · Boost OFF · Bright OFF",
+     "ordem": 7
+    },
+    {
+     "tela": "MW-FACE",
+     "tipo": "MW",
+     "nome": "MW-FACE",
+     "base": "Arbiter Fuzz Face",
+     "params": [
+      "Fuzz",
+      "Level"
+     ],
+     "ps": "oficial",
+     "padrao": "Fuzz 90 · Level 50",
+     "ordem": 8
+    },
+    {
+     "tela": "MW-HRZ",
+     "tipo": "MW",
+     "nome": "MW-HRZ",
+     "base": "Horizon Precision Drive",
+     "params": [
+      "Gain",
+      "Attack",
+      "Bright",
+      "Gate",
+      "Gate Mode",
+      "Level"
+     ],
+     "ps": "oficial",
+     "padrao": "Gain 20 · Attack 3 (1–6) · Bright 50 · Gate 0 · Gate Mode 1 (1–2) · Level 100",
+     "ordem": 9
+    },
+    {
+     "tela": "MW-EQP",
+     "tipo": "MW",
+     "nome": "MW-EQP",
+     "base": "EarthQuaker Plumes",
+     "params": [
+      "Gain",
+      "Tone",
+      "Level",
+      "Mode"
+     ],
+     "ps": "oficial",
+     "padrao": "Gain 0 · Tone 50 · Level 100 · Mode 1 (1–3)",
+     "ordem": 10
+    },
+    {
+     "tela": "MW-MUFF",
+     "tipo": "MW",
+     "nome": "MW-MUFF",
+     "base": "EHX Big Muff Pi",
+     "params": [
+      "Sustain",
+      "Tone",
+      "Level"
+     ],
+     "ps": "oficial",
+     "padrao": "Sustain 80 · Tone 50 · Level 50",
+     "ordem": 11
+    },
+    {
+     "tela": "MW-B7000",
+     "tipo": "MW",
+     "nome": "MW-B7000",
+     "base": "Darkglass B7K (baixo)",
+     "params": [
+      "Gain",
+      "Level",
+      "Blend",
+      "Grunt",
+      "Attack",
+      "Master",
+      "Bass",
+      "LoMid Freq",
+      "LoMid",
+      "HiMid Freq",
+      "HiMid",
+      "Treble"
+     ],
+     "ps": "oficial",
+     "ordem": 12
+    },
+    {
+     "n": 1,
+     "tela": "1BLUES_OD",
+     "nome": "BLUES_OD",
+     "referencia": "Ibanez BD-2 Blues Driver",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 13
+    },
+    {
+     "n": 2,
+     "tela": "2TS8",
+     "nome": "TS8",
+     "referencia": "Ibanez TS808 Tube Screamer",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 14
+    },
+    {
+     "n": 3,
+     "tela": "3DS1",
+     "nome": "DS1",
+     "referencia": "BOSS DS-1 Distortion",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 15
+    },
+    {
+     "n": 4,
+     "tela": "4DS2",
+     "nome": "DS2",
+     "referencia": "BOSS DS-2 Turbo Distortion, an upgraded version of the BOSS DS-1",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 16
+    },
+    {
+     "n": 5,
+     "tela": "5M-VAVE_OD",
+     "nome": "M-VAVE_OD",
+     "referencia": "M-VAVE Custom OD",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 17
+    },
+    {
+     "n": 6,
+     "tela": "6M-VAVE_DS",
+     "nome": "M-VAVE_DS",
+     "referencia": "M-VAVE Custom DS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 18
+    },
+    {
+     "n": 7,
+     "tela": "7M-VAVE_TS1",
+     "nome": "M-VAVE_TS1",
+     "referencia": "M-VAVE TS808 Clonerecreation of the original TS808, capturing its classic tube-style core",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 19
+    },
+    {
+     "n": 8,
+     "tela": "8M-VAVE_TS2",
+     "nome": "M-VAVE_TS2",
+     "referencia": "M-VAVE TS9 Cloneupgraded TS9 recreation with higher gain, pronounced mids for better cut, and enhanced high-end detail",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 20
+    },
+    {
+     "n": 9,
+     "tela": "9SUPA_1",
+     "nome": "SUPA_1",
+     "referencia": "Xotic EP Booster Original",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 21
+    },
+    {
+     "n": 10,
+     "tela": "10SUPA_2",
+     "nome": "SUPA_2",
+     "referencia": "Xotic EP Booster Upgrade, SUPA_1 Advanced Edition",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 22
+    },
+    {
+     "n": 11,
+     "tela": "11RAT",
+     "nome": "RAT",
+     "referencia": "Pro Co RAT 2",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 23
+    },
+    {
+     "n": 12,
+     "tela": "12RAT_BT",
+     "nome": "RAT_BT",
+     "referencia": "Pro Co RAT 2 + Mod",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 24
+    },
+    {
+     "n": 13,
+     "tela": "13JHS_1",
+     "nome": "JHS_1",
+     "referencia": "JHS Morning Glory V1",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 25
+    },
+    {
+     "n": 14,
+     "tela": "14JHS_2",
+     "nome": "JHS_2",
+     "referencia": "JHS Angry Charlie V3",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 26
+    },
+    {
+     "n": 15,
+     "tela": "15MT_1",
+     "nome": "MT_1",
+     "referencia": "BOSS MT-2 Metal Zone Simplified Edition",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 27
+    },
+    {
+     "n": 16,
+     "tela": "16MT_2",
+     "nome": "MT_2",
+     "referencia": "BOSS MT-2 Metal Zone",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 28
+    },
+    {
+     "n": 17,
+     "tela": "17TDS",
+     "nome": "TDS",
+     "referencia": "TC Electronic Darkglass Ultra (Guitar Version)",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 29
+    },
+    {
+     "n": 18,
+     "tela": "18XC_DS",
+     "nome": "XC_DS",
+     "referencia": "Extreme Caliber DS (Heavy Custom)",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 30
+    },
+    {
+     "n": 19,
+     "tela": "19QC_DS",
+     "nome": "QC_DS",
+     "referencia": "Boss QC-10 + DS-1 Mod",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 31
+    },
+    {
+     "n": 20,
+     "tela": "20HIGAIN",
+     "nome": "HIGAIN",
+     "referencia": "Friedman BE-OD Clone",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 32
+    },
+    {
+     "n": 21,
+     "tela": "21M-BOOSTER",
+     "nome": "M-BOOSTER",
+     "referencia": "Marshall BB-2 Booster",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 33
+    },
+    {
+     "n": 22,
+     "tela": "22TS-9",
+     "nome": "TS-9",
+     "referencia": "Ibanez TS9 Tube Screamer",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 34
+    },
+    {
+     "n": 23,
+     "tela": "23BIG-DR",
+     "nome": "BIG-DR",
+     "referencia": "Big Muff Pi Edition",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 35
+    },
+    {
+     "n": 24,
+     "tela": "24CL_BOOST",
+     "nome": "CL_BOOST",
+     "referencia": "Cleanslate Booster",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 36
+    },
+    {
+     "n": 25,
+     "tela": "25BD",
+     "nome": "BD",
+     "referencia": "Ibanez BD-2 Blues Driver Lite Edition",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 37
+    },
+    {
+     "n": 26,
+     "tela": "26M90S",
+     "nome": "M90S",
+     "referencia": "Marshall JCM900 Amp Sim DS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 38
+    },
+    {
+     "n": 27,
+     "tela": "27M2000",
+     "nome": "M2000",
+     "referencia": "Marshall JCM2000 Amp Sim DS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 39
+    },
+    {
+     "n": 28,
+     "tela": "28DS800",
+     "nome": "DS800",
+     "referencia": "BOSS DS-800 Distortion",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 40
+    },
+    {
+     "n": 29,
+     "tela": "29DS900",
+     "nome": "DS900",
+     "referencia": "BOSS DS-900 Pro",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 41
+    },
+    {
+     "n": 30,
+     "tela": "30MAR-DS",
+     "nome": "MAR-DS",
+     "referencia": "Marshall Vintage Modern Amp Sim DS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 42
+    },
+    {
+     "n": 31,
+     "tela": "31BOG_DS",
+     "nome": "BOG_DS",
+     "referencia": "Bogner Uberschall Amp Sim DS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 43
+    },
+    {
+     "n": 32,
+     "tela": "32SONDO",
+     "nome": "SONDO",
+     "referencia": "Sunn O Custom DS (Heavy Collaboration)",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 44
+    },
+    {
+     "n": 33,
+     "tela": "33MID-BOST",
+     "nome": "MID-BOST",
+     "referencia": "BBE Midboost Pro",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 45
+    },
+    {
+     "n": 34,
+     "tela": "34RED_DS",
+     "nome": "RED_DS",
+     "referencia": "Red Witch Fuzz/DS Combo",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 46
+    },
+    {
+     "n": 35,
+     "tela": "35MODEN_DS",
+     "nome": "MODEN_DS",
+     "referencia": "Modern Metal DS Custom",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 47
+    },
+    {
+     "n": 36,
+     "tela": "36SuperOD",
+     "nome": "SuperOD",
+     "referencia": "Maxon Super OD-9",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 48
+    },
+    {
+     "n": 37,
+     "tela": "37BLUES_DR",
+     "nome": "BLUES_DR",
+     "referencia": "Fender Blues Deluxe Amp Sim OD",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 49
+    },
+    {
+     "n": 38,
+     "tela": "38Black-BOX",
+     "nome": "Black-BOX",
+     "referencia": "Blackstar HT-Drive Clone",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 50
+    },
+    {
+     "n": 39,
+     "tela": "39BIG-MUFF",
+     "nome": "BIG-MUFF",
+     "referencia": "Electro-Harmonix Big Muff Pi Boost",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 51
+    },
+    {
+     "n": 40,
+     "tela": "40PLX",
+     "nome": "PLX",
+     "referencia": "Lexicon PLX Mod",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "padrao": "neutro: Bass/Middle/Treble 50 · Reso 0 · Pres 50 · Bright 100",
+     "nota": "Capturas NÃO têm Tone. Equivalente do Tone = Treble (e Bright).",
+     "ordem": 52
+    }
+   ],
+   "contagem": 52
+  },
+  "AMP": {
+   "status": "tela",
+   "nota": "120 capturas: 1–100 guitarra, 101–120 baixo (_BS). Neutro: Reso 0 (padrão desde V075) · Pres 50 · Bright 100. Capturas importadas aparecem como \"PC AMP\".",
+   "modelos": [
+    {
+     "n": 1,
+     "tela": "1J120_CL",
+     "nome": "J120_CL",
+     "referencia": "Roland JC-120 Jazz Chorus",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 1
+    },
+    {
+     "n": 2,
+     "tela": "2J900_OD",
+     "nome": "J900_OD",
+     "referencia": "Marshall JCM 900",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 2
+    },
+    {
+     "n": 3,
+     "tela": "3J900_DS",
+     "nome": "J900_DS",
+     "referencia": "Marshall JCM 900",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 3
+    },
+    {
+     "n": 4,
+     "tela": "4J900_HV",
+     "nome": "J900_HV",
+     "referencia": "Marshall JCM 900",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 4
+    },
+    {
+     "n": 5,
+     "tela": "5M_BLUES",
+     "nome": "M_BLUES",
+     "referencia": "BOSS BD-2 Blues Driver",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 5
+    },
+    {
+     "n": 6,
+     "tela": "6HORIZON",
+     "nome": "HORIZON",
+     "referencia": "Horizon Devices",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 6
+    },
+    {
+     "n": 7,
+     "tela": "7M-VAVE_DS",
+     "nome": "M-VAVE_DS",
+     "referencia": "M-VAVE DS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 7
+    },
+    {
+     "n": 8,
+     "tela": "8ROOM40",
+     "nome": "ROOM40",
+     "referencia": "MPF Sounds Room",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 8
+    },
+    {
+     "n": 9,
+     "tela": "9FD1_BR",
+     "nome": "FD1_BR",
+     "referencia": "Fender 65 Twin Reverb",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 9
+    },
+    {
+     "n": 10,
+     "tela": "10JOY_OD",
+     "nome": "JOY_OD",
+     "referencia": "JOYO JF-01 Vintage Overdrive",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 10
+    },
+    {
+     "n": 11,
+     "tela": "11M-VAVE_TS3",
+     "nome": "M-VAVE_TS3",
+     "referencia": "M-VAVE TS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 11
+    },
+    {
+     "n": 12,
+     "tela": "12MT100 LEAD",
+     "nome": "MT100 LEAD",
+     "referencia": "PRS Mark Tremonti MT100",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 12
+    },
+    {
+     "n": 13,
+     "tela": "13RAT_CL",
+     "nome": "RAT_CL",
+     "referencia": "Pro Co RAT",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 13
+    },
+    {
+     "n": 14,
+     "tela": "14RAT_CR",
+     "nome": "RAT_CR",
+     "referencia": "Pro Co RAT",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 14
+    },
+    {
+     "n": 15,
+     "tela": "15RAT_DS",
+     "nome": "RAT_DS",
+     "referencia": "Pro Co RAT",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 15
+    },
+    {
+     "n": 16,
+     "tela": "16MES_RED",
+     "nome": "MES_RED",
+     "referencia": "Mesa Boogie Rectifier",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 16
+    },
+    {
+     "n": 17,
+     "tela": "17FD_CH1",
+     "nome": "FD_CH1",
+     "referencia": "Fender 65 Twin Reverb",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 17
+    },
+    {
+     "n": 18,
+     "tela": "18FD_CH1_HOT",
+     "nome": "FD_CH1_HOT",
+     "referencia": "Fender 65 Twin Reverb",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 18
+    },
+    {
+     "n": 19,
+     "tela": "19MT80 CL",
+     "nome": "MT80 CL",
+     "referencia": "PRS MT80 Clean",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 19
+    },
+    {
+     "n": 20,
+     "tela": "20M_SUPER OD",
+     "nome": "M_SUPER OD",
+     "referencia": "BOSS SD-1 Super OverDrive",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 20
+    },
+    {
+     "n": 21,
+     "tela": "21J800_CL_196",
+     "nome": "J800_CL_1960",
+     "referencia": "Marshall JCM 800 (paired with 1960 cabinet)",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 21
+    },
+    {
+     "n": 22,
+     "tela": "22J800_CL_AMP",
+     "nome": "J800_CL_AMP",
+     "referencia": "Marshall JCM 800 (amp head direct output)",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 22
+    },
+    {
+     "n": 23,
+     "tela": "23J800_OD",
+     "nome": "J800_OD",
+     "referencia": "Marshall JCM 800",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 23
+    },
+    {
+     "n": 24,
+     "tela": "24J800_DS",
+     "nome": "J800_DS",
+     "referencia": "Marshall JCM 800",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 24
+    },
+    {
+     "n": 25,
+     "tela": "25JOHNS_CH1",
+     "nome": "JOHNS_CH1",
+     "referencia": "Mesa Boogie JP-2C John Petrucci",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 25
+    },
+    {
+     "n": 26,
+     "tela": "26DARK_OD",
+     "nome": "DARK_OD",
+     "referencia": "TC Electronic Dark Matter",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 26
+    },
+    {
+     "n": 27,
+     "tela": "27DARK_OD2",
+     "nome": "DARK_OD2",
+     "referencia": "TC Electronic Dark Matter",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 27
+    },
+    {
+     "n": 28,
+     "tela": "28DARK_DS",
+     "nome": "DARK_DS",
+     "referencia": "TC Electronic Dark Matter",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 28
+    },
+    {
+     "n": 29,
+     "tela": "29VXO_CL",
+     "nome": "VXO_CL",
+     "referencia": "VOX AC30",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 29
+    },
+    {
+     "n": 30,
+     "tela": "30VXO_OD",
+     "nome": "VXO_OD",
+     "referencia": "VOX AC30",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 30
+    },
+    {
+     "n": 31,
+     "tela": "31VXO_OD2",
+     "nome": "VXO_OD2",
+     "referencia": "VOX AC30",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 31
+    },
+    {
+     "n": 32,
+     "tela": "32VXO_OD3",
+     "nome": "VXO_OD3",
+     "referencia": "VOX AC30",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 32
+    },
+    {
+     "n": 33,
+     "tela": "33OR_CL",
+     "nome": "OR_CL",
+     "referencia": "Rockerverb 100 MKIII",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 33
+    },
+    {
+     "n": 34,
+     "tela": "34OR_CRUNCH",
+     "nome": "OR_CRUNCH",
+     "referencia": "Rockerverb 100 MKIII",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 34
+    },
+    {
+     "n": 35,
+     "tela": "35HIGIAN",
+     "nome": "HIGIAN",
+     "referencia": "Mesa Boogie JP-2C John Petrucci",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 35
+    },
+    {
+     "n": 36,
+     "tela": "36HIGIAN_RED",
+     "nome": "HIGIAN_RED",
+     "referencia": "Mesa Boogie Rectifier",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 36
+    },
+    {
+     "n": 37,
+     "tela": "37COOL_CL",
+     "nome": "COOL_CL",
+     "referencia": "COOLMUSIC Unique-25R",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 37
+    },
+    {
+     "n": 38,
+     "tela": "38JVMcrunch",
+     "nome": "JVMcrunch",
+     "referencia": "Marshall JVM410H",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 38
+    },
+    {
+     "n": 39,
+     "tela": "39JV410_BOOST",
+     "nome": "JV410_BOOST",
+     "referencia": "Marshall JVM410H",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 39
+    },
+    {
+     "n": 40,
+     "tela": "40AXE",
+     "nome": "AXE",
+     "referencia": "Danelectro Wasabi AX-1",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 40
+    },
+    {
+     "n": 41,
+     "tela": "41MES_CH1",
+     "nome": "MES_CH1",
+     "referencia": "Mesa Boogie Lonestar",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 41
+    },
+    {
+     "n": 42,
+     "tela": "42M-VAVE_DS3",
+     "nome": "M-VAVE_DS3",
+     "referencia": "M-VAVE DS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 42
+    },
+    {
+     "n": 43,
+     "tela": "43M-VAVE_DS4",
+     "nome": "M-VAVE_DS4",
+     "referencia": "M-VAVE DS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 43
+    },
+    {
+     "n": 44,
+     "tela": "44M-VAVE LEAD",
+     "nome": "M-VAVE LEAD",
+     "referencia": "M-VAVE DS.Lead-style distortion, smooth high frequency, long sustain, moderate grit, suitable for guitar solos.",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 44
+    },
+    {
+     "n": 45,
+     "tela": "45LANY_CH1",
+     "nome": "LANY_CH1",
+     "referencia": "Laney Ironheart IRT60H",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 45
+    },
+    {
+     "n": 46,
+     "tela": "46LANY_CH1_BR",
+     "nome": "LANY_CH1_BR",
+     "referencia": "Laney Ironheart IRT60H",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 46
+    },
+    {
+     "n": 47,
+     "tela": "47LANY_CH2_OD",
+     "nome": "LANY_CH2_OD",
+     "referencia": "Laney Ironheart IRT60H",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 47
+    },
+    {
+     "n": 48,
+     "tela": "48LANY_CH3_DS",
+     "nome": "LANY_CH3_DS",
+     "referencia": "Laney Ironheart IRT60H",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 48
+    },
+    {
+     "n": 49,
+     "tela": "49ROLANS_CL",
+     "nome": "ROLANS_CL",
+     "referencia": "BOSS Katana",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 49
+    },
+    {
+     "n": 50,
+     "tela": "50ROLANS_DS",
+     "nome": "ROLANS_DS",
+     "referencia": "BOSS Katana",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 50
+    },
+    {
+     "n": 51,
+     "tela": "51ROLANS_TDS",
+     "nome": "ROLANS_TDS",
+     "referencia": "BOSS Katana",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 51
+    },
+    {
+     "n": 52,
+     "tela": "52BOOSS_METEL",
+     "nome": "BOOSS_METEL",
+     "referencia": "BOSS Metal Zone",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 52
+    },
+    {
+     "n": 53,
+     "tela": "53J900_CH1",
+     "nome": "J900_CH1",
+     "referencia": "Marshall JCM 900",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 53
+    },
+    {
+     "n": 54,
+     "tela": "54J900_CH2",
+     "nome": "J900_CH2",
+     "referencia": "Marshall JCM 900",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 54
+    },
+    {
+     "n": 55,
+     "tela": "55JVM_OD_FG",
+     "nome": "JVM_OD_FG",
+     "referencia": "Marshall JVM205H+1960A 412",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 55
+    },
+    {
+     "n": 56,
+     "tela": "56JVM_DS_FG",
+     "nome": "JVM_DS_FG",
+     "referencia": "Marshall JVM205H+1960A 412",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 56
+    },
+    {
+     "n": 57,
+     "tela": "57RADAL_CL_FG",
+     "nome": "RADAL_CL_FG",
+     "referencia": "Randall RG80+Mesa Boogie 412",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 57
+    },
+    {
+     "n": 58,
+     "tela": "58RADAL_DS",
+     "nome": "RADAL_DS",
+     "referencia": "Randall RG80",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 58
+    },
+    {
+     "n": 59,
+     "tela": "59RADAL_TDS",
+     "nome": "RADAL_TDS",
+     "referencia": "Randall RG80",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 59
+    },
+    {
+     "n": 60,
+     "tela": "60RADAL_HDS",
+     "nome": "RADAL_HDS",
+     "referencia": "Randall RG80",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 60
+    },
+    {
+     "n": 61,
+     "tela": "61DUMBLE_FG",
+     "nome": "DUMBLE_FG",
+     "referencia": "Dumble Special+1960A 412",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 61
+    },
+    {
+     "n": 62,
+     "tela": "62JAZZ_OD",
+     "nome": "JAZZ_OD",
+     "referencia": "Dumble Borderline Special",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 62
+    },
+    {
+     "n": 63,
+     "tela": "63M-VAVE_TS1",
+     "nome": "M-VAVE_TS1",
+     "referencia": "M-VAVE TS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 63
+    },
+    {
+     "n": 64,
+     "tela": "64M-VAVE_TS2",
+     "nome": "M-VAVE_TS2",
+     "referencia": "M-VAVE TS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 64
+    },
+    {
+     "n": 65,
+     "tela": "65EHV5150_CH1",
+     "nome": "EHV5150_CH1",
+     "referencia": "EVH 5150",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 65
+    },
+    {
+     "n": 66,
+     "tela": "66EHV5150_CH2",
+     "nome": "EHV5150_CH2",
+     "referencia": "EVH 5150",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 66
+    },
+    {
+     "n": 67,
+     "tela": "67EHV5150_DS",
+     "nome": "EHV5150_DS",
+     "referencia": "EVH 5150",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 67
+    },
+    {
+     "n": 68,
+     "tela": "68EHV5150_MT",
+     "nome": "EHV5150_MT",
+     "referencia": "EVH 5150",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 68
+    },
+    {
+     "n": 69,
+     "tela": "69XC_CL",
+     "nome": "XC_CL",
+     "referencia": "Bogner XTC Ecstasy",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 69
+    },
+    {
+     "n": 70,
+     "tela": "70XC_OD",
+     "nome": "XC_OD",
+     "referencia": "Bogner XTC Ecstasy",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 70
+    },
+    {
+     "n": 71,
+     "tela": "71XC_DS",
+     "nome": "XC_DS",
+     "referencia": "Bogner XTC Ecstasy",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 71
+    },
+    {
+     "n": 72,
+     "tela": "72XC_HV",
+     "nome": "XC_HV",
+     "referencia": "Bogner XTC Ecstasy",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 72
+    },
+    {
+     "n": 73,
+     "tela": "73J2000_CL_FG",
+     "nome": "J2000_CL_FG",
+     "referencia": "Marshall JCM2000+1960A 412",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 73
+    },
+    {
+     "n": 74,
+     "tela": "74J2000_CR_FG",
+     "nome": "J2000_CR_FG",
+     "referencia": "Marshall JCM2000+1960A 412",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 74
+    },
+    {
+     "n": 75,
+     "tela": "75J2000_TR_FG",
+     "nome": "J2000_TR_FG",
+     "referencia": "Marshall JCM2000+1960A 412",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 75
+    },
+    {
+     "n": 76,
+     "tela": "76J2000_DS_FG",
+     "nome": "J2000_DS_FG",
+     "referencia": "Marshall JCM2000+1960A 412",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 76
+    },
+    {
+     "n": 77,
+     "tela": "77J900_CL_57",
+     "nome": "J900_CL_57",
+     "referencia": "Marshall JCM 900",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 77
+    },
+    {
+     "n": 78,
+     "tela": "78J900_DS_57",
+     "nome": "J900_DS_57",
+     "referencia": "Marshall JCM 900",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 78
+    },
+    {
+     "n": 79,
+     "tela": "79MAR_METEL",
+     "nome": "MAR_METEL",
+     "referencia": "Marshall 2555 Silver Jubilee",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 79
+    },
+    {
+     "n": 80,
+     "tela": "80MAR_HV",
+     "nome": "MAR_HV",
+     "referencia": "Marshall 2555 Silver Jubilee",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 80
+    },
+    {
+     "n": 81,
+     "tela": "81WS_JZCL_57",
+     "nome": "WS_JZCL_57",
+     "referencia": "Wangs VT-20",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 81
+    },
+    {
+     "n": 82,
+     "tela": "82OR_CL_ECM",
+     "nome": "OR_CL_ECM",
+     "referencia": "Orange Micro Terror",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 82
+    },
+    {
+     "n": 83,
+     "tela": "83OR_CRUNCH",
+     "nome": "OR_CRUNCH",
+     "referencia": "Orange Micro Terror",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 83
+    },
+    {
+     "n": 84,
+     "tela": "84OR_SWEET",
+     "nome": "OR_SWEET",
+     "referencia": "Orange Micro Terror",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 84
+    },
+    {
+     "n": 85,
+     "tela": "85BOG_LEAD",
+     "nome": "BOG_LEAD",
+     "referencia": "Bogner Shiva",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 85
+    },
+    {
+     "n": 86,
+     "tela": "86BOG_LEAD2",
+     "nome": "BOG_LEAD2",
+     "referencia": "Bogner Shiva",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 86
+    },
+    {
+     "n": 87,
+     "tela": "87BOG_LEAD3",
+     "nome": "BOG_LEAD3",
+     "referencia": "Bogner Shiva",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 87
+    },
+    {
+     "n": 88,
+     "tela": "88BOG_SOLO",
+     "nome": "BOG_SOLO",
+     "referencia": "Bogner Shiva",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 88
+    },
+    {
+     "n": 89,
+     "tela": "89MATTER_DS",
+     "nome": "MATTER_DS",
+     "referencia": "TC Electronic Dark Matter Distortion",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 89
+    },
+    {
+     "n": 90,
+     "tela": "90UK_DS",
+     "nome": "UK_DS",
+     "referencia": "Marshall DSL Overdrive",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 90
+    },
+    {
+     "n": 91,
+     "tela": "91JHS_DS",
+     "nome": "JHS_DS",
+     "referencia": "JHS 3 Series Distortion",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 91
+    },
+    {
+     "n": 92,
+     "tela": "92JHS_TDS",
+     "nome": "JHS_TDS",
+     "referencia": "JHS 3 Series Distortion",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 92
+    },
+    {
+     "n": 93,
+     "tela": "93M-VAVE_HOT",
+     "nome": "M-VAVE_HOT",
+     "referencia": "M-VAVE OD",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 93
+    },
+    {
+     "n": 94,
+     "tela": "94M-VAVE_RED",
+     "nome": "M-VAVE_RED",
+     "referencia": "M-VAVE OD",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 94
+    },
+    {
+     "n": 95,
+     "tela": "95M-VAVE_MT",
+     "nome": "M-VAVE_MT",
+     "referencia": "M-VAVE OD",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 95
+    },
+    {
+     "n": 96,
+     "tela": "96M-VAVE_BST",
+     "nome": "M-VAVE_BST",
+     "referencia": "M-VAVE TS",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 96
+    },
+    {
+     "n": 97,
+     "tela": "97MES_CH2_57",
+     "nome": "MES_CH2_57",
+     "referencia": "Mesa Boogie Triple Rectifier",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 97
+    },
+    {
+     "n": 98,
+     "tela": "98MES_CH2_AMP",
+     "nome": "MES_CH2_AMP",
+     "referencia": "Mesa Boogie Triple Rectifier",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 98
+    },
+    {
+     "n": 99,
+     "tela": "99MES_CH3_57",
+     "nome": "MES_CH3_57",
+     "referencia": "Mesa Boogie Triple Rectifier",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 99
+    },
+    {
+     "n": 100,
+     "tela": "100MES_CH3_AM",
+     "nome": "MES_CH3_AMP",
+     "referencia": "Mesa Boogie Triple Rectifier",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 100
+    },
+    {
+     "n": 101,
+     "tela": "101AgDb750_BS",
+     "nome": "AgDb750_BS",
+     "referencia": "Aguilar DB750",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 101
+    },
+    {
+     "n": 102,
+     "tela": "102ApSVT_BS",
+     "nome": "ApSVT_BS",
+     "referencia": "AMPEG SVT400T",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 102
+    },
+    {
+     "n": 103,
+     "tela": "103DgM900_BS",
+     "nome": "DgM900_BS",
+     "referencia": "Darkglass Microtubes 900",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 103
+    },
+    {
+     "n": 104,
+     "tela": "104FenRum_BS",
+     "nome": "FenRum_BS",
+     "referencia": "Fender Rumble100",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 104
+    },
+    {
+     "n": 105,
+     "tela": "105GkF550_BS",
+     "nome": "GkF550_BS",
+     "referencia": "Gallien-Krueger Fusion 550",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 105
+    },
+    {
+     "n": 106,
+     "tela": "106HkeHd50_BS",
+     "nome": "HkeHd50_BS",
+     "referencia": "Hartke HD50",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 106
+    },
+    {
+     "n": 107,
+     "tela": "107MarkLm_BS",
+     "nome": "MarkLm_BS",
+     "referencia": "Markbass Little Mark 250",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 107
+    },
+    {
+     "n": 108,
+     "tela": "108OrgAd_BS",
+     "nome": "OrgAd_BS",
+     "referencia": "Orange AD200B",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 108
+    },
+    {
+     "n": 109,
+     "tela": "109PjBuddy_BS",
+     "nome": "PjBuddy_BS",
+     "referencia": "Phil Jones Buddy",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 109
+    },
+    {
+     "n": 110,
+     "tela": "110RolDb_BS",
+     "nome": "RolDb_BS",
+     "referencia": "Roland D-Bass210",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 110
+    },
+    {
+     "n": 111,
+     "tela": "111Mb400C1_BS",
+     "nome": "Mb400C1_BS",
+     "referencia": "Mesa Boogie 400+Ch1",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 111
+    },
+    {
+     "n": 112,
+     "tela": "112Mb400C2_BS",
+     "nome": "Mb400C2_BS",
+     "referencia": "Mesa Boogie 400+Ch2",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 112
+    },
+    {
+     "n": 113,
+     "tela": "113DgXu_BS",
+     "nome": "DgXu_BS",
+     "referencia": "Darkglass X Ultra",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 113
+    },
+    {
+     "n": 114,
+     "tela": "114ApSp_BS",
+     "nome": "ApSp_BS",
+     "referencia": "Ampeg SVT-CL",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 114
+    },
+    {
+     "n": 115,
+     "tela": "115Mar50_BS",
+     "nome": "Mar50_BS",
+     "referencia": "Marshall Super Bass",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 115
+    },
+    {
+     "n": 116,
+     "tela": "116Mark500_BS",
+     "nome": "Mark500_BS",
+     "referencia": "Markbass TTE500",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 116
+    },
+    {
+     "n": 117,
+     "tela": "117PjbCub_BS",
+     "nome": "PjbCub_BS",
+     "referencia": "Phil Jones Cub 100",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 117
+    },
+    {
+     "n": 118,
+     "tela": "118Tc21Vt_BS",
+     "nome": "Tc21Vt_BS",
+     "referencia": "Tech21 VT Bass 500",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 118
+    },
+    {
+     "n": 119,
+     "tela": "119WatMod_BS",
+     "nome": "WatMod_BS",
+     "referencia": "Hiwatt DR103Mod",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 119
+    },
+    {
+     "n": 120,
+     "tela": "120GKL800_BS",
+     "nome": "GKL800_BS",
+     "referencia": "Gallien Krueger 800RB",
+     "tipo": "captura",
+     "params": [
+      "Gain",
+      "Level",
+      "Bass",
+      "Middle",
+      "Treble",
+      "Reso",
+      "Pres",
+      "Bright"
+     ],
+     "ps": "aparelho",
+     "ordem": 120
+    }
+   ],
+   "contagem": 120
+  },
+  "CAB": {
+   "status": "tela",
+   "nota": "100 IRs: 1–80 guitarra, 81–100 baixo. O app NÃO mostra IR Mix. Exemplo na tela: Level 68 · Low Cut 20 · High Cut 11.7K.",
+   "modelos": [
+    {
+     "n": 1,
+     "tela": "1AC-SeVin",
+     "nome": "AC-SeVin",
+     "referencia": "AC SEVIN-Celestion Vintage 30 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 1
+    },
+    {
+     "n": 2,
+     "tela": "2JVM_1960_57",
+     "nome": "JVM_1960_57",
+     "referencia": "Marshall 1960A-JVM410 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 2
+    },
+    {
+     "n": 3,
+     "tela": "3JVM_G12_ECM",
+     "nome": "JVM_G12_ECM",
+     "referencia": "Marshall 1960A-Celestion G12 Vintage 30 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 3
+    },
+    {
+     "n": 4,
+     "tela": "4DELUXE REV",
+     "nome": "DELUXE REV",
+     "referencia": "Fender Deluxe Twin Reverb with U87",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 4
+    },
+    {
+     "n": 5,
+     "tela": "5BOG_57",
+     "nome": "BOG_57",
+     "referencia": "Bogner Straight-Celestion Vintage 30 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 5
+    },
+    {
+     "n": 6,
+     "tela": "6FD120_7B",
+     "nome": "FD120_7B",
+     "referencia": "FenderMD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 6
+    },
+    {
+     "n": 7,
+     "tela": "7HESS_212DM",
+     "nome": "HESS_212DM",
+     "referencia": "HESS Dual Vintage with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 7
+    },
+    {
+     "n": 8,
+     "tela": "8HESS_212VTY",
+     "nome": "HESS_212VTY",
+     "referencia": "HESS Vintage with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 8
+    },
+    {
+     "n": 9,
+     "tela": "9HIW412SWF",
+     "nome": "HIW412SWF",
+     "referencia": "Hiwatt with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 9
+    },
+    {
+     "n": 10,
+     "tela": "10MAR1960_412",
+     "nome": "MAR1960_412",
+     "referencia": "Marshall 1960A Angled with M160",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 10
+    },
+    {
+     "n": 11,
+     "tela": "11MESA_412_57",
+     "nome": "MESA_412_57",
+     "referencia": "Mesa Boogie Recto Standard OS Straight with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 11
+    },
+    {
+     "n": 12,
+     "tela": "12MESA_412_EC",
+     "nome": "MESA_412_ECM",
+     "referencia": "Mesa Boogie Recto Standard OS Straight with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 12
+    },
+    {
+     "n": 13,
+     "tela": "13WANGS112_EC",
+     "nome": "WANGS112_ECM",
+     "referencia": "WANGS GS112-Celestion Vintage 30 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 13
+    },
+    {
+     "n": 14,
+     "tela": "14WANGS212_EC",
+     "nome": "WANGS212_ECM",
+     "referencia": "WANGS GS212-Celestion Vintage 30 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 14
+    },
+    {
+     "n": 15,
+     "tela": "15V30_MC834",
+     "nome": "V30_MC834",
+     "referencia": "Celestion Vintage 30 with MC834",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 15
+    },
+    {
+     "n": 16,
+     "tela": "16V30_MD421",
+     "nome": "V30_MD421",
+     "referencia": "Celestion Vintage 30 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 16
+    },
+    {
+     "n": 17,
+     "tela": "17VOX_AC30",
+     "nome": "VOX_AC30",
+     "referencia": "VOX AC30 -Celestion Blue with U87",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 17
+    },
+    {
+     "n": 18,
+     "tela": "18FD_TW1971",
+     "nome": "FD_TW1971",
+     "referencia": "Fender Twin Reverb 1971 with U87",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 18
+    },
+    {
+     "n": 19,
+     "tela": "19FD_TW1980",
+     "nome": "FD_TW1980",
+     "referencia": "Fender Twin Reverb 1980 with U87",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 19
+    },
+    {
+     "n": 20,
+     "tela": "20FD_TW1988",
+     "nome": "FD_TW1988",
+     "referencia": "Fender Twin Reverb 1988 with U87",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 20
+    },
+    {
+     "n": 21,
+     "tela": "21FD_TW2000",
+     "nome": "FD_TW2000",
+     "referencia": "Fender Twin Reverb 2000 with U87",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 21
+    },
+    {
+     "n": 22,
+     "tela": "22M160_Center",
+     "nome": "M160_Center",
+     "referencia": "Center Standard-Celestion Vintage 30 with M160",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 22
+    },
+    {
+     "n": 23,
+     "tela": "23MD421_Cente",
+     "nome": "MD421_Center",
+     "referencia": "Center Standard-Celestion Vintage 30 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 23
+    },
+    {
+     "n": 24,
+     "tela": "24Chug_L",
+     "nome": "Chug_L",
+     "referencia": "Marshall 1960A + Mesa Boogie Recto with M160",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 24
+    },
+    {
+     "n": 25,
+     "tela": "25Chug_R",
+     "nome": "Chug_R",
+     "referencia": "Marshall 1960A + Mesa Boogie Recto with M160",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 25
+    },
+    {
+     "n": 26,
+     "tela": "26EV_MIX_B",
+     "nome": "EV_MIX_B",
+     "referencia": "Electro-Voice with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 26
+    },
+    {
+     "n": 27,
+     "tela": "27G12-EVH",
+     "nome": "G12-EVH",
+     "referencia": "EVH-Celestion G12 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 27
+    },
+    {
+     "n": 28,
+     "tela": "28G12-EVH_CT",
+     "nome": "G12-EVH_CT",
+     "referencia": "EVH-Celestion G12 with U87",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 28
+    },
+    {
+     "n": 29,
+     "tela": "29G12-EVH_i5",
+     "nome": "G12-EVH_i5",
+     "referencia": "EVH-Celestion G12 with MC834",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 29
+    },
+    {
+     "n": 30,
+     "tela": "30G12-EVH_m16",
+     "nome": "G12-EVH_m160",
+     "referencia": "EVH-Celestion G12 with M160",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 30
+    },
+    {
+     "n": 31,
+     "tela": "31Marshall_Bo",
+     "nome": "Marshall_Box",
+     "referencia": "Marshall Standard with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 31
+    },
+    {
+     "n": 32,
+     "tela": "32BGN412V30",
+     "nome": "BGN412V30",
+     "referencia": "Bogner Straight-Celestion Vintage 30 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 32
+    },
+    {
+     "n": 33,
+     "tela": "33MESA_LS",
+     "nome": "MESA_LS",
+     "referencia": "Mesa Boogie Low Gain with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 33
+    },
+    {
+     "n": 34,
+     "tela": "34MESA_CS",
+     "nome": "MESA_CS",
+     "referencia": "Mesa Boogie with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 34
+    },
+    {
+     "n": 35,
+     "tela": "35MESA_HS",
+     "nome": "MESA_HS",
+     "referencia": "Mesa Boogie High Gain with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 35
+    },
+    {
+     "n": 36,
+     "tela": "36Recto_112",
+     "nome": "Recto_112",
+     "referencia": "Mesa Boogie Recto with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 36
+    },
+    {
+     "n": 37,
+     "tela": "37FRMAN112",
+     "nome": "FRMAN112",
+     "referencia": "Friedman-Celestion Vintage 30 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 37
+    },
+    {
+     "n": 38,
+     "tela": "38OR_112",
+     "nome": "OR_112",
+     "referencia": "Orange with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 38
+    },
+    {
+     "n": 39,
+     "tela": "39HIFI_OK",
+     "nome": "HIFI_OK",
+     "referencia": "HIFI Full Frequency with M160",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 39
+    },
+    {
+     "n": 40,
+     "tela": "40Ranll_412",
+     "nome": "Ranll_412",
+     "referencia": "Randall Straight with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 40
+    },
+    {
+     "n": 41,
+     "tela": "41OR_V30_212",
+     "nome": "OR_V30_212",
+     "referencia": "Orange-Celestion Vintage 30 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 41
+    },
+    {
+     "n": 42,
+     "tela": "42OR_G75_212",
+     "nome": "OR_G75_212",
+     "referencia": "Orange Guitar-Celestion G75 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 42
+    },
+    {
+     "n": 43,
+     "tela": "43RE_SUPER_41",
+     "nome": "RE_SUPER_412",
+     "referencia": "RE Super with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 43
+    },
+    {
+     "n": 44,
+     "tela": "44EGNL01_412",
+     "nome": "EGNL01_412",
+     "referencia": "Engel with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 44
+    },
+    {
+     "n": 45,
+     "tela": "45EGNL02_412",
+     "nome": "EGNL02_412",
+     "referencia": "Engel with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 45
+    },
+    {
+     "n": 46,
+     "tela": "46EGNL03_412",
+     "nome": "EGNL03_412",
+     "referencia": "Engel with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 46
+    },
+    {
+     "n": 47,
+     "tela": "47MeOSick-II",
+     "nome": "MeOSick-II",
+     "referencia": "Mesa Boogie OSick-II with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 47
+    },
+    {
+     "n": 48,
+     "tela": "48MeOSick-III",
+     "nome": "MeOSick-III",
+     "referencia": "Mesa Boogie OSick-III with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 48
+    },
+    {
+     "n": 49,
+     "tela": "49MesaOSick-I",
+     "nome": "MesaOSick-I",
+     "referencia": "Mesa Boogie OSick-I with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 49
+    },
+    {
+     "n": 50,
+     "tela": "50SoldHor",
+     "nome": "SoldHor",
+     "referencia": "Soldano Hot Rod with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 50
+    },
+    {
+     "n": 51,
+     "tela": "51SoldSC412",
+     "nome": "SoldSC412",
+     "referencia": "Soldano SC412 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 51
+    },
+    {
+     "n": 52,
+     "tela": "52AC-SeTV20",
+     "nome": "AC-SeTV20",
+     "referencia": "AC-SEVIN TV20 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 52
+    },
+    {
+     "n": 53,
+     "tela": "53Pey5150",
+     "nome": "Pey5150",
+     "referencia": "Peavey 5150 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 53
+    },
+    {
+     "n": 54,
+     "tela": "54MRSH03",
+     "nome": "MRSH03",
+     "referencia": "Marshall classic with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 54
+    },
+    {
+     "n": 55,
+     "tela": "55VA5153",
+     "nome": "VA5153",
+     "referencia": "EVH 5153 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 55
+    },
+    {
+     "n": 56,
+     "tela": "56AC-EmG212",
+     "nome": "AC-EmG212",
+     "referencia": "AC-EmG with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 56
+    },
+    {
+     "n": 57,
+     "tela": "57AC-Se210",
+     "nome": "AC-Se210",
+     "referencia": "AC-SEVIN with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 57
+    },
+    {
+     "n": 58,
+     "tela": "58CeleAt",
+     "nome": "CeleAt",
+     "referencia": "Celestion Vintage 30 Artist with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 58
+    },
+    {
+     "n": 59,
+     "tela": "59AC-SeGol",
+     "nome": "AC-SeGol",
+     "referencia": "AC-SEVIN Gold-Celestion Gold with U87",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 59
+    },
+    {
+     "n": 60,
+     "tela": "60AC-CateEx",
+     "nome": "AC-CateEx",
+     "referencia": "AC-Cateline Extreme with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 60
+    },
+    {
+     "n": 61,
+     "tela": "61AC-CateFw",
+     "nome": "AC-CateFw",
+     "referencia": "AC-Cateline Fw with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 61
+    },
+    {
+     "n": 62,
+     "tela": "62DieV30",
+     "nome": "DieV30",
+     "referencia": "DiezelVintage 30 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 62
+    },
+    {
+     "n": 63,
+     "tela": "63EAGLProV30s",
+     "nome": "EAGLProV30s",
+     "referencia": "Eagle Pro V30s-Celestion Vintage 30 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 63
+    },
+    {
+     "n": 64,
+     "tela": "64Sperimental",
+     "nome": "Sperimental",
+     "referencia": "Experimental with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 64
+    },
+    {
+     "n": 65,
+     "tela": "65Peavey115",
+     "nome": "Peavey115",
+     "referencia": "Peavey with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 65
+    },
+    {
+     "n": 66,
+     "tela": "66Peavey112",
+     "nome": "Peavey112",
+     "referencia": "Peavey with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 66
+    },
+    {
+     "n": 67,
+     "tela": "67VxAc15",
+     "nome": "VxAc15",
+     "referencia": "VOX AC15 with U87",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 67
+    },
+    {
+     "n": 68,
+     "tela": "68FimanVt",
+     "nome": "FimanVt",
+     "referencia": "Friedman Vintage with M160",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 68
+    },
+    {
+     "n": 69,
+     "tela": "69FenDeluX",
+     "nome": "FenDeluX",
+     "referencia": "Celestion Vintage 30 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 69
+    },
+    {
+     "n": 70,
+     "tela": "70FenProJ",
+     "nome": "FenProJ",
+     "referencia": "Fender Pro Junior with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 70
+    },
+    {
+     "n": 71,
+     "tela": "71Alton212",
+     "nome": "Alton212",
+     "referencia": "Alton with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 71
+    },
+    {
+     "n": 72,
+     "tela": "72OgP412",
+     "nome": "OgP412",
+     "referencia": "Orange PPC with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 72
+    },
+    {
+     "n": 73,
+     "tela": "73OgV30",
+     "nome": "OgV30",
+     "referencia": "Orange-Celestion Vintage 30 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 73
+    },
+    {
+     "n": 74,
+     "tela": "74HaBtonV",
+     "nome": "HaBtonV",
+     "referencia": "HABTONV with M160",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 74
+    },
+    {
+     "n": 75,
+     "tela": "75MarMfour",
+     "nome": "MarMfour",
+     "referencia": "Marshall MF4 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 75
+    },
+    {
+     "n": 76,
+     "tela": "76Elctrovoice",
+     "nome": "Elctrovoice",
+     "referencia": "Electro-Voice with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 76
+    },
+    {
+     "n": 77,
+     "tela": "77J120Rolnd",
+     "nome": "J120Rolnd",
+     "referencia": "Roland JC-120 Jazz Chorus with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 77
+    },
+    {
+     "n": 78,
+     "tela": "78MessOS",
+     "nome": "MessOS",
+     "referencia": "Mesa Boogie OS with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 78
+    },
+    {
+     "n": 79,
+     "tela": "79Mar60AV",
+     "nome": "Mar60AV",
+     "referencia": "Marshall with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 79
+    },
+    {
+     "n": 80,
+     "tela": "80WS212_57",
+     "nome": "WS212_57",
+     "referencia": "WANGS with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 80
+    },
+    {
+     "n": 81,
+     "tela": "81Agula410",
+     "nome": "Agula410",
+     "referencia": "Aguilar DB 410 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 81
+    },
+    {
+     "n": 82,
+     "tela": "82AmpgSVT410",
+     "nome": "AmpgSVT410",
+     "referencia": "Ampeg Heritage SVT-410HLF with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 82
+    },
+    {
+     "n": 83,
+     "tela": "83AmpgSVT810",
+     "nome": "AmpgSVT810",
+     "referencia": "Ampeg Heritage SVT-810HLF with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 83
+    },
+    {
+     "n": 84,
+     "tela": "84AshB115",
+     "nome": "AshB115",
+     "referencia": "Ashdown ABM 115H with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 84
+    },
+    {
+     "n": 85,
+     "tela": "85Bareface110",
+     "nome": "Bareface110",
+     "referencia": "Barefaced 110 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 85
+    },
+    {
+     "n": 86,
+     "tela": "86Bstert115",
+     "nome": "Bstert115",
+     "referencia": "Blackstar Unity Elite 115 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 86
+    },
+    {
+     "n": 87,
+     "tela": "87DavEendD410",
+     "nome": "DavEendD410",
+     "referencia": "Eden Electronics David Series 410 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 87
+    },
+    {
+     "n": 88,
+     "tela": "88DgD210C",
+     "nome": "DgD210C",
+     "referencia": "Darkglass DG-210C with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 88
+    },
+    {
+     "n": 89,
+     "tela": "89DgDG212N",
+     "nome": "DgDG212N",
+     "referencia": "Darkglass DG212N with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 89
+    },
+    {
+     "n": 90,
+     "tela": "90FdBman410",
+     "nome": "FdBman410",
+     "referencia": "Fender Bassman 410 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 90
+    },
+    {
+     "n": 91,
+     "tela": "91FdBmanSf210",
+     "nome": "FdBmanSf210",
+     "referencia": "Fender Bassman Silverface 210 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 91
+    },
+    {
+     "n": 92,
+     "tela": "92GKRB410A",
+     "nome": "GKRB410A",
+     "referencia": "GK 410RBH 410 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 92
+    },
+    {
+     "n": 93,
+     "tela": "93GKRB410B",
+     "nome": "GKRB410B",
+     "referencia": "GK 410RBH 410 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 93
+    },
+    {
+     "n": 94,
+     "tela": "94Hark410",
+     "nome": "Hark410",
+     "referencia": "Hartke 410XL with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 94
+    },
+    {
+     "n": 95,
+     "tela": "95MbSubway210",
+     "nome": "MbSubway210",
+     "referencia": "MesaBoogie Subway 210 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 95
+    },
+    {
+     "n": 96,
+     "tela": "96OgOBC212",
+     "nome": "OgOBC212",
+     "referencia": "Orange OBC212 with M160",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 96
+    },
+    {
+     "n": 97,
+     "tela": "97Pey115",
+     "nome": "Pey115",
+     "referencia": "Peavey MAX 115 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 97
+    },
+    {
+     "n": 98,
+     "tela": "98RanRB100",
+     "nome": "RanRB100",
+     "referencia": "Randall RB100 with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 98
+    },
+    {
+     "n": 99,
+     "tela": "99SR115",
+     "nome": "SR115",
+     "referencia": "SWR WorkingPro 115 with MD421",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 99
+    },
+    {
+     "n": 100,
+     "tela": "100Tace412",
+     "nome": "Tace412",
+     "referencia": "Trace Elliot with SM57",
+     "tipo": "captura",
+     "params": [
+      "Level",
+      "Low Cut",
+      "High Cut"
+     ],
+     "ps": "tela",
+     "faixas": {
+      "Low Cut": "em Hz (tela: 20)",
+      "High Cut": "em Hz (tela: 11.7K)"
+     },
+     "ordem": 100
+    }
+   ],
+   "contagem": 100
+  },
+  "EQ": {
+   "status": "tela",
+   "nota": "",
+   "modelos": [
+    {
+     "tela": "Guitar EQ 6",
+     "nome": "Guitar EQ 6",
+     "params": [
+      "100Hz",
+      "200Hz",
+      "400Hz",
+      "800Hz",
+      "1.6kHz",
+      "3.2kHz"
+     ],
+     "ps": "oficial",
+     "faixas": {
+      "todos": "dB, 0.0 = neutro"
+     },
+     "nota": "A tela mostra \"100Hz\" com valor 0.0 (dB).",
+     "ordem": 1
+    },
+    {
+     "tela": "Bass EQ 7",
+     "nome": "Bass EQ 7",
+     "params": [
+      "50Hz",
+      "120Hz",
+      "400Hz",
+      "500Hz",
+      "800Hz",
+      "4.5kHz",
+      "10kHz"
+     ],
+     "ps": "duvida",
+     "nota": "Bandas do PDF; 400 e 500 Hz juntas é estranho. Conferir na tela.",
+     "ordem": 2
+    },
+    {
+     "tela": "Normal EQ 10",
+     "nome": "Normal EQ 10",
+     "params": [
+      "31.25Hz",
+      "62.5Hz",
+      "125Hz",
+      "250Hz",
+      "500Hz",
+      "1kHz",
+      "2kHz",
+      "4kHz",
+      "8kHz",
+      "16kHz"
+     ],
+     "ps": "oficial",
+     "ordem": 3
+    }
+   ],
+   "contagem": 3
+  },
+  "MOD": {
+   "status": "tela",
+   "nota": "Quase todos têm Sync (velocidade pelo BPM). Speed aparece com casa decimal (tela: 1.0).",
+   "modelos": [
+    {
+     "tela": "Chorus",
+     "nome": "Chorus",
+     "params": [
+      "Speed",
+      "Depth",
+      "Mix",
+      "Sync"
+     ],
+     "ps": "tela",
+     "padrao": "Speed 1.0 · Depth 50 · Mix 50 · Sync off",
+     "ordem": 1
+    },
+    {
+     "tela": "Tri Chorus",
+     "nome": "Tri Chorus",
+     "params": [
+      "Speed",
+      "Depth",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "ordem": 2
+    },
+    {
+     "tela": "Flanger",
+     "nome": "Flanger",
+     "params": [
+      "Speed",
+      "Depth",
+      "Fb",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "ordem": 3
+    },
+    {
+     "tela": "Tri Flanger",
+     "nome": "Tri Flanger",
+     "params": [
+      "Speed",
+      "Depth",
+      "Fb",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "ordem": 4
+    },
+    {
+     "tela": "Tremolo",
+     "nome": "Tremolo",
+     "params": [
+      "Speed",
+      "Depth",
+      "Level"
+     ],
+     "ps": "oficial",
+     "ordem": 5
+    },
+    {
+     "tela": "Tri Tremolo",
+     "nome": "Tri Tremolo",
+     "params": [
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "ordem": 6
+    },
+    {
+     "tela": "Opto Tremolo",
+     "nome": "Opto Tremolo",
+     "params": [
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "ordem": 7
+    },
+    {
+     "tela": "Phaser",
+     "nome": "Phaser",
+     "params": [
+      "Speed",
+      "MidCut",
+      "Reso",
+      "Fb"
+     ],
+     "ps": "oficial",
+     "ordem": 8
+    },
+    {
+     "tela": "Vibrato",
+     "nome": "Vibrato",
+     "params": [
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "ordem": 9
+    },
+    {
+     "tela": "Tri Vibrato",
+     "nome": "Tri Vibrato",
+     "params": [
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "ordem": 10
+    },
+    {
+     "tela": "Opto Vibrato",
+     "nome": "Opto Vibrato",
+     "params": [
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "ordem": 11
+    },
+    {
+     "tela": "Univibe",
+     "nome": "Univibe",
+     "params": [
+      "Speed",
+      "Depth",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "ordem": 12
+    },
+    {
+     "tela": "Tri Univibe",
+     "nome": "Tri Univibe",
+     "params": [
+      "Speed",
+      "Depth",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "ordem": 13
+    },
+    {
+     "tela": "Autofilter",
+     "nome": "Autofilter",
+     "params": [
+      "Speed",
+      "Min",
+      "Max",
+      "Mix",
+      "Fb"
+     ],
+     "ps": "oficial",
+     "ordem": 14
+    },
+    {
+     "tela": "Phaser Stereo",
+     "nome": "Phaser Stereo",
+     "params": [
+      "Speed",
+      "Stage",
+      "Regen",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "ordem": 15
+    },
+    {
+     "tela": "Flanger Stereo",
+     "nome": "Flanger Stereo",
+     "params": [
+      "Speed",
+      "Depth",
+      "Regen",
+      "Mix",
+      "Jet"
+     ],
+     "ps": "oficial",
+     "ordem": 16
+    },
+    {
+     "tela": "Vibe Stereo",
+     "nome": "Vibe Stereo",
+     "params": [
+      "Speed",
+      "Regen",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "ordem": 17
+    },
+    {
+     "tela": "Chorus Stereo",
+     "nome": "Chorus Stereo",
+     "params": [
+      "Speed",
+      "Depth",
+      "Mode",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "ordem": 18
+    },
+    {
+     "tela": "Tremolo Stereo",
+     "nome": "Tremolo Stereo",
+     "params": [
+      "Speed",
+      "Depth",
+      "Mode"
+     ],
+     "ps": "oficial",
+     "ordem": 19
+    },
+    {
+     "tela": "Vibrato Stereo",
+     "nome": "Vibrato Stereo",
+     "params": [
+      "Speed",
+      "Depth",
+      "Bits",
+      "Mix"
+     ],
+     "ps": "oficial",
+     "ordem": 20
+    }
+   ],
+   "contagem": 20
+  },
+  "REV": {
+   "status": "tela",
+   "nota": "18 modelos = 9 mono + 9 \"stereo\" (escrito em minúsculas no app). High Pass e Low Pass aparecem como número 0–100 (tela: 60 e 65), NÃO em Hz. O Tail NÃO é do preset: fica em Glob → TAIL. Time com Sync On (tela, 08/12/2026), nesta ordem: 1/4, 1/8D, 1/4T, 1/8, 1/16D, 1/8T, 1/16, 1/32D (não existem 1/2 nem 1/4D). Com Sync Off, o Time aparece em segundos, de 0,000 a 2,000.",
+   "modelos": [
+    {
+     "nome": "Room",
+     "tela": "Room",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Mod Depth"
+     ],
+     "ps": "tela",
+     "psComuns": "tela",
+     "nota": "conferido na tela em 08/12/2026 (preset 040 importado): Decay 20 · Mix 6 · High Pass 80 · Low Pass 80 · Mod Depth 40",
+     "ordem": 1
+    },
+    {
+     "nome": "Hall",
+     "tela": "Hall",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass"
+     ],
+     "ps": "tela",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 2
+    },
+    {
+     "nome": "Plate",
+     "tela": "Plate",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 3
+    },
+    {
+     "nome": "Spring",
+     "tela": "Spring",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Combs"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 4
+    },
+    {
+     "nome": "Shimmer",
+     "tela": "Shimmer",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Tone",
+      "Pitch"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 5
+    },
+    {
+     "nome": "Bloom",
+     "tela": "Bloom",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Tone",
+      "Lend",
+      "Length"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 6
+    },
+    {
+     "nome": "Cloud",
+     "tela": "Cloud",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Diff"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 7
+    },
+    {
+     "nome": "Lofi",
+     "tela": "Lofi",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Sample Rate",
+      "Noise Level"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "no editor do PC: \"Sample\" e \"Noise\"",
+     "ordem": 8
+    },
+    {
+     "nome": "Swell",
+     "tela": "Swell",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "RiseTime"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "no editor do PC: \"RiseT\"",
+     "ordem": 9
+    },
+    {
+     "nome": "Room stereo",
+     "tela": "Room stereo",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Mod Depth"
+     ],
+     "ps": "tela",
+     "psComuns": "tela",
+     "nota": "conferido na tela em 08/12/2026 (preset 040 importado): Decay 20 · Mix 6 · High Pass 80 · Low Pass 80 · Mod Depth 40",
+     "ordem": 10
+    },
+    {
+     "nome": "Hall stereo",
+     "tela": "Hall stereo",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass"
+     ],
+     "ps": "tela",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 11
+    },
+    {
+     "nome": "Plate stereo",
+     "tela": "Plate stereo",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 12
+    },
+    {
+     "nome": "Spring stereo",
+     "tela": "Spring stereo",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Combs"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 13
+    },
+    {
+     "nome": "Shimmer stereo",
+     "tela": "Shimmer stereo",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Tone",
+      "Pitch"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 14
+    },
+    {
+     "nome": "Bloom stereo",
+     "tela": "Bloom stereo",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Tone",
+      "Lend",
+      "Length"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 15
+    },
+    {
+     "nome": "Cloud stereo",
+     "tela": "Cloud stereo",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Diff"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 16
+    },
+    {
+     "nome": "Lofi stereo",
+     "tela": "Lofi stereo",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "Sample Rate",
+      "Noise Level"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "no editor do PC: \"Sample\" e \"Noise\"",
+     "ordem": 17
+    },
+    {
+     "nome": "Swell stereo",
+     "tela": "Swell stereo",
+     "params": [
+      "Decay",
+      "Mix",
+      "High Pass",
+      "Low Pass",
+      "RiseTime"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "no editor do PC: \"RiseT\"",
+     "ordem": 18
+    }
+   ],
+   "paramsComuns": [
+    "Decay",
+    "Mix",
+    "High Pass",
+    "Low Pass"
+   ],
+   "paramsComunsNota": "Hall stereo na tela: Decay 40 · Mix 12 · High Pass 60 · Low Pass 65 · (há mais um knob abaixo, não visível no print). O PDF cita ainda Mod Depth.",
+   "contagem": 18
+  },
+  "DLY": {
+   "status": "tela",
+   "nota": "27 modelos = 13 mono + PingPong Stereo + 13 \"Stereo\" (com S maiúsculo). O 7º é \"Tremolo\" (o PDF escrevia \"Termolo\"). O Tail NÃO é do preset: fica em Glob → TAIL.",
+   "modelos": [
+    {
+     "nome": "Clean",
+     "tela": "Clean",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync"
+     ],
+     "ps": "tela",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 1
+    },
+    {
+     "nome": "Modern",
+     "tela": "Modern",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Mod"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 2
+    },
+    {
+     "nome": "Echo",
+     "tela": "Echo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 3
+    },
+    {
+     "nome": "Analog",
+     "tela": "Analog",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 4
+    },
+    {
+     "nome": "Duck",
+     "tela": "Duck",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Release",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 5
+    },
+    {
+     "nome": "Dtype",
+     "tela": "Dtype",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Grit",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 6
+    },
+    {
+     "nome": "Tremolo",
+     "tela": "Tremolo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Pattern",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 7
+    },
+    {
+     "nome": "Filter",
+     "tela": "Filter",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Filter",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 8
+    },
+    {
+     "nome": "Dual",
+     "tela": "Dual",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "T-Mode",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 9
+    },
+    {
+     "nome": "Lofi",
+     "tela": "Lofi",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Grit",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 10
+    },
+    {
+     "nome": "Pattern",
+     "tela": "Pattern",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Pattern",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "V076 corrigiu travamento do Pattern mono",
+     "ordem": 11
+    },
+    {
+     "nome": "Ice",
+     "tela": "Ice",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Pitch",
+      "Mod"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 12
+    },
+    {
+     "nome": "Reverse",
+     "tela": "Reverse",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Phaser"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 13
+    },
+    {
+     "nome": "PingPong Stereo",
+     "tela": "PingPong Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "ordem": 14
+    },
+    {
+     "nome": "Clean Stereo",
+     "tela": "Clean Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync"
+     ],
+     "ps": "tela",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 15
+    },
+    {
+     "nome": "Modern Stereo",
+     "tela": "Modern Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Mod"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 16
+    },
+    {
+     "nome": "Echo Stereo",
+     "tela": "Echo Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 17
+    },
+    {
+     "nome": "Analog Stereo",
+     "tela": "Analog Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 18
+    },
+    {
+     "nome": "Duck Stereo",
+     "tela": "Duck Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Release",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 19
+    },
+    {
+     "nome": "Dtype Stereo",
+     "tela": "Dtype Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Grit",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 20
+    },
+    {
+     "nome": "Tremolo Stereo",
+     "tela": "Tremolo Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Pattern",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 21
+    },
+    {
+     "nome": "Filter Stereo",
+     "tela": "Filter Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Filter",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 22
+    },
+    {
+     "nome": "Dual Stereo",
+     "tela": "Dual Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "T-Mode",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 23
+    },
+    {
+     "nome": "Lofi Stereo",
+     "tela": "Lofi Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Grit",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 24
+    },
+    {
+     "nome": "Pattern Stereo",
+     "tela": "Pattern Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Pattern",
+      "Speed",
+      "Depth"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "V076 corrigiu travamento do Pattern mono",
+     "ordem": 25
+    },
+    {
+     "nome": "Ice Stereo",
+     "tela": "Ice Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Pitch",
+      "Mod"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 26
+    },
+    {
+     "nome": "Reverse Stereo",
+     "tela": "Reverse Stereo",
+     "params": [
+      "Time",
+      "Fb",
+      "Mix",
+      "Sync",
+      "Phaser"
+     ],
+     "ps": "oficial",
+     "psComuns": "tela",
+     "nota": "",
+     "ordem": 27
+    }
+   ],
+   "paramsComuns": [
+    "Time",
+    "Fb",
+    "Mix",
+    "Sync"
+   ],
+   "paramsComunsNota": "Clean na tela: Time 1/4 (com Sync ligado, Time vira figura musical) · Fb 32 · Mix 4 · Sync on.",
+   "contagem": 27
+  },
+  "VOL": {
+   "status": "tela",
+   "nota": "",
+   "modelos": [
+    {
+     "tela": "VOL",
+     "nome": "VOL",
+     "params": [
+      "VOL"
+     ],
+     "ps": "tela",
+     "padrao": "VOL 100",
+     "nota": "normalmente ligado ao Pedal 1 A",
+     "ordem": 1
+    }
+   ],
+   "contagem": 1
+  }
+ },
+ "global": {
+  "status": "tela",
+  "secoes": [
+   {
+    "titulo": "Glob → PEDAL-1",
+    "itens": [
+     "A/B Convert: OFF / ON",
+     "Sync: OFF / ON",
+     "Pedal State: A / B"
+    ]
+   },
+   {
+    "titulo": "Glob → PEDAL-2",
+    "itens": [
+     "Pedal State: A / B"
+    ]
+   },
+   {
+    "titulo": "Glob → TAIL (global, vale para todos os presets)",
+    "itens": [
+     "Delay: OFF / Auto / Force",
+     "Reverb: OFF / Auto / Force"
+    ]
+   },
+   {
+    "titulo": "Glob → OTHER",
+    "itens": [
+     "RCH: Nor / Dry / NoCAB",
+     "USB Audio: NOR / NO / RESAMPLE / DRY",
+     "BT&USB VOL: 0–100",
+     "USB REC VOL: 0–100",
+     "P1 Toe Switch: None / Resume / Disable",
+     "P2 Toe Switch: None / Resume / Disable"
+    ]
+   },
+   {
+    "titulo": "EQ global (aba EQ)",
+    "itens": [
+     "EQ liga/desliga",
+     "LC (low cut): OFF ou frequência",
+     "HC (high cut): OFF ou frequência",
+     "4 bandas paramétricas P1–P4: Freq (padrão 100 / 750 / 1.6k / 4.0k) · Q (padrão 0.7) · Gain (dB, ±20)",
+     "Share EQ / Import EQ"
+    ]
+   },
+   {
+    "titulo": "Looper",
+    "itens": [
+     "Rec Vol 0–100",
+     "Play Vol 0–100",
+     "Auto Rec: OFF / ONCE / HOLD",
+     "Auto Gate (número)",
+     "POS: HEAD / TAIL",
+     "Drum Sync: OFF / ON-1 / ON-2"
+    ]
+   },
+   {
+    "titulo": "Drum",
+    "itens": [
+     "Play Drum",
+     "VOL 0–100",
+     "Drum BPM (TAP)",
+     "Bpm Sync: off / on"
+    ]
+   }
+  ]
+ },
+ "verificacao": {
+  "nomesNaoEncontradosNoEditor": [
+   "DS: parâmetro \"Gate Mode\"",
+   "DS: parâmetro \"HiMid Freq\"",
+   "DS: parâmetro \"LoMid Freq\"",
+   "FX: parâmetro \"Dry Level\"",
+   "FX: parâmetro \"High Level\"",
+   "FX: parâmetro \"Low Level\"",
+   "REV: parâmetro \"Mod Depth\""
+  ],
+  "avisos": []
+ }
+}

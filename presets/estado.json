@@ -1,0 +1,389 @@
+{
+  "versao": 1,
+  "situacao": {
+    "1": "montado",
+    "2": "montado",
+    "3": "montado",
+    "4": "montado",
+    "5": "montado",
+    "6": "montado",
+    "7": "montado",
+    "8": "montado",
+    "9": "aprovado",
+    "10": "aprovado",
+    "11": "aprovado",
+    "12": "aprovado",
+    "13": "aprovado",
+    "14": "aprovado",
+    "15": "montado",
+    "16": "montado",
+    "17": "aprovado",
+    "18": "aprovado",
+    "19": "aprovado",
+    "20": "montado",
+    "21": "aprovado",
+    "22": "aprovado",
+    "23": "aprovado",
+    "24": "aprovado",
+    "25": "montado",
+    "26": "montado",
+    "27": "aprovado",
+    "28": "aprovado",
+    "29": "montado",
+    "30": "aprovado",
+    "31": "aprovado",
+    "32": "montado",
+    "33": "montado",
+    "34": "montado",
+    "35": "montado",
+    "36": "montado"
+  },
+  "passos": {
+    "9": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "10": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "11": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "12": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "13": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "14": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "15": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "16": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "17": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "18": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "notas": {
+    "9": [
+      {
+        "id": "rev-20261208-9",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Volume muito baixo: subi o Preset Vol para 90. Ficou bom."
+      }
+    ],
+    "10": [
+      {
+        "id": "rev-20261208-10",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Volume bom (60). Aprovado."
+      }
+    ],
+    "11": [
+      {
+        "id": "rev-20261208-11",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Volume bom, subi um pouco para 70."
+      }
+    ],
+    "12": [
+      {
+        "id": "rev-20261208-12",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Subi o Preset Vol para 80. Bom."
+      }
+    ],
+    "13": [
+      {
+        "id": "rev-20261208-13",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Alto demais: Preset Vol 40."
+      }
+    ],
+    "14": [
+      {
+        "id": "rev-20261208-14",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Alto demais: Preset Vol 30 (ainda um pouco alto)."
+      }
+    ],
+    "15": [
+      {
+        "id": "rev-20261208-15",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Muito alto (Vol 20) e EXTREMAMENTE chiado, até com o vento nas cordas; tocando disfarça, mas parado chia. Revisado por Claude (gate, menos boost e agudo): retestar."
+      }
+    ],
+    "16": [
+      {
+        "id": "rev-20261208-16",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Bom, mas falta algo: embolado, sem definição. Revisado por Claude (definição + anti-chiado, Vol 25): retestar."
+      }
+    ],
+    "17": [
+      {
+        "id": "rev-20261208-17",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Bom no geral; Preset Vol 40."
+      }
+    ],
+    "18": [
+      {
+        "id": "rev-20261208-18",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Gostei; Preset Vol 40."
+      }
+    ],
+    "19": [
+      {
+        "id": "rev-20261208-19",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Bom; Preset Vol 40."
+      }
+    ],
+    "20": [
+      {
+        "id": "rev-20261208-20",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Muito alto (Vol 30). Embola tudo em riff rápido; só dá para riffs lentos. Revisado por Claude (TS-9 boost no lugar do DS-1): retestar."
+      }
+    ],
+    "21": [
+      {
+        "id": "rev-20261208-21",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Bom; precisei subir o Preset Vol para 90."
+      }
+    ],
+    "22": [
+      {
+        "id": "rev-20261208-22",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Bom; um pouco alto, Preset Vol 50."
+      }
+    ],
+    "23": [
+      {
+        "id": "rev-20261208-23",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Volume 65 está bom."
+      }
+    ],
+    "24": [
+      {
+        "id": "rev-20261208-24",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Interessante, legal; subi o Preset Vol para 70."
+      }
+    ],
+    "25": [
+      {
+        "id": "rev-20261208-25",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Extremamente alto: Preset Vol 20. O pedal do wah está ao contrário: o som bom fica no fim do curso; quero que vá de 0 a 100 no sentido certo. Faixa invertida (100 → 0): testar."
+      }
+    ],
+    "26": [
+      {
+        "id": "rev-20261208-26",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Meio agudo, meio médio, muito rasgado; quero mais grave. Revisado por Claude: retestar."
+      }
+    ],
+    "27": [
+      {
+        "id": "rev-20261208-27",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Cheio, legalzinho; Preset Vol 25."
+      }
+    ],
+    "28": [
+      {
+        "id": "rev-20261208-28",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Muito bom mesmo, muito parecido com a música; Preset Vol 25."
+      }
+    ],
+    "29": [
+      {
+        "id": "rev-20261208-29",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Muito bom; Preset Vol 20. Um pouquinho chiado (talvez falta de abafar as cordas). Gate um pouco maior: retestar."
+      }
+    ],
+    "30": [
+      {
+        "id": "rev-20261208-30",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Bom no geral; Preset Vol 25."
+      }
+    ],
+    "31": [
+      {
+        "id": "rev-20261208-31",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Bom no geral; Preset Vol 40."
+      }
+    ],
+    "32": [
+      {
+        "id": "rev-20261208-32",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Não comentado na revisão; Preset Vol baixado para 25 para alinhar aos outros de alto ganho: conferir."
+      }
+    ],
+    "33": [
+      {
+        "id": "rev-20261208-33",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Surpreendeu, parece violão de verdade, mas muito estridente e estalado; Vol 30. Agudos domados por Claude: retestar."
+      }
+    ],
+    "34": [
+      {
+        "id": "rev-20261208-34",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Parece um pouco guitarra; provavelmente não há muito o que fazer."
+      }
+    ],
+    "35": [
+      {
+        "id": "rev-20261208-35",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Preset Vol 30. Recebeu o mesmo agudo contido do 33: retestar."
+      }
+    ],
+    "36": [
+      {
+        "id": "rev-20261208-36",
+        "data": "2026-12-08",
+        "texto": "Revisão de ouvido 08/12: Sem observação. Recebeu o mesmo agudo contido do 33: retestar."
+      }
+    ]
+  },
+  "pendencias": {
+    "backup-fabrica": true,
+    "testes-dzh": true,
+    "calibrar": true
+  }
+}

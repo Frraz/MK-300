@@ -1,0 +1,5 @@
+# Meus timbres
+
+- **`banco-NN-*.md`**: as fichas dos bancos em uso (3 a 8). São **geradas** pelo app a partir de `presets/presets.json`, a cada vez que você salva um preset. Não edite aqui: edite no app (veja `start.md`), que valida tudo contra a base V076 antes de gravar.
+- **`arquivo/`**: fichas antigas (Pack Rock/Metal 081–104, Débil Metal 105–106, LD Cherry 107, BIF 108–109). Os slots 081–109 foram liberados em 07/12/2026; as ideias boas foram para os bancos novos.
+- Fichas feitas à mão (opcional): copie `templates/ficha-de-timbre.md` com o nome `NNN-NOME.md` e rode `docs/base-de-dados/validar.js` para conferir.

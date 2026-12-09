@@ -1,0 +1,6 @@
+.mk300.pid
+.mk300.log
+node_modules/
+dist/
+telas/
+.mk300.modo

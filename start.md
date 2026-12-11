@@ -1,80 +1,90 @@
-# Iniciar o app MK-300
+# Iniciar e parar o app MK-300
 
-O app roda **no seu computador** (nada vai para a internet) e abre no navegador em **http://127.0.0.1:5300**.
-Nele você vê e **edita** os presets (knobs, troca de modelo, validação V076 ao vivo), anota o diário de cada timbre, compara presets, consulta a base V076, os ajustes globais e o guia.
+O app roda **no seu computador**: nada vai para a internet. Ele abre em **http://127.0.0.1:5300**.
+
+Nele você:
+- vê e **edita** os presets (knobs, troca de modelo, validação V076 ao vivo);
+- anota o diário de cada timbre;
+- compara presets;
+- gera os arquivos para a pedaleira;
+- **mede** os presets pela USB;
+- consulta a base V076, os ajustes globais e este guia.
+
+## Ubuntu (o jeito principal)
+
+### Pelos ícones
+- **Abrir MK-300** (área de trabalho ou menu de aplicativos): liga o app, se ainda não estiver ligado, e abre numa janela própria do Brave.
+- **Parar MK-300**: desliga o app. No menu de aplicativos, é o clique direito em **MK-300** → **Parar MK-300**.
+- Ao clicar, aparece uma notificação dizendo o que aconteceu.
+
+**Os ícones sumiram ou você mudou a pasta de lugar?** Recrie com:
+```bash
+bash atalhos/instalar-ubuntu.sh
+```
+Se um ícone da área de trabalho aparecer com um X ou não abrir: clique direito → **Permitir execução**.
+
+### Pelo terminal (na pasta MK-300)
+```bash
+bash start.sh        # liga e abre no navegador padrão
+bash stop.sh         # desliga
+bash atalhos/mk300.sh            # o mesmo do ícone Abrir
+bash atalhos/mk300.sh --parar    # o mesmo do ícone Parar
+```
+
+### Só na primeira vez: Node.js 20 ou mais novo
+O `nodejs` do `apt` costuma ser antigo; use o NodeSource:
+```bash
+sudo apt update && sudo apt install -y curl
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+sudo apt install -y nodejs
+node -v    # tem que mostrar v20 ou mais
+```
+Na primeira vez que abrir, o app instala as dependências (precisa de internet, 1–2 minutos). Das próximas vezes ele sobe em poucos segundos.
 
 ## Windows 11
+1. **Só na primeira vez:** instale o Node.js. No PowerShell, rode `winget install OpenJS.NodeJS.LTS`, depois feche e abra o PowerShell de novo.
+2. **Ligar:** duplo clique em **`start.cmd`**, na pasta MK-300. O navegador abre sozinho; se não abrir, entre em http://127.0.0.1:5300.
+3. **Desligar:** duplo clique em **`stop.cmd`**.
 
-1. **Só na primeira vez:** instale o Node.js (versão 20 ou mais nova). Abra o PowerShell e rode:
-   ```
-   winget install OpenJS.NodeJS.LTS
-   ```
-   Feche e abra o PowerShell de novo depois de instalar. *(Neste PC ele já está instalado.)*
-2. Dê **duplo clique em `start.cmd`** (na pasta MK-300).
-   Ou, no terminal, dentro da pasta MK-300:
-   ```
-   .\start.cmd
-   ```
-3. O navegador abre sozinho. Se não abrir, entre em **http://127.0.0.1:5300**.
-
-Na primeira vez ele instala as dependências (precisa de internet, 1–2 minutos). Das próximas vezes, sobe em poucos segundos.
-
-## Ubuntu
-
-1. **Só na primeira vez:** instale o Node.js 20 ou mais novo. O `nodejs` do `apt` do Ubuntu costuma ser antigo; use o NodeSource:
-   ```bash
-   sudo apt update && sudo apt install -y curl
-   curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
-   sudo apt install -y nodejs
-   node -v    # tem que mostrar v20 ou mais
-   ```
-2. Na pasta MK-300:
-   ```bash
-   bash start.sh
-   ```
-   (ou `./start.sh`; se reclamar de permissão: `chmod +x start.sh stop.sh` uma vez)
-3. O navegador abre sozinho (`xdg-open`). Se não abrir, entre em **http://127.0.0.1:5300**.
+> A aba **Medir** precisa do Brave, Chrome ou Edge (Web MIDI). No Windows, o app não mexe no volume do sistema: deixe a entrada e a saída "MK300" em 100%.
 
 ## Ver no celular, tablet ou outro PC (rede local)
+Use o **start-rede** no lugar do start: **`start-rede.cmd`** no Windows, `bash start-rede.sh` no Ubuntu. O app continua no seu computador, mas os aparelhos **no mesmo Wi-Fi/roteador** também abrem e editam os presets.
 
-Use o **start-rede** no lugar do start. O app continua no seu computador, mas os aparelhos **conectados ao mesmo Wi-Fi/roteador** passam a abrir e editar os presets também.
+A janela mostra o endereço para os outros aparelhos, por exemplo `http://192.168.1.4:5300/`. Salve nos favoritos do celular. O número muda se o roteador der outro IP ao PC: rode o start-rede de novo para ver o atual.
 
-- **Windows:** duplo clique em **`start-rede.cmd`**.
-  - Na primeira vez o Windows pede permissão de administrador para liberar a porta 5300 no Firewall: clique em **Sim**.
-  - Se aparecer o aviso do Firewall sobre o "Node.js", marque **Redes privadas** e clique em **Permitir**.
-- **Ubuntu:** `bash start-rede.sh`
-  - O Ubuntu de desktop costuma vir com o firewall desligado. Se você ligou o `ufw`, libere a porta uma vez: `sudo ufw allow 5300/tcp`
-
-A janela mostra o endereço para os outros aparelhos, por exemplo:
-```
-Nos outros aparelhos da mesma rede (celular, tablet, outro PC), abra no navegador:
-   http://192.168.1.4:5300/
-```
-Digite esse endereço no navegador do celular (dica: salve nos favoritos ou "Adicionar à tela inicial"). O número muda se o roteador der outro IP ao PC; rode o start-rede de novo para ver o atual. No Windows, `ipconfig` também mostra (linha "Endereço IPv4").
-
-Para voltar a ficar só no seu computador: rode o **stop** e depois o **start** normal.
+Para voltar a ficar só no seu computador: **stop** e depois o **start** normal.
 
 **Não abre no celular?**
-- O celular está no **mesmo Wi-Fi** que o PC (não no 4G/5G, nem numa rede de visitantes)?
-- Windows: a rede do PC precisa ser **Privada** (Configurações → Rede e Internet → Wi-Fi → sua rede → Tipo de perfil de rede → Privada). Em rede Pública o Firewall bloqueia, de propósito.
-- Se você clicou em "Cancelar" no aviso do Firewall, o Windows criou um bloqueio para o Node.js: abra "Permitir um aplicativo pelo Firewall do Windows" e marque **Node.js** em **Privada**.
+- O celular está no **mesmo Wi-Fi** que o PC? Não pode ser 4G/5G nem uma rede de visitantes.
+- **Windows:**
+  - na primeira vez ele pede permissão de administrador para liberar a porta 5300 no Firewall: clique em **Sim**;
+  - a rede do PC precisa ser **Privada** (Configurações → Rede e Internet → Wi-Fi → sua rede → Tipo de perfil de rede);
+  - se você recusou o aviso do Firewall, vá em "Permitir um aplicativo pelo Firewall do Windows" e marque **Node.js** em **Privada**.
+- **Ubuntu com `ufw` ligado:** `sudo ufw allow 5300/tcp`, uma vez.
 
-> **Cuidado:** no modo rede, **qualquer pessoa no mesmo Wi-Fi** pode abrir e **alterar** seus presets (não tem senha). Em casa, tudo bem. Em rede pública ou de visitantes (igreja, café, hotel), use o start normal. Se algo for alterado sem querer, as cópias ficam em `presets/historico/`.
-
-> Copiou a pasta do Windows para o Ubuntu (ou o contrário)? Não precisa fazer nada: o start percebe e reinstala a pasta `app/node_modules` do jeito certo para aquele sistema.
+> **Cuidado:** no modo rede, **qualquer pessoa no mesmo Wi-Fi** pode abrir e **alterar** seus presets, porque não tem senha. Em casa, tudo bem. Em rede pública ou de visitantes (igreja, café, hotel), use o start normal. Se algo for alterado sem querer, as cópias ficam em `presets/historico/`.
 
 ## Bom saber
+**Ligar e desligar**
+- O app **continua rodando** depois que você fecha a janela do navegador ou do terminal. Ele só para com **Parar MK-300** ou com o stop.
+- Abrir com o app já ligado só abre a janela de novo.
+- **Antes de parar:** se estiver no meio de uma edição, clique em **Salvar**. O que não foi salvo no editor se perde. O que foi salvo já está nos arquivos: parar não apaga nada.
+- "O app não estava rodando" quer dizer que não havia nada para parar.
 
-- O app **continua rodando** depois que você fecha a janela do terminal. Para parar, veja [stop.md](stop.md).
-- Rodar o start com o app já aberto só abre o navegador de novo.
-- Para não abrir o navegador: `start.cmd --sem-navegador` (Windows) ou `bash start.sh --sem-navegador` (Ubuntu).
-- O app grava em arquivos da pasta:
-  - `presets/presets.json`: seus presets (o app valida contra a V076 **antes** de gravar; com erro, não grava);
-  - `presets/historico/`: uma cópia automática a cada salvamento (guarda as 60 últimas);
-  - `presets/estado.json`: situação (a montar / montado / aprovado), passos marcados, diário e pendências;
-  - `meus-timbres/banco-NN-*.md`: as fichas dos bancos, refeitas a cada salvamento (para ler e imprimir fora do app).
-- Editou um `.md` do guia? O app mostra a mudança na hora, sem reiniciar.
-- Atalhos: **Ctrl+K** (ou `/`) busca presets, modelos e capítulos; no editor, **Ctrl+S** salva e **Ctrl+Z** desfaz.
-- Deu problema? O registro fica em `app/.mk300.log`.
-- `app/node_modules` é de cada computador (Windows e Ubuntu têm binários diferentes) e não vai para o git. Se você copiar a pasta de um sistema para o outro, o start percebe e reinstala as dependências sozinho.
-- Ficam só no computador, fora do GitHub: `Downloads/` (apps M-EFCS e M-UPGRADE), `Prints/` e `temp/` (veja `.gitignore`).
+**O que o app grava**
+- `presets/presets.json`: seus presets. O app valida contra a V076 **antes** de gravar; com erro, não grava.
+- `presets/historico/`: uma cópia automática a cada salvamento. Guarda as 60 últimas e nunca apaga as cópias com nome escrito à mão.
+- `presets/estado.json`: situação (a montar / montado / aprovado), passos marcados, diário e pendências.
+- `meus-timbres/banco-NN-*.md`: as fichas dos bancos, refeitas a cada salvamento.
+- `medicao/`: gravações e resultados da aba Medir.
+
+**Problemas**
+- O registro fica em `app/.mk300.log`.
+- A porta 5300 continua ocupada depois do stop (raro)? Reinicie o computador, ou rode `pkill -f scripts/servidor.mjs` no Ubuntu.
+- Copiou a pasta do Windows para o Ubuntu, ou o contrário? Não precisa fazer nada: o start percebe e reinstala a pasta `app/node_modules` do jeito certo para aquele sistema.
+
+**Atalhos**
+- **Ctrl+K** (ou `/`) busca presets, modelos e capítulos.
+- No editor: **Ctrl+S** salva e **Ctrl+Z** desfaz.
+- Editou um `.md` do guia? O app mostra a mudança na hora.

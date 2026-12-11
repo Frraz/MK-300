@@ -39,6 +39,8 @@ Padronize o **CTRL** em todos os presets "de palco":
 ## Princípio 3: volume de referência (o mais importante na igreja)
 
 Todos os presets devem ter o **mesmo volume percebido** (exceto o LEAD, que deve ficar **+2 a +3 dB**, ou ~**+5 a +10** no Preset Vol).
+
+> **Agora dá para medir em vez de ouvir:** a aba **Medir** do app grava cada preset pela USB e mostra quantos dB ele está acima ou abaixo da régua (os cleans de fábrica 1 e 5), com o Preset Vol sugerido. Veja [20 · Medição dos presets](20-medicao-dos-presets.md). O roteiro de ouvido abaixo continua valendo para o volume real no PA.
 1. Escolha um preset de referência (o CLEAN principal) e deixe o **Preset Vol** em ~60.
 2. Toque cada preset na mesma dinâmica e iguale o volume pelo **Preset Vol** (Dial 1 na HOME) ou por **CtrlA/CtrlB ±5**.
 3. Faça isso **no volume real de uso** (no PA ou no fone), porque o ouvido muda com o volume.
@@ -59,7 +61,8 @@ Todos os presets devem ter o **mesmo volume percebido** (exceto o LEAD, que deve
 | **9** | 033–036 | Violão (acústicos) | 033 VL JUMBO · 034 VL NYLON · 035 VL 12CORD · 036 VL LOUVOR |
 | **10** | 037–040 | Igreja pentecostal | 037 AD CLEAN · 038 AD BASE · 039 AD PESADO · 040 AD SOLO |
 | **11** | 041–044 | Músicas 3 | 041 FIEL VIDA (Rose Nascimento) · 042–044 livres |
-| **12–40** | 045–160 | Livres | Próximas músicas, estudo, gravação, laboratório de capturas |
+| **12–39** | 045–156 | Livres | Próximas músicas, estudo, gravação, laboratório de capturas |
+| **40** | 157–160 | Ferramentas | 157–159 livres · **160 CALIBRA**: todos os blocos desligados, usado pela aba **Medir** ([20](20-medicao-dos-presets.md)). Não é para tocar nem mudar |
 
 > **Antes de reorganizar:** faça um "Share all presets" e guarde com data no nome (ex.: `packs/2026-12-06 MK300_AllPresets (pedaleira antes das fichas).adzh`, já feito). Eles também podem ser restaurados pelo editor a qualquer momento, e a lista completa está em [13](13-presets-de-fabrica.md).
 
@@ -85,15 +88,17 @@ A tela mostra o nome grande; nomes curtos leem melhor.
 
 ## Estrutura de pastas no PC (nesta pasta MK-300)
 
+A árvore completa está no [README](../README.md#estrutura-da-pasta). As pastas de timbre:
+
 ```
 MK-300/
-├─ meus-timbres/              ← fichas de timbre (.md) que você preencher
-├─ packs/                     ← exports de "todos os presets" (um arquivo por pack)
-│   ├─ 2026-11-30 Fabrica AM4 original
-│   ├─ Igreja v1
-│   └─ Estudo v1
+├─ presets/presets.json       ← a fonte dos presets (editada pelo app)
+├─ meus-timbres/              ← fichas dos bancos (geradas pelo app) e arquivo/ com as antigas
+├─ dzh/backup/                ← "Share all" da pedaleira, com data no nome
+├─ packs/                     ← exports de "todos os presets" para guardar ou compartilhar
 ├─ capturas-e-irs/            ← NAM/AM4 e IRs (WAV) usados pelos seus presets
-├─ global-eq/                 ← EQ-Igreja, EQ-Fone, EQ-Amp
+├─ global-eq/                 ← um Global EQ por lugar (EQ-Fone, EQ-Igreja, EQ-Amp)
+├─ medicao/                   ← gravações e resultados da aba Medir
 └─ backups/                   ← backup completo antes de cada atualização de firmware
 ```
 

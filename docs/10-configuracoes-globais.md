@@ -61,6 +61,8 @@ O banco 10 (037–040) já segue isso. Valores de partida para o fone e roteiro 
 
 ## Re-Amp na DAW, passo a passo
 
+> Para **medir os presets** (volume e equilíbrio tonal), não precisa de DAW: a aba **Medir** do app faz todo o re-amp sozinha, comandando a pedaleira por MIDI. Veja [20 · Medição dos presets](20-medicao-dos-presets.md).
+
 1. Na DAW: faixa 1 = playback. Deixe **BT&USB VOL = 100** e controle o volume pela DAW.
 2. **GLOB → Other → USB Audio = Dry.** A pedaleira manda a guitarra **seca** para o PC enquanto você ouve com efeitos.
 3. **USB Rec Vol = 50.** Grave a guitarra seca na faixa 2.
@@ -73,6 +75,7 @@ O banco 10 (037–040) já segue isso. Valores de partida para o fone e roteiro 
 - Entradas: **DIN de 5 pinos, USB-MIDI e BLE MIDI.** **Só recebe** (não envia).
 - **Canal 1** nos exemplos oficiais (status B0 = CC no canal 1).
 - **Program Change:** troca de preset. Um preset por número de PC é o comportamento esperado; confirme o deslocamento 0/1 no seu controlador.
+- **O app usa o MIDI pela USB** na aba Medir: CC59 (USB Audio), CC60 (BT&USB VOL), CC61 (USB Rec Vol), CC0 + Program Change (preset). ❓ Até 11/12/2026 nenhum deles tinha sido testado na sua unidade. A etapa 1 da aba prova cada um pelo som que volta, e o deslocamento do Program Change é confirmado olhando a tela.
 - Valores: **≥64 = ON / executar, <64 = OFF.**
 
 ### Tabela oficial de CC (MK300 MIDI Control Mapping Table)

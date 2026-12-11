@@ -2,7 +2,7 @@
 // Edite AQUI e rode:  construir-base.js  (gera mk300-v076.json e docs/18-base-de-dados-mk300.md)
 //
 // Status de cada informação (do mais forte para o mais fraco):
-//   tela     = visto nos prints do app MK300 v76 (07/12/2026, pasta Prints/)
+//   tela     = visto nos prints do app MK300 v76 (07/12/2026; transcritos no doc 18, imagens removidas em 11/12/2026)
 //   aparelho = conferido pelo usuário na pedaleira V076 (06/12/2026)
 //   oficial  = documento oficial M-VAVE (Effects Description V69+, NEW DS LIST V073, notas de versão),
 //              ainda não visto na tela da V076

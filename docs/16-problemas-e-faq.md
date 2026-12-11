@@ -35,7 +35,7 @@
 | Não sai som pelo lado R | Confira **RCH** (Nor = estéreo; Dry ou NoCAB mudam o R). Em mono, use **só o L** |
 | Nada soa ao tocar a guitarra, gravando no PC | O **USB Audio está em Resample** (Re-Amp bloqueia a entrada). Volte para Nor ou No |
 | A gravação no PC sai com a música junto | USB Audio = **Nor** (loopback). Para gravar só a guitarra, use **No** |
-| Volume da gravação USB baixo ou alto | **USB Rec Vol** (50 = 0 dB) |
+| Volume da gravação USB baixo ou alto | **USB Rec Vol**. ❓ A faixa é enorme na sua unidade (50 = fraco, 100 = estoura). Na aba **Medir**, o teste de nível sugere o valor certo |
 
 ## Presets e globais
 
@@ -59,6 +59,20 @@
 | Pedaleira não liga direito depois da atualização | O 1º boot pode levar ~3 min (autoteste, V059). Se travar: **modo RECOVERY** (segurar CtrlA + CtrlB ao ligar, V076) e reparar pelo M-EFCS |
 | O celular não conecta depois da atualização | No Bluetooth do celular, "esqueça" o MK-300 e pareie de novo |
 | O app não mostra recursos novos (AM4, NAM, reverbs estéreo) | Atualize o app/editor |
+
+## App e medição (aba Medir)
+
+| Problema | Solução |
+|---|---|
+| O ícone **Abrir MK-300** não faz nada | Espere uns segundos: na primeira vez ele instala o que precisa. Se aparecer "O app não subiu", veja `app/.mk300.log`. Recrie os ícones com `bash atalhos/instalar-ubuntu.sh` ([start](../start.md)) |
+| O ícone tem um X ou abre como texto | Clique direito no ícone → **Permitir execução** |
+| "A MK300 não aparece como entrada de áudio" | Cabo USB firme. Recarregue a página. No Ubuntu, a MK300 tem que aparecer em Configurações → Som |
+| "O navegador bloqueou o MIDI" | No Brave: cadeado ao lado do endereço → **Dispositivos MIDI** → Permitir, e recarregue. Use Brave, Chrome ou Edge (o Firefox não serve) |
+| No teste do USB Audio, o chiado volta também em "No" | O MIDI não está trocando o modo (CC59). Troque à mão (GLOB → Other → USB Audio) e avise o Claude |
+| A tela mostra outro preset no lugar do 160 CALIBRA | O CALIBRA ainda não foi importado: app → Pedaleira → lote com o 160 → Import all |
+| "Isto não é a guitarra seca" | O modo Dry não pegou: confira GLOB → Other → USB Audio |
+| Os pesados saem "aproximados" no resultado | O som do PC chega na pedaleira mais baixo que a guitarra. Os cleans medem certo; a diferença aparece em [20](20-medicao-dos-presets.md) |
+| A guitarra ficou muda depois de medir | A pedaleira ficou em **Resample**. Clique em **Voltar ao normal** na aba Medir, ou GLOB → Other → USB Audio = Nor |
 
 ## MIDI
 

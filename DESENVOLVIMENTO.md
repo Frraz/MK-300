@@ -1,0 +1,91 @@
+# Desenvolvimento
+
+Como o projeto é montado, como rodar e testar, e as convenções a seguir. Para **usar** o app, veja [start.md](start.md). Para saber **em que pé está** o projeto, veja [ESTADO-DO-PROJETO.md](ESTADO-DO-PROJETO.md).
+
+## Visão geral
+- O app é **Vite + React 19 + TypeScript**, em `app/`. Roda só na máquina, em http://127.0.0.1:5300.
+- **Não há banco de dados.** A API é um plugin do Vite (`app/server/api.ts`) que lê e grava arquivos da pasta do projeto: JSON e Markdown.
+- O guia é a pasta `docs/`, lida direto pelo app: editou um `.md`, a aba Guia mostra na hora.
+
+```
+app/
+├─ src/                 interface (navegador)
+│  ├─ main.tsx          rotas
+│  ├─ dados.tsx         contexto: presets + estado, pedir(), salvarPreset()
+│  ├─ docs.ts           quais .md entram na aba Guia e em que grupo (grupoDe)
+│  ├─ paginas/          uma página por aba (Painel, Presets, PresetVer, Editor, Comparar, Pedaleira, Medir, Base, Globais, Guia)
+│  ├─ componentes/      Layout (abas do topo), Pecas, Knob, Paleta (Ctrl+K), Medidor, DiagramaAcorde…
+│  └─ medir/            aba Medir: audio.ts (Web Audio + AudioWorklet), midi.ts (Web MIDI), passos.ts (procedimentos), roteiro.ts, servidor.ts
+├─ shared/              usado pelo navegador, pelo servidor e pelos testes
+│  ├─ tipos.ts          Preset, ArquivoPresets, BaseDB…
+│  ├─ validar.ts        regras da V076 (a validação de verdade)
+│  ├─ formato.ts        banco/letra de um slot, faixas de slots, figuras de tempo
+│  ├─ dzh.ts            ler/escrever o formato binário .dzh/.adzh
+│  ├─ dzh-mapa.ts       preset ⇄ .dzh, lote seguro sobre um backup
+│  ├─ analise-audio.ts  LUFS (BS.1770), espectro em 1/3 de oitava, alinhamento, WAV
+│  └─ medicao.ts        régua de volume, famílias, ganho do re-amp, relatório
+├─ server/
+│  ├─ api.ts            /api/dados, /api/presets/:slot, /api/presets/volumes, /api/estado, /api/historico
+│  ├─ dzh-api.ts        /api/dzh/* (ler, prévia, lote, baixar)
+│  ├─ medicao-api.ts    /api/medicao/* (arquivos de medicao/, volumes do Linux)
+│  └─ fichas.ts         gera meus-timbres/banco-NN-*.md
+├─ scripts/             start/stop/servidor (.mjs), gerar-fichas, telas (screenshots), testes de navegador
+└─ testes/              vitest: validar, dzh, dzh-mapa, api (numa cópia temporária), analise-audio, interface
+```
+
+## Dados: quem lê e quem grava
+| Arquivo | Grava | Observação |
+|---|---|---|
+| `presets/presets.json` | app (`PUT /api/presets/:slot`, `POST /api/presets/volumes`) | valida com `validar.ts` antes; faz backup em `presets/historico/` |
+| `presets/historico/` | app | guarda os 60 automáticos mais novos (`presets-AAAAMMDD-HHMMSS.json`); **nunca** apaga os de nome manual |
+| `presets/estado.json` | app (`PUT /api/estado`) | situação, passos, diário, pendências |
+| `meus-timbres/banco-NN-*.md` | app, a cada salvamento (`npm run fichas` refaz) | não editar à mão |
+| `docs/base-de-dados/mk300-v076.json` e `docs/18-…md` | `node docs/base-de-dados/construir-base.js` | fonte: `definicoes.js` |
+| `dzh/gerados/` | app (aba Pedaleira) | `dzh/amostras/` e `dzh/backup/` vêm da pedaleira e **nunca** são apagados |
+| `medicao/` | app (aba Medir) e `medicao/medir.py` | `.wav` fora do git (`medicao/.gitignore`) |
+
+## Comandos (dentro de `app/`)
+| Comando | Para quê |
+|---|---|
+| `npm run dev` | servidor de desenvolvimento em primeiro plano (o mesmo da porta 5300) |
+| `npm start` / `npm run stop` | o mesmo do start/stop da raiz, em segundo plano |
+| `npm test` | todos os testes (vitest). **Precisa passar antes de cada commit** |
+| `npm run check` | TypeScript sem emitir (tsc). **Precisa passar antes de cada commit** |
+| `npm run fichas` | refaz as fichas de `meus-timbres/` |
+| `npm run telas [rota…]` | screenshots desktop/celular com o Playwright (app rodando); saem em `app/telas/`, fora do git |
+| `npm run teste:interface` / `teste:pedaleira` | testes de navegador (app rodando) |
+
+- Node 20 ou mais novo.
+- Os testes de áudio usam as gravações reais de `medicao/di/` quando elas existem; sem elas, esses casos são pulados.
+
+## Convenções
+- **Português** nos nomes (funções, variáveis, arquivos) e em todos os textos. Termos da pedaleira ficam como na tela: Gain, Level, High Cut, Preset Vol.
+- **A tela vence.** A ordem é tela da pedaleira > PDF oficial > internet. O que é duvidoso leva ❓ na documentação e `ps: 'duvida'` na base, e não vira regra.
+- **Nada de presets de fábrica:** os slots 1–8 são só consulta (o servidor recusa mudanças em lote neles).
+- **Toda escrita em `presets/` passa pelo servidor**, que valida e faz backup. Nada de escrever o JSON à mão sem antes copiar para `presets/historico/presets-AAAA-MM-DD-motivo.json`.
+- **Nada é apagado sem a aprovação do usuário:** backups, amostras e gravações nunca.
+- **Interface para iniciante:** texto curto e direto, sem jargão sem explicação, e o app faz e prova o passo em vez de pedir para o usuário configurar.
+- Acessibilidade: alvos de 44 px, `aria-*` nos medidores e nas abas, foco visível.
+- Estilo: `app/src/estilo.css` (variáveis de cor em `:root`, tema claro/escuro). Reaproveite `.btn`, `.callout`, `.passo-card`, `.tabela-rolar`, `.pilula`…
+
+## Como adicionar…
+- **Um capítulo do guia:**
+  1. crie `docs/NN-nome.md`, começando com `# NN · Título`;
+  2. ponha no índice do `README.md`;
+  3. se o grupo não sair certo sozinho, ajuste `grupoDe` em `app/src/docs.ts`.
+- **Uma aba:**
+  1. página em `app/src/paginas/`;
+  2. rota em `app/src/main.tsx`;
+  3. item em `ABAS` de `app/src/componentes/Layout.tsx`.
+- **Uma rota da API:**
+  1. num módulo de `app/server/`, ligado em `api.ts`;
+  2. documente no comentário do topo;
+  3. teste em `app/testes/api.test.ts`, que roda numa cópia temporária.
+- **Um preset:** pelo app (Presets → Novo). Depois a aba Pedaleira gera o lote para o Import all.
+
+## Git
+- Ramo `main`, remoto `github.com/Frraz/MK-300`. Commits pequenos, por assunto, com mensagem em português.
+- Fora do git:
+  - `Downloads/`, `temp/` e `node_modules/`;
+  - `app/telas/` e os arquivos `app/.mk300.*`;
+  - os `.wav` de `medicao/` (ver `.gitignore`).

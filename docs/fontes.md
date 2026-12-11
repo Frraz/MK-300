@@ -20,7 +20,7 @@ Pesquisa feita em **30/11/2026**. Firmware mais recente nessa data: **V076 (23/1
 | Firmware MK300.fwsc | https://yms-file-store.oss-cn-hongkong.aliyuncs.com/software/firmware/MK300.fwsc |
 
 ## Prints do app (fonte principal da base de dados, 07/12/2026)
-- 62 capturas de tela do app MK300 v76 (pasta `Prints/`), com todas as listas de modelos (WAH, FX, GATE, DS, AMP, CAB, EQ, MOD, REV, DLY, VOL) e as telas Glob, EQ global, Looper e Drum. Transcritas em [18 · Base de dados](18-base-de-dados-mk300.md). **Quando houver conflito, a tela vence** o PDF oficial, o editor e a internet.
+- 62 capturas de tela do app MK300 v76, com todas as listas de modelos (WAH, FX, GATE, DS, AMP, CAB, EQ, MOD, REV, DLY, VOL) e as telas Glob, EQ global, Looper e Drum. Transcritas em [18 · Base de dados](18-base-de-dados-mk300.md) (as imagens foram removidas em 11/12/2026, depois de transcritas). **Quando houver conflito, a tela vence** o PDF oficial, o editor e a internet.
 
 ## Arquivos locais analisados
 - `Downloads/M-EFCS/` (editor 3.11): dados de fábrica `mk300_am3/am4_preset.bin`, `mk300_am3/am4_ampCab.bin`, `mk300_drum.bin`, `urm1000_am3_preset.bin`; textos da interface (calibração, toe switch, restore, TONE3000, estudo).

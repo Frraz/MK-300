@@ -1,24 +1,41 @@
-# M-VAVE MK-300: guia completo
+# M-VAVE MK-300: guia completo e estúdio de presets
 
-Base de conhecimento pessoal para **usar a MK-300 e criar timbres** (igreja/ao vivo, estudo e gravação).
-Firmware de referência: **V076 (23/11/2026)**, ainda a versão mais recente em **06/12/2026** (conferido no servidor oficial), e a mesma que está em `Downloads/MK300.fwsc`. Editor mais novo: **M-EFCS de 04/12/2026**, em `Downloads/M-EFCS-2026-12-04/`.
+Projeto pessoal para **usar a MK-300 e criar timbres** para igreja/ao vivo, estudo e gravação. Tem duas partes:
+- um **guia** em Markdown, nesta pasta;
+- um **app** local, que edita, gera, mede e compara os presets.
 
-> 🎛️ **App MK-300 (estúdio de presets):** duplo clique em `start.cmd` (Windows) ou `bash start.sh` (Ubuntu). Para abrir também no celular/tablet da mesma rede: `start-rede.cmd` / `bash start-rede.sh`. Veja [start.md](start.md) e [stop.md](stop.md).
-> No app: **Presets** (blocos e knobs como no app da pedaleira, modo montagem, diário do timbre), **editor** com validação V076 ao vivo, **Comparar**, **Base V076**, **Ajustes** (Glob, EQ global, Preset Vol, Pan, BPM) e este **Guia**, com busca **Ctrl+K**.
-> **Pedaleira:** gera os arquivos dos presets para o **Import current preset / Import all presets** do M-EFCS (sem montar knob por knob) e lê o que está na pedaleira para comparar com as fichas. Veja [19 · Arquivos .dzh](docs/19-formato-dzh.md).
-> Editou um `.md`? O app mostra na hora. Os presets ficam em `presets/presets.json` e são salvos pelo app (com backup automático).
+Firmware de referência: **V076 (23/11/2026)**. Editor: **M-EFCS de 04/12/2026** (em `Downloads/`).
+
+## Abrir o app
+- **Ubuntu:** ícone **Abrir MK-300** na área de trabalho, ou no menu de aplicativos. Para desligar: **Parar MK-300**.
+- **Windows:** duplo clique em `start.cmd` (para parar, `stop.cmd`).
+- Tudo sobre iniciar, parar, primeira instalação e uso no celular: [start.md](start.md).
+
+O app abre em http://127.0.0.1:5300 e tem estas abas:
+
+| Aba | Para quê |
+|---|---|
+| **Painel** | Onde você está: progresso, pendências, próximo passo |
+| **Presets** | Os 160 slots por banco, com blocos e knobs como no app da pedaleira, modo montagem e diário de cada timbre |
+| **Comparar** | Dois presets lado a lado |
+| **Pedaleira** | Gera os arquivos para o **Import all** do M-EFCS e lê o que está na pedaleira para comparar com as fichas ([19](docs/19-formato-dzh.md)) |
+| **Medir** | Grava a guitarra e mede o volume e o equilíbrio tonal de cada preset pela USB; o app comanda a pedaleira por MIDI ([20](docs/20-medicao-dos-presets.md)) |
+| **Base V076** | Todos os modelos e parâmetros do firmware, com o grau de certeza |
+| **Ajustes** | O que cada opção do GLOB e do preset faz |
+| **Guia** | Estes documentos, com busca (**Ctrl+K**) |
 
 ## Comece por aqui
-0. [ESTADO-DO-PROJETO](ESTADO-DO-PROJETO.md): **onde estamos**. O que está pronto, as decisões tomadas, o que falta e o próximo passo.
-1. [00 · Resumo rápido](docs/00-resumo-rapido.md): combinações de footswitch, botões e lembretes. **A cola de palco.**
-2. [04 · Pedais de expressão](docs/04-pedais-expressao.md): **calibre o pedal primeiro.** Explica Pedal 1/2, A/B, toe switch, Wah, Volume e **Whammy** (a "WAMI").
-3. [14 · Organização de presets](docs/14-organizacao-de-presets.md): os 40 bancos e o mapa em uso (bancos 3 a 8 com os seus presets).
+1. [ESTADO-DO-PROJETO](ESTADO-DO-PROJETO.md): **onde estamos**. O que está pronto, as decisões tomadas, o que falta e o próximo passo.
+2. [00 · Resumo rápido](docs/00-resumo-rapido.md): combinações de footswitch, botões e lembretes. **A cola de palco.**
+3. [04 · Pedais de expressão](docs/04-pedais-expressao.md): **calibre o pedal primeiro.**
+4. [14 · Organização de presets](docs/14-organizacao-de-presets.md): os 40 bancos e o mapa em uso.
 
-## Índice
+## Índice do guia
 
 ### Começo
 | Doc | Conteúdo |
 |---|---|
+| [Iniciar e parar o app](start.md) | Ícones do Ubuntu, Windows, rede local, problemas |
 | [00 · Resumo rápido](docs/00-resumo-rapido.md) | Atalhos, combinações e lembretes |
 | [01 · Visão geral e specs](docs/01-visao-geral-specs.md) | O que é, especificações, painel traseiro, fluxo de sinal |
 | [02 · Conexões e cenários](docs/02-hardware-conexoes.md) | Mesa de som, amp, fone, PC, celular, RCH, USB Audio |
@@ -34,7 +51,7 @@ Firmware de referência: **V076 (23/11/2026)**, ainda a versão mais recente em 
 | [07a · Lista de modelos de fábrica](docs/07a-lista-de-modelos-de-fabrica.md) | Os 40 DS, 120 AMP e 100 CAB (conjuntos AM4 e AM3) |
 | [08 · Afinador e transpose](docs/08-afinador-transpose.md) | Onde fica o afinador e como baixar o tom |
 | [09 · Looper e bateria](docs/09-looper-bateria.md) | Looper de 150 s e 128 ritmos |
-| [10 · Globais e MIDI](docs/10-configuracoes-globais.md) | Menu GLOB, Global EQ, re-amp, tabela de CC |
+| [10 · Globais e MIDI](docs/10-configuracoes-globais.md) | Menu GLOB, Global EQ, som abafado, re-amp, tabela de CC |
 | [11 · Editor M-EFCS](docs/11-editor-m-efcs.md) | O que o editor faz, backup, comunidade |
 
 ### Firmware e presets
@@ -46,55 +63,59 @@ Firmware de referência: **V076 (23/11/2026)**, ainda a versão mais recente em 
 ### Criar e organizar timbres
 | Doc | Conteúdo |
 |---|---|
-| [14 · Organização de presets](docs/14-organizacao-de-presets.md) | Bancos, packs, nomes, cores, volume de referência |
-| [15 · Guia de criação de timbres](docs/15-guia-criacao-de-timbres.md) | Método passo a passo e receitas (clean, worship, ambient, drive, solo…) |
+| [14 · Organização de presets](docs/14-organizacao-de-presets.md) | Bancos, nomes, cores, volume de referência, mapa em uso |
+| [15 · Guia de criação de timbres](docs/15-guia-criacao-de-timbres.md) | Método passo a passo e receitas (clean, worship, pentecostal, drive, solo…) |
+| [20 · Medição dos presets](docs/20-medicao-dos-presets.md) | A aba Medir: volume e equilíbrio tonal medidos pela USB |
 
 ### Referência
 | Doc | Conteúdo |
 |---|---|
-| [16 · Problemas e FAQ](docs/16-problemas-e-faq.md) | Soluções para os problemas mais comuns |
+| [16 · Problemas e FAQ](docs/16-problemas-e-faq.md) | Soluções para os problemas mais comuns, incluindo o app e a medição |
 | [17 · Glossário](docs/17-glossario.md) | Termos explicados |
-| [19 · Arquivos .dzh](docs/19-formato-dzh.md) | Formato dos presets do M-EFCS: o que foi decifrado e como importar vários sem mexer no resto |
+| [18 · Base de dados V076](docs/18-base-de-dados-mk300.md) | Todos os modelos e parâmetros, com o grau de certeza de cada um |
+| [19 · Arquivos .dzh](docs/19-formato-dzh.md) | O formato dos presets do M-EFCS e como importar vários sem mexer no resto |
 | [Fontes](docs/fontes.md) | De onde veio cada informação |
 
 ### Modelos para preencher
-- [Ficha de timbre](templates/ficha-de-timbre.md): documente cada timbre que criar (copie para `meus-timbres/`).
-- [Mapa de presets](templates/mapa-de-presets.md): planeje os 40 bancos.
+- [Ficha de timbre](templates/ficha-de-timbre.md): para documentar um timbre feito fora do app.
+- [Mapa de presets](templates/mapa-de-presets.md): para planejar os 40 bancos.
 
 ## Estrutura da pasta
-
 ```
 MK-300/
 ├─ README.md                 ← este índice
 ├─ ESTADO-DO-PROJETO.md      ← onde estamos: pronto, decisões, pendências, próximo passo
-├─ start.md / stop.md        ← como iniciar e parar o app (Windows e Ubuntu)
-├─ start.cmd / start.sh      ← inicia o app em http://127.0.0.1:5300
-├─ start-rede.cmd / .sh      ← igual, mas visível no celular/tablet da rede local
-├─ stop.cmd / stop.sh        ← para o app
-├─ app/                      ← o app (Vite + React + TypeScript); app/shared/validar.ts = regras da V076
+├─ DESENVOLVIMENTO.md        ← para quem mexe no código: arquitetura, comandos, convenções
+├─ CLAUDE.md                 ← regras do projeto para as sessões com o Claude
+├─ start.md                  ← como iniciar e parar o app (Ubuntu, Windows, rede)
+├─ start.sh / stop.sh        ← iniciar/parar pelo terminal (Ubuntu); start-rede.sh = visível no celular
+├─ start.cmd / stop.cmd      ← o mesmo no Windows; start-rede.cmd
+├─ atalhos/                  ← ícones do Ubuntu: mk300.sh (abrir/parar) e instalar-ubuntu.sh
+├─ app/                      ← o app (Vite + React + TypeScript), veja DESENVOLVIMENTO.md
 ├─ presets/presets.json      ← FONTE dos seus presets: o app lê e grava aqui
 ├─ presets/estado.json       ← situação, passos, diário e pendências (gravado pelo app)
-├─ presets/historico/        ← backup automático a cada salvamento
+├─ presets/historico/        ← backup automático a cada salvamento (+ backups com nome, nunca apagados)
+├─ meus-timbres/             ← fichas dos bancos (geradas pelo app) e arquivo/ com as antigas
 ├─ dzh/                      ← arquivos da pedaleira (veja dzh/LEIA-ME.md)
 │  ├─ amostras/              ←   presets exportados da pedaleira (Share current preset)
 │  ├─ backup/                ←   Share all de segurança, com data no nome
 │  ├─ gerados/               ←   o que o app gera para importar
 │  └─ referencia/            ←   presets de fábrica e o molde-base
-├─ docs/                     ← o guia (Markdown); docs/base-de-dados/ = banco V076 (fonte: definicoes.js)
-├─ Prints/                   ← 62 prints do app da pedaleira: a prova do banco V076 (não apagar sem confirmar)
+├─ medicao/                  ← gravações e resultados da aba Medir (os .wav ficam fora do git)
+├─ global-eq/                ← um Global EQ por lugar (fone, igreja, amp)
+├─ docs/                     ← o guia; docs/base-de-dados/ = banco V076 (fonte: definicoes.js)
 ├─ templates/                ← fichas para copiar e preencher
-├─ referencias-oficiais/     ← manual oficial, release notes, guia V076, tabela MIDI, lista de DS, white papers
-├─ meus-timbres/             ← fichas dos bancos (geradas pelo app) e arquivo/ com as antigas
-├─ packs/                    ← conjuntos completos para guardar/compartilhar (com data no nome)
+├─ referencias-oficiais/     ← manual, release notes, guia V076, tabela MIDI, lista de DS, white papers
+├─ packs/                    ← conjuntos completos de presets para guardar/compartilhar
 ├─ capturas-e-irs/           ← NAM/AM4/IRs que você usar
-├─ global-eq/                ← EQs globais por ambiente
 ├─ backups/                  ← backup completo antes de atualizar o firmware
-├─ Downloads/                ← M-EFCS (editor de 30/11), M-EFCS-2026-12-04 (editor mais novo), M-UPGRADE (atualizador) e MK300.fwsc (firmware V076)
-└─ html/, atualizar-site.cmd, construir-site.js, gerar-html.ps1 ← site antigo (sai quando você aprovar o app)
+├─ Downloads/                ← M-EFCS, M-UPGRADE e firmware (só no PC, fora do git)
+└─ temp/                     ← rascunhos locais (fora do git)
 ```
 
 ## Documentos oficiais (em `referencias-oficiais/`)
 - `MK-300 Manual oficial.pdf`: manual do usuário (EN/CN, revisão 2025-07-14).
+- `MK-300 Effects Description (oficial).pdf`: descrição oficial dos efeitos.
 - `MK300.txt`: release notes oficiais de todas as versões de firmware.
 - `MK300_Ver076_Footswitch_Guide.pdf`: guia dos LEDs e do Preset List (V076).
 - `MK300 MIDI Control Mapping Table.docx`: tabela de CC MIDI.

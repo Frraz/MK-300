@@ -94,7 +94,7 @@ for (let i = 0; i < 60; i++) {
   if (await respondendo()) {
     console.log('\nPronto.');
     mostrarEnderecos(rede ? 'rede' : 'local');
-    console.log('\nPara parar: stop (veja stop.md). O app continua rodando se você fechar esta janela.');
+    console.log('\nPara parar: ícone "Parar MK-300" ou stop (veja start.md). O app continua rodando se você fechar esta janela.');
     abrir(URL_APP);
     process.exit(0);
   }

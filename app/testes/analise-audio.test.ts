@@ -96,12 +96,12 @@ describe.skipIf(!fs.existsSync(path.join(raiz, DI)) || !fs.existsSync(path.join(
     const a = ler(DI);
     expect(Math.abs(lufs(a) - -59.202)).toBeLessThan(0.1);
     expect(pareceProcessado(a)).toBe(false);
-  });
+  }, 30000); // arquivo de 61 MB: lento com a máquina ocupada
   it('a gravação com CAB é reconhecida como processada (ar −54,5)', () => {
     const a = ler(PROC);
     expect(Math.abs(lufs(a) - -16.191)).toBeLessThan(0.1);
     expect(pareceProcessado(a)).toBe(true);
-  });
+  }, 30000);
 });
 
 describe('regras da medição', () => {

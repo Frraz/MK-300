@@ -49,8 +49,8 @@ Em **GLOB → Other → RCH** você escolhe o que sai no canal direito (R):
 | **Resample** | Modo **Re-Amp**: o PC manda uma faixa seca, a pedaleira processa e devolve. A entrada INPUT fica muda |
 | **Dry** | Você **ouve** o som com efeito, mas **grava** a guitarra seca. Serve para fazer re-amp depois |
 
-- **USB Rec Vol** (GLOB): 50 = 0 dB (ganho unitário). Deixe em 50 para o re-amp sair fiel.
-- O roteiro completo de re-amp está em [10 · Globais](10-configuracoes-globais.md#re-amp-na-daw-passo-a-passo).
+- **USB Rec Vol** (GLOB): o manual diz que 50 = 0 dB (ganho unitário). ❓ Na sua unidade, em 11/12/2026, 50 deu a guitarra seca muito baixa (pico −36 dBFS) e 100 estourou: a faixa é bem maior do que parece. A calibração da aba **Medir** mede a curva real.
+- O roteiro completo de re-amp está em [10 · Globais](10-configuracoes-globais.md#re-amp-na-daw-passo-a-passo). Para **medir os presets**, use a aba Medir do app, que faz o re-amp sozinha: [20 · Medição dos presets](20-medicao-dos-presets.md).
 
 ## 6. Gravar no celular
 

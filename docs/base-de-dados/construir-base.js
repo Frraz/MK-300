@@ -1,8 +1,8 @@
 // Gera mk300-v076.json e docs/18-base-de-dados-mk300.md a partir de definicoes.js
 // + nomes reais de AMP/DS/CAB lidos de mk300_am4_ampCab.bin + referências de docs/07a.
 //
-// Rodar (não há Python/Node instalados; usa o Electron do VS Code como Node):
-//   $env:ELECTRON_RUN_AS_NODE=1; & "$env:LOCALAPPDATA\Programs\Microsoft VS Code\Code.exe" docs\base-de-dados\construir-base.js
+// Rodar (na raiz do projeto; precisa do editor em Downloads/M-EFCS-2026-12-04/):
+//   node docs/base-de-dados/construir-base.js
 'use strict';
 const fs = require('fs');
 const path = require('path');

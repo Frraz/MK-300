@@ -1,21 +1,20 @@
-# Medição dos presets (re-amp pela USB)
+# Pasta `medicao/`
 
-> **Use a aba Medir do app** (http://127.0.0.1:5300/medir). Ela faz tudo isto sozinha, comandando a pedaleira por MIDI pelo mesmo cabo USB: troca o preset, o USB Audio (Nor/Dry/Resample) e o USB Rec Vol, com medidor ao vivo e os acordes na tela. O roteiro pelo terminal abaixo continua valendo como alternativa.
->
-> **Na aba Medir:**
-> 1. **Conexão:** permitir microfone e MIDI no navegador (Brave/Chrome/Edge). O app abre o preset 160: confirme o que aparece na tela. Depois faça o teste do USB Audio, sem tocar.
-> 2. **Calibração** (1 min, sem tocar): mede o caminho PC → pedaleira → PC e a curva real do Rec Vol.
-> 3. **Sua guitarra:**
->    - teste o nível e use o Rec Vol que o app sugerir;
->    - grave as 3 partes;
->    - toque o Em sem parar por 20 s, enquanto o app mede o caminho.
-> 4. **Medir presets:** automático, cerca de 35 s por preset. "Parar" pausa, e o que já foi medido fica salvo.
-> 5. **Resultados:** volume contra a régua, equilíbrio tonal e o botão "Aplicar Preset Vol". O `relatorio.md` fica em `sessoes/<data>/`.
->
-> Precisa do preset **160 CALIBRA** (todos os blocos desligados) na pedaleira: faça o lote no app → Pedaleira.
-> Arquivos: `calibracao.json`, `perfil-guitarra.json`, `di/*.wav`, `sessoes/<data>/` (NNN.wav, `medidas.json`, `relatorio.md`).
+Gravações e resultados da medição dos presets. **Use a aba Medir do app**: o guia completo está em [docs/20 · Medição dos presets](../docs/20-medicao-dos-presets.md).
+
+| Arquivo | O que é | Vai para o git? |
+|---|---|---|
+| `calibracao.json` | Resultado da calibração (etapa 2) | sim |
+| `perfil-guitarra.json` | Sua guitarra: Rec Vol, brilho, afinação, ganho do re-amp (etapa 3) | sim |
+| `di/*.wav` | Gravações secas da guitarra | não (grandes) |
+| `di/descartados/` | Gravações secas que deram errado (estouro, processadas) | não |
+| `sessoes/<data>/NNN.wav` | O retorno de cada preset | não (grandes) |
+| `sessoes/<data>/medidas.json`, `relatorio.md` | Números e relatório de cada sessão | sim |
+| `medir.py` | A mesma medição pelo terminal (alternativa, abaixo) | sim |
 
 ## Alternativa: pelo terminal (`medir.py`)
+
+> Foi o primeiro jeito, usado em 11/12/2026, e deu trabalho: modos e volumes trocados à mão. Prefira a aba Medir. Fica aqui para quando o navegador não puder ser usado.
 
 Aqui os presets são **medidos**, e não ouvidos: o volume (LUFS) e o equilíbrio entre grave, médio e agudo de cada um. Você grava a guitarra seca **uma vez**. Depois a pedaleira processa essa mesma gravação em cada preset. Assim o resultado não depende do fone, da mão nem do dia.
 
@@ -99,9 +98,5 @@ O re-amp só vale se a pedaleira receber a gravação como se fosse a sua guitar
 | fizz | 5–8k | chiado, "areia" na distorção |
 | ar | 8–14k | brilho, chiado fino |
 
-## Arquivos
-- `di/`: suas gravações secas (vão para o git).
-- `sessoes/<data>/`:
-  - `NNN.wav`, só no disco (grande);
-  - `relatorio.md` e `medidas.json`, que vão para o git.
-- `python3 medicao/medir.py teste` confere o medidor de LUFS.
+## Conferir o medidor
+- `python3 medicao/medir.py teste` confere o medidor de LUFS do script. O do app é conferido pelo `npm test`, em `app/testes/analise-audio.test.ts`.

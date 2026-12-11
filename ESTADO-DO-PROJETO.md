@@ -5,22 +5,24 @@
 ## Regras do projeto
 1. **A tela da pedaleira vale mais que o PDF, que vale mais que a internet.** A V076 é nova e quase não há nada online. O que é duvidoso leva ❓ e não vira regra.
 2. **Backup antes de qualquer Import all presets:** Share all → `dzh/backup/AAAA-MM-DD HHhMM MK300_AllPresets.adzh`.
-3. **Nada some sem confirmação:**
-   - `Prints/` (a prova do banco V076) e o site antigo (`html/` e scripts) só saem quando você disser;
-   - `dzh/amostras/` e os backups nunca são apagados.
+3. **Nada some sem confirmação:** `dzh/amostras/`, `dzh/backup/`, `presets/historico/` e as gravações de `medicao/` nunca são apagados. (O site antigo e os `Prints/` saíram em 11/12/2026, com a sua aprovação; os prints estão transcritos no doc 18.)
 4. **Os presets moram em `presets/presets.json`** e são editados pelo app. Cada salvamento faz backup em `presets/historico/` e regenera as fichas `meus-timbres/banco-NN-*.md`.
-5. **O banco V076 tem uma fonte só:** `docs/base-de-dados/definicoes.js`. Depois de mudar, rode `construir-base.js` e `validar.js` (tem que dar 0 erros; ele confere as fichas feitas à mão, porque as geradas pelo app já são validadas ao salvar). O doc 18 é gerado: não edite à mão.
+5. **O banco V076 tem uma fonte só:** `docs/base-de-dados/definicoes.js`. Depois de mudar, rode `node docs/base-de-dados/construir-base.js` e `node docs/base-de-dados/validar.js` (tem que dar 0 erros; ele confere as fichas feitas à mão, porque as geradas pelo app já são validadas ao salvar). O doc 18 é gerado: não edite à mão.
+6. **Os presets de fábrica 1–8 não mudam.** Servem de consulta e de régua de volume na medição.
+7. **Timbre se acerta medindo** (aba Medir), e o lugar (fone, igreja, amp) se acerta no **Global EQ**, nunca no preset. Fone de referência: **KZ EDX Pro X**.
+8. Para quem mexe no código: [DESENVOLVIMENTO.md](DESENVOLVIMENTO.md).
 
 ## O que está pronto
 | Parte | Onde | Situação |
 |---|---|---|
-| Guia (00–19) | `docs/` e a aba Guia do app | completo |
+| Guia (00–20) | `docs/` e a aba Guia do app | completo; reorganizado em 11/12 (README novo, `start.md` único, doc 20 da medição) |
 | Banco de dados V076 (conferido na tela) | `docs/18`, `docs/base-de-dados/` | completo; poucos itens ❓ (checklist no fim do doc 18) |
-| App: presets, editor com validação V076, comparar, ajustes, painel | `app/`, `start.cmd` | em uso; revisão geral em 08/12/2026 (Pedaleira em 3 passos com coluna "Na pedaleira" e sugestão de marcar Montado; Comparar com resumo por bloco, LED, afinação e controles; fábrica só consulta) |
-| Modo rede (celular e tablet) | `start-rede.cmd` | funcionando |
+| App: presets, editor com validação V076, comparar, ajustes, painel | `app/`; ícones **Abrir/Parar MK-300** no Ubuntu (`atalhos/`), `start.cmd` no Windows | em uso; revisão geral em 08/12/2026 (Pedaleira em 3 passos com coluna "Na pedaleira" e sugestão de marcar Montado; Comparar com resumo por bloco, LED, afinação e controles; fábrica só consulta) |
+| Modo rede (celular e tablet) | `start-rede.cmd` / `start-rede.sh` | funcionando |
+| **Aba Medir** (re-amp pela USB, comandado por MIDI) | `app/src/medir/`, `docs/20`, `medicao/` | **pronta, ainda não usada na pedaleira**: a etapa 1 vai provar os CCs (❓) |
 | Formato .dzh: ler e gerar presets, lote seguro | aba **Pedaleira**, `docs/19`, `dzh/` | **provado na pedaleira** (019 RF THRASH no slot 40) |
-| Presets | 1–8 fábrica (consulta) · 37–40 **banco 10 novo (11/12), ainda não importado** · 9–36 **na pedaleira** e revisados de ouvido em 08/12 (17 aprovados; 10 ajustados esperando reteste) | `meus-timbres/banco-01…09`, notas no app |
-| Testes automáticos | `app/testes/` (132 unitários; os de volume seguem a ficha), `npm run teste:pedaleira` (navegador) | passando |
+| Presets | 1–8 fábrica (consulta) · 37–41 **novos (11/12), ainda não importados** · 160 **CALIBRA** (ferramenta da medição, não importado) · 9–36 **na pedaleira** e revisados de ouvido em 08/12 (17 aprovados; 10 ajustados esperando reteste) | `meus-timbres/banco-01…09`, notas no app |
+| Testes automáticos | `app/testes/` (164 unitários, incluindo a análise de áudio conferida com gravações reais), `npm run teste:pedaleira` (navegador) | passando |
 
 ## Decisões tomadas
 | Data | Decisão |
@@ -69,9 +71,9 @@
 - [ ] Com o que você conferir na tela, confirmar a ordem dos knobs do MW-808, Dtype, Duck e Shimmer, e tirar os "confira".
 - [ ] Ainda ❓: Pedal 2, o segurar dos footswitches (bytes 4–5) e os delays/reverbs não vistos (Tremolo, Filter, Dual, Lofi, Pattern, Ice, Reverse, Bloom, Cloud, Swell).
 
-**Limpeza (só com a sua confirmação):**
-- [ ] Remover o site antigo: `html/`, `atualizar-site.cmd`, `construir-site.js`, `gerar-html.ps1`.
-- [ ] Remover `Prints/`, se você quiser (a base V076 já está registrada).
+**Limpeza:**
+- [x] Site antigo (`html/` e scripts) e `Prints/` removidos em 11/12/2026, com a sua aprovação. Estão na Lixeira do Ubuntu até você esvaziar.
+- [ ] `docs/base-de-dados/validar-presets.js` é legado (o app usa `app/shared/validar.ts`). Remover quando você aprovar.
 
 ## Próximo passo recomendado
 Share all → lote com **37–41 e 160** no app → Pedaleira → Import all. Depois abra a aba **Medir** e siga as etapas 1 a 4 (o app avisa o que falta). O lote da revisão (15, 16, 20…) fica para depois da medição, que vai mexer nesses presets de novo.
@@ -87,5 +89,7 @@ O Windows fica umas 3 h errado depois de usar o Ubuntu: o Linux guarda a hora do
 | Mudar uma regra da V076 | `docs/base-de-dados/definicoes.js` e `app/shared/validar.ts` |
 | Entender o arquivo .dzh | `docs/19-formato-dzh.md`; código em `app/shared/dzh.ts` e `dzh-mapa.ts` |
 | Gerar arquivos para importar | o app → Pedaleira (saem em `dzh/gerados/`) |
-| Iniciar ou parar o app | `start.md` / `stop.md` |
+| Iniciar ou parar o app | ícones **Abrir/Parar MK-300**; detalhes em `start.md` |
+| Medir os presets | o app → Medir; guia em `docs/20`; arquivos em `medicao/` |
+| Mexer no código do app | `DESENVOLVIMENTO.md` |
 | Ver a estrutura das pastas | `README.md` → Estrutura da pasta |

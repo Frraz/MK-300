@@ -1,5 +1,5 @@
 // Valida fichas de preset (.md) contra a base mk300-v076.json.
-// Uso: ELECTRON_RUN_AS_NODE=1 Code.exe docs/base-de-dados/validar.js [arquivos.md ...]
+// Uso: node docs/base-de-dados/validar.js [arquivos.md ...]
 // Sem argumentos: valida todos os .md de meus-timbres/.
 'use strict';
 const fs = require('fs');

@@ -16,7 +16,7 @@ export default defineConfig({
     strictPort: true,
     host: '127.0.0.1',
     fs: { allow: [raiz] },
-    watch: { ignored: ['**/presets/**', '**/meus-timbres/**', '**/Prints/**', '**/html/**'] },
+    watch: { ignored: ['**/presets/**', '**/meus-timbres/**', '**/medicao/**', '**/dzh/**'] },
   },
   preview: { port: 5300, strictPort: true, host: '127.0.0.1' },
   test: { include: ['testes/**/*.test.ts'] },

@@ -1,6 +1,6 @@
-// Valida presets estruturados (presets/presets.js) contra a base mk300-v076.json.
-// Usado por construir-site.js. Também roda sozinho:
-//   ELECTRON_RUN_AS_NODE=1 Code.exe docs/base-de-dados/validar-presets.js
+// LEGADO (era usado pelo site antigo, removido em 11/12/2026). A validação de verdade é app/shared/validar.ts,
+// usada pelo app antes de gravar e pelo npm test. Este script pode divergir dela: não confie nele.
+//   node docs/base-de-dados/validar-presets.js
 'use strict';
 const fs = require('fs');
 const path = require('path');

@@ -1,6 +1,6 @@
 // Os documentos do guia, lidos direto dos .md da pasta (editou um .md, o app atualiza na hora).
 const brutos = {
-  ...import.meta.glob(['../../README.md', '../../start.md', '../../stop.md'], { query: '?raw', import: 'default', eager: true }),
+  ...import.meta.glob(['../../README.md', '../../start.md'], { query: '?raw', import: 'default', eager: true }),
   ...import.meta.glob('../../docs/*.md', { query: '?raw', import: 'default', eager: true }),
   ...import.meta.glob('../../templates/*.md', { query: '?raw', import: 'default', eager: true }),
   ...import.meta.glob('../../meus-timbres/LEIA-ME.md', { query: '?raw', import: 'default', eager: true }),
@@ -12,10 +12,10 @@ export const GRUPOS = ['Começo', 'Recursos da pedaleira', 'Firmware e presets',
 
 function grupoDe(id: string, pasta: string) {
   if (pasta === 'templates') return 'Modelos para preencher';
-  if (['README', 'LEIA-ME', 'start', 'stop'].includes(id) || /^0[0-3]/.test(id)) return 'Começo';
+  if (['README', 'LEIA-ME', 'start'].includes(id) || /^0[0-3]/.test(id)) return 'Começo';
   if (/^0[4-9]|^1[01]/.test(id)) return 'Recursos da pedaleira';
   if (/^1[23]/.test(id)) return 'Firmware e presets';
-  if (/^1[45]/.test(id)) return 'Criar e organizar timbres';
+  if (/^1[45]|^20/.test(id)) return 'Criar e organizar timbres';
   return 'Referência';
 }
 

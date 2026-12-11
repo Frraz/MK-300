@@ -16,6 +16,8 @@ interface Ctx {
   porSlot: Map<number, Preset>;
   salvarPreset: (p: Preset) => Promise<RespostaSalvar>;
   apagarPreset: (slot: number) => Promise<RespostaSalvar>;
+  /** volta a última mudança dos presets (diário em presets/historico/mudancas.jsonl) */
+  desfazer: () => Promise<RespostaSalvar>;
   mudarEstado: (f: (e: Estado) => Estado) => void;
   estadoSalvo: 'ok' | 'salvando' | 'erro';
   recarregar: () => void;
@@ -67,6 +69,12 @@ export function DadosProvider({ children }: { children: ReactNode }) {
     return j as RespostaSalvar;
   }, []);
 
+  const desfazer = useCallback(async () => {
+    const j = await pedir('/api/historico/desfazer', { method: 'POST' });
+    if (j.ok) setArq(j.arquivo);
+    return j as RespostaSalvar;
+  }, []);
+
   // o estado (situação, passos, anotações) é gravado 400 ms depois da última mudança, em fila
   const mudarEstado = useCallback((f: (e: Estado) => Estado) => {
     setEstado((atual) => {
@@ -87,8 +95,8 @@ export function DadosProvider({ children }: { children: ReactNode }) {
   const porSlot = useMemo(() => new Map((arq?.presets ?? []).map((p) => [p.slot, p])), [arq]);
 
   const valor = useMemo<Ctx>(
-    () => ({ arq, estado, base: BASE, erro, porSlot, salvarPreset, apagarPreset, mudarEstado, estadoSalvo, recarregar }),
-    [arq, estado, erro, porSlot, salvarPreset, apagarPreset, mudarEstado, estadoSalvo, recarregar],
+    () => ({ arq, estado, base: BASE, erro, porSlot, salvarPreset, apagarPreset, desfazer, mudarEstado, estadoSalvo, recarregar }),
+    [arq, estado, erro, porSlot, salvarPreset, apagarPreset, desfazer, mudarEstado, estadoSalvo, recarregar],
   );
   return <Contexto.Provider value={valor}>{children}</Contexto.Provider>;
 }

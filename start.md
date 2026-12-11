@@ -63,7 +63,7 @@ Para voltar a ficar só no seu computador: **stop** e depois o **start** normal.
   - se você recusou o aviso do Firewall, vá em "Permitir um aplicativo pelo Firewall do Windows" e marque **Node.js** em **Privada**.
 - **Ubuntu com `ufw` ligado:** `sudo ufw allow 5300/tcp`, uma vez.
 
-> **Cuidado:** no modo rede, **qualquer pessoa no mesmo Wi-Fi** pode abrir e **alterar** seus presets, porque não tem senha. Em casa, tudo bem. Em rede pública ou de visitantes (igreja, café, hotel), use o start normal. Se algo for alterado sem querer, as cópias ficam em `presets/historico/`.
+> **Cuidado:** no modo rede, **qualquer pessoa no mesmo Wi-Fi** pode abrir e **alterar** seus presets, porque não tem senha. Em casa, tudo bem. Em rede pública ou de visitantes (igreja, café, hotel), use o start normal. Se algo for alterado sem querer, use Presets › **Desfazer a última mudança** (um passo por clique).
 
 ## Bom saber
 **Ligar e desligar**
@@ -74,7 +74,7 @@ Para voltar a ficar só no seu computador: **stop** e depois o **start** normal.
 
 **O que o app grava**
 - `presets/presets.json`: seus presets. O app valida contra a V076 **antes** de gravar; com erro, não grava.
-- `presets/historico/`: uma cópia automática a cada salvamento. Guarda as 60 últimas e nunca apaga as cópias com nome escrito à mão.
+- `presets/historico/mudancas.jsonl`: o diário das mudanças, só com o preset que mudou (as 300 últimas). É dele que sai o **Desfazer a última mudança** da aba Presets.
 - `presets/estado.json`: situação (a montar / montado / aprovado), passos marcados, diário e pendências.
 - `meus-timbres/banco-NN-*.md`: as fichas dos bancos, refeitas a cada salvamento.
 - `medicao/`: gravações e resultados da aba Medir.

@@ -16,3 +16,8 @@ __pycache__/
 # Medição: gerados pelo medicao/medir.py (as gravações .wav ficam em medicao/.gitignore)
 medicao/roteiro-gravacao.html
 medicao/di/.partes/
+
+# Arquivos que o app refaz ou guarda só localmente (política de 11/12/2026)
+dzh/gerados/
+presets/historico/
+.lixeira/

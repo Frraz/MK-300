@@ -1,11 +1,16 @@
 // Rotas da pedaleira (.dzh). Montadas pelo plugin em api.ts.
+// Política de arquivos (11/12/2026): só fica o necessário.
+//   backup/   UM Share all, o estado atual da pedaleira. Guardar um novo manda o anterior para a lixeira.
+//   gerados/  só o último arquivo completo montado (o app refaz quando quiser; fora do git).
+//   referencia/fabrica-mk300-am4.bin  os 160 presets de fábrica (baixa como .adzh em /api/dzh/fabrica).
 //   GET  /api/dzh/arquivos            lista amostras, backups e gerados
 //   GET  /api/dzh/ler?arquivo=…       lê um .dzh/.adzh da pasta dzh/ e compara com a ficha
 //   POST /api/dzh/ler                 idem, com o arquivo enviado pelo navegador ({ nome, base64 })
-//   POST /api/dzh/backup              { base64 } → guarda um Share all enviado como o backup mais novo
+//   POST /api/dzh/backup              { base64 } → guarda um Share all enviado como o backup atual (o anterior vai para a lixeira)
+//   GET  /api/dzh/fabrica             baixa os presets de fábrica como MK300-fabrica-AM4.adzh
 //   GET  /api/dzh/previa              para cada preset da ficha: pronto / confira / bloqueado (e por quê)
-//   GET  /api/dzh/preset/:slot        baixa o .dzh de um preset (409 + motivos se bloqueado)
-//   POST /api/dzh/lote                { backup, slots[] } → arquivo completo com SÓ esses slots trocados
+//   GET  /api/dzh/preset/:slot        baixa o .dzh de um preset (409 + motivos se bloqueado); não grava em disco
+//   POST /api/dzh/lote                { backup, slots[] } → arquivo completo com SÓ esses slots trocados (substitui o anterior em gerados/)
 //   GET  /api/dzh/baixar?arquivo=…    baixa um arquivo gerado
 import fs from 'node:fs';
 import path from 'node:path';
@@ -13,6 +18,7 @@ import type { ArquivoPresets, BaseDB, Preset } from '../shared/tipos.ts';
 import { TAM, lerPreset, lerVarios, type PresetDzh } from '../shared/dzh.ts';
 import { presetParaDzh, dzhParaPreset, compararComFicha, montarLote, SLOTS, type Gerado } from '../shared/dzh-mapa.ts';
 import { pad3, ehFabrica } from '../shared/formato.ts';
+import { paraLixeira } from './lixeira.ts';
 
 type Res = { statusCode: number; setHeader(k: string, v: string): void; end(d?: unknown): void };
 
@@ -68,6 +74,25 @@ export function criarDzh(raiz: string, ler: <T>(f: string) => T, P: { presets: s
       })
       .filter((b) => b.tamanho >= SLOTS * TAM)
       .sort((a, b) => (a.data < b.data ? 1 : a.data > b.data ? -1 : a.arquivo < b.arquivo ? 1 : -1));
+  }
+
+  /** Agora, ou 1 minuto depois do backup mais novo se o relógio (dual boot) estiver atrasado. */
+  function depoisDoMaisNovo(atuais: ReturnType<typeof backups>): Date {
+    const agora = new Date();
+    return atuais[0] && new Date(atuais[0].data) >= agora ? new Date(new Date(atuais[0].data).getTime() + 60_000) : agora;
+  }
+  /** "AAAA-MM-DD HHhMM MK300_AllPresets.adzh", sem repetir um nome que já existe. */
+  function nomeBackup(quando: Date): string {
+    const p2 = (n: number) => String(n).padStart(2, '0');
+    for (;;) {
+      const nome = `${quando.getFullYear()}-${p2(quando.getMonth() + 1)}-${p2(quando.getDate())} ${p2(quando.getHours())}h${p2(quando.getMinutes())} MK300_AllPresets.adzh`;
+      if (!fs.existsSync(path.join(D.backup, nome))) return nome;
+      quando = new Date(quando.getTime() + 60_000);
+    }
+  }
+  /** Fica só o backup atual: os outros arquivos da pedaleira em backup/ vão para a lixeira. */
+  function limparBackups(fica: string) {
+    for (const f of lista(D.backup, /\.(adzh|dzh|bin)$/i)) if (f !== fica) paraLixeira(path.join(D.backup, f), path.join(D.raiz, '.lixeira'));
   }
 
   /** Presets reais para copiar valores escondidos: exportações avulsas, depois o backup mais novo, depois a fábrica. */
@@ -127,6 +152,9 @@ export function criarDzh(raiz: string, ler: <T>(f: string) => T, P: { presets: s
       const bks = backups();
       return {
         amostras, backups: bks, gerados,
+        /** backups a mais na pasta (alguém soltou à mão): guardar um Share all pelo app limpa */
+        sobrando: Math.max(0, bks.length - 1),
+        fabrica: fs.existsSync(path.join(D.referencia, 'fabrica-mk300-am4.bin')),
         /** todos os arquivos com um nome que o guitarrista entende: backups, exportados da pedaleira, gerados */
         itens: [
           ...bks.map((b) => ({ arquivo: b.arquivo, tipo: 'backup' as const, rotulo: b.rotulo })),
@@ -151,18 +179,20 @@ export function criarDzh(raiz: string, ler: <T>(f: string) => T, P: { presets: s
         return { ok: false, erro: `Isto não é um Share all completo (${SLOTS} presets). Guarde só o arquivo .adzh exportado com Share all.` };
       const atuais = backups();
       const igual = atuais.find((b) => fs.readFileSync(path.join(D.raiz, b.arquivo)).equals(bytes));
-      if (igual) return { ok: true, arquivo: igual.arquivo, rotulo: igual.rotulo, jaExistia: true };
-      let quando = new Date();
-      if (atuais[0] && new Date(atuais[0].data) >= quando) quando = new Date(new Date(atuais[0].data).getTime() + 60_000);
-      const p2 = (n: number) => String(n).padStart(2, '0');
-      let nome = '';
-      for (;;) {
-        nome = `${quando.getFullYear()}-${p2(quando.getMonth() + 1)}-${p2(quando.getDate())} ${p2(quando.getHours())}h${p2(quando.getMinutes())} MK300_AllPresets.adzh`;
-        if (!fs.existsSync(path.join(D.backup, nome))) break;
-        quando = new Date(quando.getTime() + 60_000);
+      if (igual) {
+        // o mesmo conteúdo de um backup que já está na pasta: ele vira o atual, com a hora de agora no nome
+        const de = path.join(D.raiz, igual.arquivo);
+        const para = path.join(D.backup, nomeBackup(depoisDoMaisNovo(atuais.filter((b) => b !== igual))));
+        if (igual !== atuais[0]) fs.renameSync(de, para);
+        const fica = igual === atuais[0] ? path.basename(de) : path.basename(para);
+        limparBackups(fica);
+        const b = backups().find((x) => x.arquivo === 'backup/' + fica)!;
+        return { ok: true, arquivo: b.arquivo, rotulo: b.rotulo, jaExistia: true };
       }
+      const nome = nomeBackup(depoisDoMaisNovo(atuais));
       fs.mkdirSync(D.backup, { recursive: true });
       fs.writeFileSync(path.join(D.backup, nome), bytes);
+      limparBackups(nome);
       const novo = backups().find((b) => b.arquivo === 'backup/' + nome)!;
       return { ok: true, arquivo: novo.arquivo, rotulo: novo.rotulo, jaExistia: false };
     },
@@ -182,8 +212,6 @@ export function criarDzh(raiz: string, ler: <T>(f: string) => T, P: { presets: s
       if (!p) return { erro: 'Esse slot não tem preset.', codigo: 404 };
       const g = gerar(p, arq, db);
       if (g.bloqueado) return { erro: 'Este preset ainda não pode ser gerado.', avisos: g.avisos, codigo: 409 };
-      fs.mkdirSync(D.gerados, { recursive: true });
-      fs.writeFileSync(path.join(D.gerados, nomeArquivo(p)), g.bytes);
       binario(res, g.bytes, nomeArquivo(p));
       return null;
     },
@@ -209,14 +237,19 @@ export function criarDzh(raiz: string, ler: <T>(f: string) => T, P: { presets: s
       if (bloqueados.length) return { ok: false, erro: 'Alguns presets ainda não podem ser gerados. Tire-os da seleção.', bloqueados };
       const lote = montarLote(backup, novos);
       fs.mkdirSync(D.gerados, { recursive: true });
+      // só o último fica: os arquivos de gerados/ são refeitos pelo app quando precisar
+      for (const f of lista(D.gerados, /\.(dzh|adzh)$/i)) fs.unlinkSync(path.join(D.gerados, f));
       const faixa = lote.mudam.length === 1 ? pad3(lote.mudam[0]) : `${pad3(lote.mudam[0])}-${pad3(lote.mudam[lote.mudam.length - 1])}`;
       const nome = `MK300_AllPresets-${carimbo()}-slots-${faixa}.adzh`;
       fs.writeFileSync(path.join(D.gerados, nome), lote.bytes);
-      for (const n of novos) fs.writeFileSync(path.join(D.gerados, nomeArquivo(arq.presets.find((p) => p.slot === n.slot)!)), n.bytes);
       return {
         ok: true, arquivo: 'gerados/' + nome, mudam: lote.mudam.map((s) => ({ slot: s, nome: arq.presets.find((p) => p.slot === s)!.nome })),
         iguais: lote.iguais, backup: corpo.backup, avisos,
       };
+    },
+    /** Os 160 presets de fábrica (conjunto AM4), no formato do Share all. */
+    baixarFabrica(res: Res) {
+      binario(res, new Uint8Array(fs.readFileSync(path.join(D.referencia, 'fabrica-mk300-am4.bin'))), 'MK300-fabrica-AM4.adzh');
     },
     baixar(res: Res, rel: string) {
       const f = dentro(rel);

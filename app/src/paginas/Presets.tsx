@@ -4,7 +4,7 @@ import { Plus, Search } from 'lucide-react';
 import type { Preset, Situacao } from '../../shared/tipos';
 import { bancoDe, faixaBanco, letraDe, pad3, slotsDoBanco } from '../../shared/formato';
 import { useDados } from '../dados';
-import { Carregando, MiniCadeia } from '../componentes/Pecas';
+import { Carregando, DesfazerUltima, MiniCadeia } from '../componentes/Pecas';
 import { SITUACAO, SITUACAO_CURTA, casa, corCategoria, corLed, situacaoDe, textoBusca } from '../util';
 import { useRolarParaHash } from '../rolar';
 
@@ -42,7 +42,10 @@ export function Presets() {
           <h1>Presets</h1>
           <p>Os 40 bancos da pedaleira, com 4 presets cada (A, B, C, D). Cada ponto é um preset, na cor do LED dele.</p>
         </div>
-        <Link to="/presets/novo" className="btn primario"><Plus size={18} aria-hidden="true" /> Novo preset</Link>
+        <div className="cabeca-acoes">
+          <DesfazerUltima />
+          <Link to="/presets/novo" className="btn primario"><Plus size={18} aria-hidden="true" /> Novo preset</Link>
+        </div>
       </header>
 
       <nav className="mapa-bancos" aria-label="Os 40 bancos">

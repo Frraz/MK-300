@@ -25,8 +25,9 @@ app/
 │  ├─ analise-audio.ts  LUFS (BS.1770), espectro em 1/3 de oitava, alinhamento, WAV
 │  └─ medicao.ts        régua de volume, famílias, ganho do re-amp, relatório
 ├─ server/
-│  ├─ api.ts            /api/dados, /api/presets/:slot, /api/presets/volumes, /api/estado, /api/historico
-│  ├─ dzh-api.ts        /api/dzh/* (ler, prévia, lote, baixar)
+│  ├─ api.ts            /api/dados, /api/presets/:slot, /api/presets/volumes, /api/estado, /api/historico (+ /desfazer)
+│  ├─ dzh-api.ts        /api/dzh/* (ler, guardar backup, prévia, lote, fábrica, baixar)
+│  ├─ lixeira.ts        paraLixeira(): gio trash no Ubuntu; .lixeira/ no Windows e nos testes
 │  ├─ medicao-api.ts    /api/medicao/* (arquivos de medicao/, volumes do Linux)
 │  └─ fichas.ts         gera meus-timbres/banco-NN-*.md
 ├─ scripts/             start/stop/servidor (.mjs), gerar-fichas, telas (screenshots), testes de navegador
@@ -36,12 +37,14 @@ app/
 ## Dados: quem lê e quem grava
 | Arquivo | Grava | Observação |
 |---|---|---|
-| `presets/presets.json` | app (`PUT /api/presets/:slot`, `POST /api/presets/volumes`) | valida com `validar.ts` antes; faz backup em `presets/historico/` |
-| `presets/historico/` | app | guarda os 60 automáticos mais novos (`presets-AAAAMMDD-HHMMSS.json`); **nunca** apaga os de nome manual |
+| `presets/presets.json` | app (`PUT`/`DELETE /api/presets/:slot`, `POST /api/presets/volumes`, `POST /api/historico/desfazer`) | valida com `validar.ts` antes; anota a mudança no diário |
+| `presets/historico/mudancas.jsonl` | app | diário: uma linha por ação, `{quando, acao, itens:[{slot, antes, depois}]}`, só os presets que mudaram; 300 linhas no máximo; fora do git. O desfazer volta a última linha e a tira do diário (recusa se o preset mudou fora do app) |
 | `presets/estado.json` | app (`PUT /api/estado`) | situação, passos, diário, pendências |
 | `meus-timbres/banco-NN-*.md` | app, a cada salvamento (`npm run fichas` refaz) | não editar à mão |
 | `docs/base-de-dados/mk300-v076.json` e `docs/18-…md` | `node docs/base-de-dados/construir-base.js` | fonte: `definicoes.js` |
-| `dzh/gerados/` | app (aba Pedaleira) | `dzh/amostras/` e `dzh/backup/` vêm da pedaleira e **nunca** são apagados |
+| `dzh/backup/` | app (`POST /api/dzh/backup`) | **um** Share all, o atual; guardar outro manda o anterior para a lixeira (`paraLixeira`) |
+| `dzh/gerados/` | app (`POST /api/dzh/lote`) | só o último lote; fora do git. O `.dzh` de um preset (`/api/dzh/preset/:slot`) é só download |
+| `dzh/amostras/`, `dzh/referencia/` | à mão | vêm da pedaleira e do M-EFCS; **nunca** são apagados. `referencia/prova-lote/` é usado no teste `dzh-mapa` |
 | `medicao/` | app (aba Medir) e `medicao/medir.py` | `.wav` fora do git (`medicao/.gitignore`) |
 
 ## Comandos (dentro de `app/`)
@@ -62,8 +65,9 @@ app/
 - **Português** nos nomes (funções, variáveis, arquivos) e em todos os textos. Termos da pedaleira ficam como na tela: Gain, Level, High Cut, Preset Vol.
 - **A tela vence.** A ordem é tela da pedaleira > PDF oficial > internet. O que é duvidoso leva ❓ na documentação e `ps: 'duvida'` na base, e não vira regra.
 - **Nada de presets de fábrica:** os slots 1–8 são só consulta (o servidor recusa mudanças em lote neles).
-- **Toda escrita em `presets/` passa pelo servidor**, que valida e faz backup. Nada de escrever o JSON à mão sem antes copiar para `presets/historico/presets-AAAA-MM-DD-motivo.json`.
-- **Nada é apagado sem a aprovação do usuário:** backups, amostras e gravações nunca.
+- **Toda escrita em `presets/` passa pelo servidor**, que valida e anota no diário. Para escrever o JSON à mão, deixe o `git status` dele limpo antes (o git é o "antes") ou copie para `presets/historico/antes-da-edicao-manual.json` (um arquivo só).
+- **Sem cópias inteiras:** nada de guardar a pedaleira toda ou o `presets.json` inteiro a cada mudança. Fica a fábrica, um Share all atual e o último lote; a história longa é o git.
+- **Nada é apagado sem a aprovação do usuário:** amostras, referência, `packs/` e gravações nunca. O que o app substitui vai para a lixeira, não some.
 - **Interface para iniciante:** texto curto e direto, sem jargão sem explicação, e o app faz e prova o passo em vez de pedir para o usuário configurar.
 - Acessibilidade: alvos de 44 px, `aria-*` nos medidores e nas abas, foco visível.
 - Estilo: `app/src/estilo.css` (variáveis de cor em `:root`, tema claro/escuro). Reaproveite `.btn`, `.callout`, `.passo-card`, `.tabela-rolar`, `.pilula`…

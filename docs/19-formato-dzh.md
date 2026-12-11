@@ -13,7 +13,7 @@ O app (aba **Pedaleira**) lê e gera os dois. Este documento mostra o que já fo
 
 ## Como foi decifrado
 
-- **Exportações da sua pedaleira (V076):** `dzh/amostras/` (presets 1–18) e o backup completo em `dzh/backup/`. O backup bate byte a byte com as 18 exportações avulsas.
+- **Exportações da sua pedaleira (V076):** `dzh/amostras/` (presets 1–18) e o backup completo de 08/12 (hoje em `dzh/referencia/prova-lote/`). O backup bate byte a byte com as 18 exportações avulsas.
 - **Os 160 presets de fábrica** que vêm dentro do M-EFCS (`mk300_am4_preset.bin`), no mesmo formato: `dzh/referencia/`.
 - **Comparação com as fichas:** onde a ficha e a pedaleira têm o mesmo valor, a posição e a escala ficam provadas. O preset 17 gerado pelo app é **idêntico byte a byte** à exportação real nos blocos DS, AMP, CAB, EQ, DLY e REV.
 - **Ida e volta:** ler e regravar os 320 presets de fábrica e todas as amostras dá o mesmo arquivo, byte a byte (testes em `app/testes/`).
@@ -94,10 +94,10 @@ O app grava **só o clique** do CtrlA/CtrlB ("MOD liga/desliga", "DS + DLY liga/
 
 O M-EFCS só importa **um** preset (no slot selecionado) ou **todos**. Para importar vários de uma vez com segurança, o app:
 
-1. parte do **seu backup** (Share all presets, em `dzh/backup/`, feito **logo antes**: o que mudou na pedaleira depois do backup volta ao que era). O mais novo é escolhido pela data e hora do **nome** (`AAAA-MM-DD HHhMM …`), porque o relógio do Windows pode errar;
+1. parte do **seu backup** (Share all presets, guardado pelo app em `dzh/backup/`, feito **logo antes**: o que mudou na pedaleira depois do backup volta ao que era). A pasta guarda **um** backup só, o atual; guardar outro manda o anterior para a Lixeira. O nome leva data e hora (`AAAA-MM-DD HHhMM …`), porque o relógio do Windows pode errar;
 2. troca **só** os slots escolhidos;
 3. **confere** que todos os outros slots e o final do arquivo ficaram idênticos ao backup, byte a byte. Se algo mudou sem querer, ele não gera o arquivo;
-4. grava em `dzh/gerados/MK300_AllPresets-…-slots-019-028.adzh`, junto com os avulsos `019-RF-THRASH.dzh` e os outros.
+4. entrega o arquivo para baixar (`MK300_AllPresets-…-slots-019-028.adzh`). Só o último fica em `dzh/gerados/`; montar outro substitui este. O `.dzh` de um preset avulso é só download.
 
 Se algo der errado na pedaleira, **Import all presets** com o backup original devolve tudo como estava.
 

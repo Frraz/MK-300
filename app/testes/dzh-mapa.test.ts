@@ -176,11 +176,12 @@ describe('Testes A/B/C e preset 12 (08/12/2026)', () => {
   });
 });
 
+// Guardados em dzh/referencia/prova-lote/: o lote 009–017 montado pelo app e o Share all feito na pedaleira
+// depois do Import all dele (08/12/2026). Provam que a pedaleira grava byte a byte o que o app gera.
 describe('prova do lote na pedaleira (backup 00h29, depois do Import all)', () => {
-  const nome = fs.existsSync(pastaBackup) ? fs.readdirSync(pastaBackup).find((f) => f.startsWith('2026-12-08 00h29')) : undefined;
-  it.runIf(!!nome)('os slots 9, 13, 15 e 17 na pedaleira são idênticos aos gerados', () => {
-    const bk = ler('dzh/backup/' + nome);
-    const lote = ler('dzh/gerados/' + fs.readdirSync(path.join(raiz, 'dzh/gerados')).find((f) => f.includes('slots-009-017')));
+  it('os slots 9, 13, 15 e 17 na pedaleira são idênticos aos gerados', () => {
+    const bk = ler('dzh/referencia/prova-lote/2026-12-08 00h29 MK300_AllPresets (depois do Import all).adzh');
+    const lote = ler('dzh/referencia/prova-lote/MK300_AllPresets-20261208-061507-slots-009-017.adzh');
     expect(diferencas(lote, bk)).toEqual([]);
   });
 });

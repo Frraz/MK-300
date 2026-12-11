@@ -48,6 +48,7 @@
 | Presets restaurados soam errados | Restaure o **Amp/Cab do mesmo conjunto** (AM3 com AM3, AM4 com AM4) |
 | Presets de outras pedaleiras (Tank-G, Blackbox) não carregam | Não são compatíveis diretamente |
 | Importei um lote e algo ficou errado | **Import all presets** com o backup feito antes (`dzh/backup/`) devolve tudo como estava. Veja [19](19-formato-dzh.md) |
+| Salvei um preset errado no app | Aba Presets › **Desfazer a última mudança**. Cada clique volta um passo. |
 | O app recusa gerar um preset ("Bloqueado") | O preset usa algo do formato ainda não decifrado (ex.: um modelo de delay ou reverb ainda não visto num arquivo). Monte à mão ou faça os testes de `dzh/LEIA-ME.md` |
 
 ## Atualização / conexão

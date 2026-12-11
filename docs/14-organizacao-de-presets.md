@@ -94,7 +94,7 @@ A árvore completa está no [README](../README.md#estrutura-da-pasta). As pastas
 MK-300/
 ├─ presets/presets.json       ← a fonte dos presets (editada pelo app)
 ├─ meus-timbres/              ← fichas dos bancos (geradas pelo app) e arquivo/ com as antigas
-├─ dzh/backup/                ← "Share all" da pedaleira, com data no nome
+├─ dzh/backup/                ← UM "Share all": o estado atual da pedaleira (o app guarda e troca)
 ├─ packs/                     ← exports de "todos os presets" para guardar ou compartilhar
 ├─ capturas-e-irs/            ← NAM/AM4 e IRs (WAV) usados pelos seus presets
 ├─ global-eq/                 ← um Global EQ por lugar (EQ-Fone, EQ-Igreja, EQ-Amp)

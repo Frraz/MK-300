@@ -94,13 +94,13 @@ MK-300/
 ├─ app/                      ← o app (Vite + React + TypeScript), veja DESENVOLVIMENTO.md
 ├─ presets/presets.json      ← FONTE dos seus presets: o app lê e grava aqui
 ├─ presets/estado.json       ← situação, passos, diário e pendências (gravado pelo app)
-├─ presets/historico/        ← backup automático a cada salvamento (+ backups com nome, nunca apagados)
+├─ presets/historico/        ← diário das mudanças (só o preset que mudou; dá para desfazer), fora do git
 ├─ meus-timbres/             ← fichas dos bancos (geradas pelo app) e arquivo/ com as antigas
 ├─ dzh/                      ← arquivos da pedaleira (veja dzh/LEIA-ME.md)
 │  ├─ amostras/              ←   presets exportados da pedaleira (Share current preset)
-│  ├─ backup/                ←   Share all de segurança, com data no nome
-│  ├─ gerados/               ←   o que o app gera para importar
-│  └─ referencia/            ←   presets de fábrica e o molde-base
+│  ├─ backup/                ←   UM Share all: o estado atual da pedaleira (o anterior vai para a Lixeira)
+│  ├─ gerados/               ←   só o último arquivo completo montado (fora do git)
+│  └─ referencia/            ←   presets de fábrica, molde-base e prova-lote/
 ├─ medicao/                  ← gravações e resultados da aba Medir (os .wav ficam fora do git)
 ├─ global-eq/                ← um Global EQ por lugar (fone, igreja, amp)
 ├─ docs/                     ← o guia; docs/base-de-dados/ = banco V076 (fonte: definicoes.js)

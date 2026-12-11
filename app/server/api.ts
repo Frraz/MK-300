@@ -1,10 +1,12 @@
 // API local do app (só existe no servidor do Vite, na sua máquina).
 //   GET    /api/dados             presets + estado
-//   PUT    /api/presets/:slot     grava um preset (cria se não existir). Valida antes; faz backup.
-//   DELETE /api/presets/:slot     apaga um preset (com backup)
-//   POST   /api/presets/volumes   muda o Preset Vol de vários presets (um backup só)
+//   PUT    /api/presets/:slot     grava um preset (cria se não existir). Valida antes; anota no diário.
+//   DELETE /api/presets/:slot     apaga um preset (anota no diário)
+//   POST   /api/presets/volumes   muda o Preset Vol de vários presets (uma linha só no diário)
 //   PUT    /api/estado            grava situação, passos, anotações e pendências
-//   GET    /api/historico         lista os backups
+//   GET    /api/historico         as últimas mudanças do diário (presets/historico/mudancas.jsonl)
+//   POST   /api/historico/desfazer  volta a última mudança
+// O diário guarda só os presets que mudaram (antes e depois), não uma cópia do arquivo inteiro.
 //   /api/dzh/…                    arquivos da pedaleira (ver dzh-api.ts)
 //   /api/medicao/…                gravações e resultados da aba Medir (ver medicao-api.ts)
 import fs from 'node:fs';
@@ -15,6 +17,14 @@ import { validarPreset, temErro } from '../shared/validar.ts';
 import { gerarFichas } from './fichas.ts';
 import { criarDzh } from './dzh-api.ts';
 import { criarMedicao } from './medicao-api.ts';
+
+/** Uma linha do diário de mudanças dos presets. */
+export interface Mudanca {
+  quando: string;
+  acao: 'gravar' | 'apagar' | 'volumes';
+  itens: { slot: number; antes: Preset | null; depois: Preset | null }[];
+}
+const DIARIO_MAX = 300;
 
 export function apiMk300(raiz: string): Plugin {
   const P = {
@@ -29,15 +39,19 @@ export function apiMk300(raiz: string): Plugin {
     fs.writeFileSync(tmp, JSON.stringify(dados, null, 2) + '\n');
     fs.renameSync(tmp, f);
   };
-  const carimbo = () => new Date().toISOString().replace(/[-:]/g, '').replace('T', '-').slice(0, 15);
-  const backup = () => {
+  // Diário: uma linha JSON por ação, com o preset antes e depois (null = não existia). Ficam as 300 mais novas.
+  const diario = path.join(P.historico, 'mudancas.jsonl');
+  const lerDiario = (): Mudanca[] =>
+    fs.existsSync(diario) ? fs.readFileSync(diario, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as Mudanca) : [];
+  const gravarDiario = (l: Mudanca[]) => {
     fs.mkdirSync(P.historico, { recursive: true });
-    fs.copyFileSync(P.presets, path.join(P.historico, `presets-${carimbo()}.json`));
-    // guarda os 60 mais recentes
-    // só os automáticos (presets-AAAAMMDD-HHMMSS.json): os backups com nome escrito à mão nunca são apagados
-    const l = fs.readdirSync(P.historico).filter((f) => /^presets-\d{8}-\d{6}\.json$/.test(f)).sort();
-    for (const f of l.slice(0, Math.max(0, l.length - 60))) fs.unlinkSync(path.join(P.historico, f));
+    const tmp = diario + '.tmp';
+    fs.writeFileSync(tmp, l.slice(-DIARIO_MAX).map((m) => JSON.stringify(m)).join('\n') + (l.length ? '\n' : ''));
+    fs.renameSync(tmp, diario);
   };
+  const registrar = (acao: Mudanca['acao'], itens: Mudanca['itens']) =>
+    gravarDiario([...lerDiario(), { quando: new Date().toISOString(), acao, itens }]);
+  const copia = <T,>(x: T): T => JSON.parse(JSON.stringify(x));
   const dzh = criarDzh(raiz, ler, P);
   const medicao = criarMedicao(raiz);
   const estadoVazio = (): Estado => ({ versao: 1, situacao: {}, passos: {}, notas: {}, pendencias: {} });
@@ -73,8 +87,8 @@ export function apiMk300(raiz: string): Plugin {
         const probs = validarPreset(base, preset);
         if (temErro(probs)) return json(res, 400, { erro: 'O preset tem erros e não foi salvo.', problemas: probs });
         const arq = ler<ArquivoPresets>(P.presets);
-        backup();
         const i = arq.presets.findIndex((p) => p.slot === slot);
+        registrar('gravar', [{ slot, antes: i >= 0 ? copia(arq.presets[i]) : null, depois: preset }]);
         if (i >= 0) arq.presets[i] = preset; else arq.presets.push(preset);
         arq.presets.sort((a, b) => a.slot - b.slot);
         arq.atualizado = new Date().toISOString();
@@ -85,8 +99,9 @@ export function apiMk300(raiz: string): Plugin {
       if (m && req.method === 'DELETE') {
         const slot = +m[1];
         const arq = ler<ArquivoPresets>(P.presets);
-        if (!arq.presets.some((p) => p.slot === slot)) return json(res, 404, { erro: 'Esse slot não tem preset.' });
-        backup();
+        const antes = arq.presets.find((p) => p.slot === slot);
+        if (!antes) return json(res, 404, { erro: 'Esse slot não tem preset.' });
+        registrar('apagar', [{ slot, antes, depois: null }]);
         arq.presets = arq.presets.filter((p) => p.slot !== slot);
         arq.atualizado = new Date().toISOString();
         gravar(P.presets, arq);
@@ -94,7 +109,7 @@ export function apiMk300(raiz: string): Plugin {
         return json(res, 200, { ok: true, arquivo: arq });
       }
       if (req.method === 'POST' && url === '/api/presets/volumes') {
-        // vários Preset Vol de uma vez (aba Medir): um backup só
+        // vários Preset Vol de uma vez (aba Medir): uma linha só no diário
         const l = (await corpo(req))?.mudancas as { slot: number; vol: number }[] | undefined;
         if (!Array.isArray(l) || !l.length) return json(res, 400, { erro: 'Nenhuma mudança enviada.' });
         const arq = ler<ArquivoPresets>(P.presets);
@@ -103,8 +118,9 @@ export function apiMk300(raiz: string): Plugin {
           if (!Number.isInteger(vol) || vol < 0 || vol > 100) return json(res, 400, { erro: `Preset Vol inválido no slot ${slot}.` });
           if (!arq.presets.some((p) => p.slot === slot)) return json(res, 404, { erro: `O slot ${slot} não tem preset.` });
         }
-        backup();
+        const antes = l.map(({ slot }) => copia(arq.presets.find((p) => p.slot === slot)!));
         for (const { slot, vol } of l) arq.presets.find((p) => p.slot === slot)!.vol = vol;
+        registrar('volumes', antes.map((a) => ({ slot: a.slot, antes: a, depois: arq.presets.find((p) => p.slot === a.slot)! })));
         arq.atualizado = new Date().toISOString();
         gravar(P.presets, arq);
         const fichas = gerarFichas(raiz, arq, ler<BaseDB>(P.base));
@@ -125,12 +141,41 @@ export function apiMk300(raiz: string): Plugin {
         if (req.method === 'GET' && url === '/api/dzh/previa') return json(res, 200, { presets: dzh.previa() });
         const md = url.match(/^\/api\/dzh\/preset\/(\d{1,3})$/);
         if (req.method === 'GET' && md) { const r = dzh.baixarPreset(res, +md[1]); if (r) return json(res, r.codigo, r); return; }
+        if (req.method === 'GET' && url === '/api/dzh/fabrica') return dzh.baixarFabrica(res);
         if (req.method === 'POST' && url === '/api/dzh/lote') { const r = dzh.lote(await corpo(req)); return json(res, r.ok ? 200 : 409, r); }
         if (req.method === 'GET' && url === '/api/dzh/baixar') return dzh.baixar(res, q.get('arquivo') || '');
       }
       if (req.method === 'GET' && url === '/api/historico') {
-        const l = fs.existsSync(P.historico) ? fs.readdirSync(P.historico).filter((f) => f.endsWith('.json')).sort().reverse() : [];
-        return json(res, 200, { arquivos: l });
+        const mudancas = lerDiario().reverse().slice(0, 50).map((m) => ({
+          quando: m.quando, acao: m.acao,
+          presets: m.itens.map((i) => ({ slot: i.slot, nome: (i.depois ?? i.antes)?.nome ?? '' })),
+        }));
+        return json(res, 200, { mudancas });
+      }
+      if (req.method === 'POST' && url === '/api/historico/desfazer') {
+        // volta a última mudança (que não seja ela mesma um "desfazer" já desfeito): grava os "antes" de novo
+        const l = lerDiario();
+        const ultima = l[l.length - 1];
+        if (!ultima) return json(res, 409, { erro: 'Não há mudança para desfazer.' });
+        const arq = ler<ArquivoPresets>(P.presets);
+        const base = ler<BaseDB>(P.base);
+        for (const it of ultima.itens) {
+          const atual = arq.presets.find((p) => p.slot === it.slot) ?? null;
+          if (JSON.stringify(atual) !== JSON.stringify(it.depois))
+            return json(res, 409, { erro: `O slot ${it.slot} mudou depois disso (fora do app?). Não desfiz nada, para não perder essa mudança.` });
+          if (it.antes && temErro(validarPreset(base, it.antes))) return json(res, 409, { erro: `A versão antiga do slot ${it.slot} não passa na validação. Não desfiz nada.` });
+        }
+        for (const it of ultima.itens) {
+          arq.presets = arq.presets.filter((p) => p.slot !== it.slot);
+          if (it.antes) arq.presets.push(it.antes);
+        }
+        arq.presets.sort((a, b) => a.slot - b.slot);
+        arq.atualizado = new Date().toISOString();
+        gravar(P.presets, arq);
+        // o desfazer tira a linha do diário: desfazer de novo volta a mudança anterior
+        gravarDiario(l.slice(0, -1));
+        const fichas = gerarFichas(raiz, arq, base);
+        return json(res, 200, { ok: true, arquivo: arq, fichas, desfeito: { quando: ultima.quando, acao: ultima.acao, slots: ultima.itens.map((i) => i.slot) } });
       }
       return json(res, 404, { erro: 'Rota não encontrada.' });
     } catch (e) {

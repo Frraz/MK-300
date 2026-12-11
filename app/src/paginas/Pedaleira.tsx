@@ -13,7 +13,7 @@ import { corLed, haQuanto, naPedaleira, situacaoDe, type NaPedaleira } from '../
 interface Previa { slot: number; nome: string; bloqueado: boolean; avisos: Aviso[] }
 interface Backup { arquivo: string; data: string; quando: string; rotulo: string; tamanho: number }
 interface ItemArquivo { arquivo: string; tipo: 'backup' | 'amostra' | 'gerado'; rotulo: string }
-interface Arquivos { backups: Backup[]; itens: ItemArquivo[] }
+interface Arquivos { backups: Backup[]; itens: ItemArquivo[]; sobrando?: number; fabrica?: boolean }
 interface ItemLido { slot: number | null; lido: PresetLido; diferencas: Diferenca[] | null }
 interface Analise { tipo: 'avulso' | 'completo'; itens: ItemLido[]; erro?: string }
 interface ResultadoLote {
@@ -33,7 +33,6 @@ export function Pedaleira() {
   const [arquivos, setArquivos] = useState<Arquivos | null>(null);
   const [previa, setPrevia] = useState<Previa[] | null>(null);
   const [erro, setErro] = useState<string | null>(null);
-  const [escolhido, setEscolhido] = useState('');
   const [leitura, setLeitura] = useState<{ arquivo: string; itens: ItemLido[]; erro?: string } | null>(null);
   const [sel, setSel] = useState<Set<number>>(new Set());
   const [lote, setLote] = useState<ResultadoLote | null>(null);
@@ -48,7 +47,8 @@ export function Pedaleira() {
   useEffect(carregar, [carregar, arq]);
 
   const backups = arquivos?.backups ?? [];
-  const bk = backups.find((b) => b.arquivo === escolhido) ?? backups[0];
+  // o backup em uso é sempre o atual (o mais novo); a pasta guarda só ele
+  const bk = backups[0];
 
   // lê o backup em uso para mostrar o que já está na pedaleira
   useEffect(() => {
@@ -83,7 +83,7 @@ export function Pedaleira() {
       <ComoImportar />
       {!arquivos || !previa ? (!erro && <Carregando texto="Conferindo os presets e os backups…" />) : (
         <>
-          <PassoBackup backups={backups} bk={bk} onEscolher={setEscolhido} />
+          <PassoBackup bk={bk} sobrando={arquivos.sobrando ?? 0} fabrica={!!arquivos.fabrica} />
           {/* o bloco envolve a lista e o passo 3: assim a barra da seleção fica presa embaixo da tela enquanto se rola a lista */}
           <div className="ped-fluxo">
             <PassoEscolher previa={previa} bk={bk} naPed={naPed} lendo={!!bk && !leitura} erroLeitura={leitura?.erro} sel={sel} setSel={setSel} />
@@ -91,7 +91,7 @@ export function Pedaleira() {
           </div>
         </>
       )}
-      <Ler itens={arquivos?.itens ?? []} aoGuardar={() => { setEscolhido(''); carregar(); document.getElementById('p1-t')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} />
+      <Ler itens={arquivos?.itens ?? []} aoGuardar={() => { carregar(); document.getElementById('p1-t')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} />
     </div>
   );
 }
@@ -112,7 +112,7 @@ function ComoImportar() {
         <div>
           <h3>Vários de uma vez (arquivo completo)</h3>
           <ol>
-            <li>No M-EFCS: <b>Share all presets</b> logo antes, e guarde o arquivo na pasta de backups do app (<code>dzh/backup</code>).</li>
+            <li>No M-EFCS: <b>Share all presets</b> logo antes, e guarde o arquivo no app (em <b>Ler o que está na pedaleira</b> › Guardar como backup atual).</li>
             <li>Aqui: marque os presets e <b>Montar arquivo completo</b>.</li>
             <li>No M-EFCS: <b>Import all presets</b> com o arquivo montado.</li>
           </ol>
@@ -128,7 +128,7 @@ function ComoImportar() {
 }
 
 // ------------------------------------------------------------------ passo 1
-function PassoBackup({ backups, bk, onEscolher }: { backups: Backup[]; bk?: Backup; onEscolher: (a: string) => void }) {
+function PassoBackup({ bk, sobrando, fabrica }: { bk?: Backup; sobrando: number; fabrica: boolean }) {
   const quanto = bk ? haQuanto(bk.data) : '';
   return (
     <section className="ped-passo" aria-labelledby="p1-t">
@@ -136,7 +136,7 @@ function PassoBackup({ backups, bk, onEscolher }: { backups: Backup[]; bk?: Back
       {!bk ? (
         <div className="prob aviso">
           <TriangleAlert size={18} aria-hidden="true" />
-          <p>Nenhum backup ainda. No M-EFCS, toque em <b>Share all presets</b> e guarde o arquivo na pasta de backups do app (<code>dzh/backup</code>), com a data e a hora no nome. Depois clique em <b>Atualizar</b>.</p>
+          <p>Nenhum backup ainda. No M-EFCS, toque em <b>Share all presets</b>, abra o arquivo em <b>Ler o que está na pedaleira</b> (abaixo) e clique em <b>Guardar como backup atual</b>.</p>
         </div>
       ) : (
         <div className={'ped-backup' + (quanto === 'hoje' ? ' em-dia' : ' velho')}>
@@ -149,16 +149,15 @@ function PassoBackup({ backups, bk, onEscolher }: { backups: Backup[]; bk?: Back
             )}
             <small className="muted" translate="no">Arquivo: {nomeArquivo(bk.arquivo)}</small>
           </div>
-          {backups.length > 1 && (
-            <label className="campo pb-outro">
-              <span>Usar outro backup</span>
-              <select name="backup" value={bk.arquivo} onChange={(e) => onEscolher(e.target.value)}>
-                {backups.map((b, i) => <option key={b.arquivo} value={b.arquivo}>{b.rotulo}{i === 0 ? ' (o mais novo)' : ''}</option>)}
-              </select>
-            </label>
-          )}
         </div>
       )}
+      {sobrando > 0 && (
+        <p className="prob aviso" role="status"><TriangleAlert size={18} aria-hidden="true" /> Há {plural(sobrando, 'backup antigo', 'backups antigos')} na pasta <code>dzh/backup</code>. O app usa o mais novo. Guarde o próximo Share all pelo app (em <b>Ler o que está na pedaleira</b>, abaixo) e os antigos vão para a lixeira.</p>
+      )}
+      <p className="muted ped-guarda">
+        O app guarda só o backup atual: quando você guarda um Share all novo, o anterior vai para a lixeira.
+        {fabrica && <> Os presets de fábrica ficam sempre no app: <a href="/api/dzh/fabrica" download>baixar a fábrica (MK300-fabrica-AM4.adzh)</a> para guardar onde quiser. ❓ Ainda não testamos o <b>Import all</b> com esse arquivo.</>}
+      </p>
     </section>
   );
 }
@@ -357,7 +356,7 @@ function PassoMontar({ bk, sel, setSel, lote, setLote, aoMontar }: {
             <li>Confira na tela os itens marcados “para conferir”.</li>
             <li>Faça um <b>Share all</b> novo e clique em <b>Atualizar</b>: a coluna “Na pedaleira” deve mostrar “Igual à ficha”.</li>
           </ol>
-          <p className="dica">O arquivo também fica guardado na pasta do app (<code>dzh/gerados</code>), junto com o .dzh de cada preset. Primeira vez? Teste antes com um preset só.</p>
+          <p className="dica">O app guarda só o último arquivo montado (<code>dzh/gerados</code>); montar outro substitui este. Primeira vez? Teste antes com um preset só.</p>
         </div>
       ) : (
         <div className="prob erro" role="alert">
@@ -404,7 +403,7 @@ function Ler({ itens, aoGuardar }: { itens: ItemArquivo[]; aoGuardar: () => void
     if (!enviado) return;
     const r = await pedir<{ rotulo: string; jaExistia: boolean }>('/api/dzh/backup', { method: 'POST', body: JSON.stringify({ base64: enviado }) });
     if (!r.ok) { setGuardado({ ok: false, texto: r.erro ?? 'Não consegui guardar o backup.' }); return; }
-    setGuardado({ ok: true, texto: r.jaExistia ? 'Este arquivo já estava guardado: ' + r.rotulo + '. Ele passou a ser o backup em uso.' : 'Guardado como ' + r.rotulo + '. A lista lá em cima agora compara com ele.' });
+    setGuardado({ ok: true, texto: r.jaExistia ? 'Este arquivo já estava guardado: ' + r.rotulo + '. Ele passou a ser o backup em uso.' : 'Guardado como ' + r.rotulo + '. A lista lá em cima agora compara com ele; o backup anterior foi para a lixeira.' });
     aoGuardar();
   }
 

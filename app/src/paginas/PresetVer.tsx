@@ -77,7 +77,7 @@ export function PresetVer() {
   });
 
   async function apagar() {
-    const ok = await confirmar({ titulo: `Apagar ${pad3(p!.slot)} ${p!.nome}?`, texto: <p>A ficha sai do app e o slot fica livre. Uma cópia fica guardada no histórico do app.</p>, sim: 'Apagar o preset', perigo: true });
+    const ok = await confirmar({ titulo: `Apagar ${pad3(p!.slot)} ${p!.nome}?`, texto: <p>A ficha sai do app e o slot fica livre. Dá para voltar atrás em Presets › Desfazer a última mudança.</p>, sim: 'Apagar o preset', perigo: true });
     if (!ok) return;
     const r = await apagarPreset(p!.slot);
     if (r.ok) nav('/presets#banco-' + bancoDe(p!.slot)); else await confirmar({ titulo: 'Não consegui apagar', texto: <p>{r.erro}</p>, sim: 'Ok' });

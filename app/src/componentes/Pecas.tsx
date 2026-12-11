@@ -1,11 +1,11 @@
 // Peças visuais da tela do preset, no estilo do app MK300.
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { Download, RefreshCw, TriangleAlert } from 'lucide-react';
+import { Download, RefreshCw, TriangleAlert, Undo2 } from 'lucide-react';
 import type { BlocoPreset, Modulo, Preset, StatusParam } from '../../shared/tipos';
 import { ORDEM, ORDEM_CONTROLES } from '../../shared/tipos';
 import { bancoDe, letraDe, pad3 } from '../../shared/formato';
-import { useDados } from '../dados';
+import { pedir, useDados } from '../dados';
 import { IconeModulo } from './IconeModulo';
 import { Knob } from './Knob';
 import { MODNOME, PS, corLed, modeloDe } from '../util';
@@ -204,5 +204,44 @@ export function BaixarDzh({ slot, classe = 'btn' }: { slot: number; classe?: str
       </button>
       {erro && <p className="prob erro baixar-erro" role="alert">{erro} <Link to="/pedaleira">Ver na Pedaleira</Link></p>}
     </>
+  );
+}
+
+interface MudancaResumo { quando: string; acao: 'gravar' | 'apagar' | 'volumes'; presets: { slot: number; nome: string }[] }
+const ACAO: Record<MudancaResumo['acao'], string> = { gravar: 'salvou', apagar: 'apagou', volumes: 'mudou o volume de' };
+
+/** "Desfazer a última mudança": lê o diário do app e volta a mudança mais nova (um passo por clique). */
+export function DesfazerUltima() {
+  const { arq, desfazer } = useDados();
+  const [ultima, setUltima] = useState<MudancaResumo | null>(null);
+  const [msg, setMsg] = useState<string | null>(null);
+  const [confirmar, dialogo] = useConfirmar();
+  useEffect(() => {
+    let vivo = true;
+    pedir<{ mudancas: MudancaResumo[] }>('/api/historico').then((r) => { if (vivo) setUltima(r.ok ? r.mudancas?.[0] ?? null : null); });
+    return () => { vivo = false; };
+  }, [arq]);
+  if (!ultima) return msg ? <p className="desfazer-msg" role="status">{msg}</p> : null;
+  const quais = ultima.presets.map((p) => `${pad3(p.slot)} ${p.nome}`);
+  const lista = quais.length > 3 ? `${quais.slice(0, 3).join(', ')} e mais ${quais.length - 3}` : quais.join(', ');
+  const quando = new Date(ultima.quando).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+  async function clicar() {
+    const ok = await confirmar({
+      titulo: 'Desfazer a última mudança?',
+      texto: <p>Em {quando} você {ACAO[ultima!.acao]} <b translate="no">{lista}</b>. Esse preset volta a ser como era antes.</p>,
+      sim: 'Desfazer',
+    });
+    if (!ok) return;
+    const r = await desfazer();
+    setMsg(r.ok ? `Desfeito: ${lista}.` : r.erro ?? 'Não consegui desfazer.');
+  }
+  return (
+    <div className="desfazer">
+      <button type="button" className="btn" onClick={clicar} title={`Última mudança: ${ACAO[ultima.acao]} ${lista} (${quando})`}>
+        <Undo2 size={18} aria-hidden="true" /> Desfazer a última mudança
+      </button>
+      {msg && <p className="desfazer-msg" role="status">{msg}</p>}
+      {dialogo}
+    </div>
   );
 }

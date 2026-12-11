@@ -120,7 +120,7 @@ if (!arquivos.length) {
   const pasta = path.join(RAIZ, 'meus-timbres');
   arquivos = fs.readdirSync(pasta).filter((f) => f.endsWith('.md') && !/LEIA-ME/i.test(f)).map((f) => path.join(pasta, f));
 }
-// fichas geradas por construir-site.js já foram validadas na fonte (presets/presets.js, validar-presets.js)
+// fichas geradas pelo app (ou pelo site antigo) já foram validadas na fonte, por app/shared/validar.ts
 arquivos = arquivos.filter((a) => { const t = fs.readFileSync(a, 'utf8'); return !t.startsWith('<!-- gerado por construir-site.js') && !t.startsWith('<!-- gerado pelo app MK-300'); });
 arquivos.forEach((a) => validarArquivo(path.resolve(a)));
 

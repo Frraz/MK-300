@@ -1,5 +1,5 @@
 // Validação de presets contra a base V076. Usada no editor (ao vivo) e no servidor (antes de gravar).
-// Porte de docs/base-de-dados/validar-presets.js.
+// Nasceu do antigo docs/base-de-dados/validar-presets.js (removido em 11/12/2026).
 import type { BaseDB, Modulo, ModeloDB, Preset, Valor } from './tipos.ts';
 import { ORDEM } from './tipos.ts';
 import { FIGURAS } from './formato.ts';

@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-12-08",
+  "atualizado": "2026-12-11T14:46:09.410480Z",
   "categorias": {
     "fabrica": {
       "nome": "Fábrica",
@@ -41,6 +41,11 @@
       "nome": "Violão (acústicos)",
       "cor": "ciano",
       "desc": "Sons de violão: aço, nylon, 12 cordas e louvor. Use o captador do braço, tone aberto."
+    },
+    "ferramenta": {
+      "nome": "Ferramentas",
+      "cor": "cinza",
+      "desc": "Presets técnicos usados pela aba Medir. Não são timbres para tocar."
     }
   },
   "bancos": {
@@ -79,6 +84,18 @@
     "9": {
       "categoria": "acustico",
       "titulo": "Violão (acústicos)"
+    },
+    "10": {
+      "categoria": "igreja",
+      "titulo": "Igreja pentecostal"
+    },
+    "11": {
+      "categoria": "musica",
+      "titulo": "Músicas 3"
+    },
+    "40": {
+      "categoria": "ferramenta",
+      "titulo": "Ferramentas"
     }
   },
   "controlesPadrao": {
@@ -4473,6 +4490,789 @@
           "Repetições atrapalhando",
           "DLY Fb 15"
         ]
+      ]
+    },
+    {
+      "slot": 37,
+      "nome": "AD CLEAN",
+      "led": "azul",
+      "categoria": "igreja",
+      "tags": [
+        "igreja",
+        "pentecostal",
+        "clean",
+        "Fender"
+      ],
+      "resumo": "Clean encorpado com um fio de drive, para acordes e dedilhado no louvor pentecostal.",
+      "vol": 70,
+      "pan": "C",
+      "bpm": 72,
+      "modulos": {
+        "WAH": {
+          "on": false,
+          "modelo": "Cry-Wah",
+          "p": {
+            "Gain": 60,
+            "Level": 60
+          }
+        },
+        "FX": {
+          "on": true,
+          "modelo": "Compress",
+          "p": {
+            "Sustain": 40,
+            "Attack": 60,
+            "Level": 50,
+            "Blend": 50
+          }
+        },
+        "GATE": {
+          "on": false
+        },
+        "DS": {
+          "on": true,
+          "modelo": "22TS-9",
+          "p": {
+            "Gain": 0,
+            "Level": 80,
+            "Bass": 45,
+            "Middle": 60,
+            "Treble": 50,
+            "Reso": 0,
+            "Pres": 50,
+            "Bright": 90
+          }
+        },
+        "AMP": {
+          "on": true,
+          "modelo": "18FD_CH1_HOT",
+          "p": {
+            "Gain": 35,
+            "Level": 60,
+            "Bass": 50,
+            "Middle": 60,
+            "Treble": 55,
+            "Reso": 10,
+            "Pres": 50,
+            "Bright": 50
+          }
+        },
+        "CAB": {
+          "on": true,
+          "modelo": "18FD_TW1971",
+          "p": {
+            "Level": 75,
+            "Low Cut": 90,
+            "High Cut": "9.0K"
+          }
+        },
+        "EQ": {
+          "on": true,
+          "modelo": "Guitar EQ 6",
+          "p": {
+            "100Hz": 0,
+            "200Hz": 0,
+            "400Hz": -2,
+            "800Hz": 1,
+            "1.6kHz": 0,
+            "3.2kHz": 1
+          }
+        },
+        "MOD": {
+          "on": false
+        },
+        "REV": {
+          "on": true,
+          "modelo": "Plate",
+          "p": {
+            "Decay": 40,
+            "Mix": 16
+          }
+        },
+        "DLY": {
+          "on": true,
+          "modelo": "Analog Stereo",
+          "p": {
+            "Time": "1/4",
+            "Fb": 18,
+            "Mix": 12,
+            "Sync": "On"
+          }
+        },
+        "VOL": {
+          "on": true,
+          "modelo": "VOL",
+          "p": {
+            "VOL": 100
+          }
+        }
+      },
+      "controles": {
+        "CtrlA": "DS liga/desliga (desligado = clean puro)"
+      },
+      "porque": [
+        "Twin \"hot\" com um TS-9 sempre ligado de Gain 0: o clean ganha médio e um pouquinho de pelo, sem virar crunch.",
+        "Sem chorus: o clean pentecostal é mais direto e presente que o de worship.",
+        "Delay de 1/4 baixinho e Plate curto: ambiência sem tirar a guitarra da frente.",
+        "CAB com High Cut mais aberto (8–9K) e microfone MD421/U87 em vez do SM57: menos som abafado e anasalado."
+      ],
+      "ajustes": [
+        [
+          "Quer o clean puro",
+          "CtrlA desliga o TS-9"
+        ],
+        [
+          "Quer mais drive",
+          "KNOB1 (AMP Gain) para 45"
+        ],
+        [
+          "Embolou no grave",
+          "AMP Reso 0 ou CAB Low Cut 110"
+        ]
+      ]
+    },
+    {
+      "slot": 38,
+      "nome": "AD BASE",
+      "led": "verde",
+      "categoria": "igreja",
+      "tags": [
+        "igreja",
+        "pentecostal",
+        "base",
+        "Marshall"
+      ],
+      "resumo": "Base forte de louvor pentecostal: Marshall com médio na frente e TS de boost. Aparece na banda sem embolar.",
+      "vol": 40,
+      "pan": "C",
+      "bpm": 72,
+      "modulos": {
+        "WAH": {
+          "on": false,
+          "modelo": "Cry-Wah",
+          "p": {
+            "Gain": 60,
+            "Level": 60
+          }
+        },
+        "FX": {
+          "on": false
+        },
+        "GATE": {
+          "on": true,
+          "modelo": "AI Gate",
+          "p": {
+            "Gate": 40,
+            "Bias": 0,
+            "Detect": "Input"
+          }
+        },
+        "DS": {
+          "on": true,
+          "modelo": "2TS8",
+          "p": {
+            "Gain": 0,
+            "Level": 85,
+            "Bass": 40,
+            "Middle": 60,
+            "Treble": 50,
+            "Reso": 0,
+            "Pres": 45,
+            "Bright": 80
+          }
+        },
+        "AMP": {
+          "on": true,
+          "modelo": "38JVMcrunch",
+          "p": {
+            "Gain": 55,
+            "Level": 55,
+            "Bass": 55,
+            "Middle": 62,
+            "Treble": 55,
+            "Reso": 20,
+            "Pres": 45,
+            "Bright": 45
+          }
+        },
+        "CAB": {
+          "on": true,
+          "modelo": "3JVM_G12_ECM",
+          "p": {
+            "Level": 80,
+            "Low Cut": 85,
+            "High Cut": "8.5K"
+          }
+        },
+        "EQ": {
+          "on": true,
+          "modelo": "Guitar EQ 6",
+          "p": {
+            "100Hz": 0,
+            "200Hz": 0,
+            "400Hz": -2,
+            "800Hz": 1,
+            "1.6kHz": 1,
+            "3.2kHz": 1
+          }
+        },
+        "MOD": {
+          "on": false
+        },
+        "REV": {
+          "on": true,
+          "modelo": "Plate",
+          "p": {
+            "Decay": 35,
+            "Mix": 12
+          }
+        },
+        "DLY": {
+          "on": true,
+          "modelo": "Duck Stereo",
+          "p": {
+            "Time": "1/8D",
+            "Fb": 18,
+            "Mix": 12,
+            "Sync": "On"
+          }
+        },
+        "VOL": {
+          "on": true,
+          "modelo": "VOL",
+          "p": {
+            "VOL": 100
+          }
+        }
+      },
+      "porque": [
+        "JVM crunch empurrado por um TS8 de Gain 0: o som de \"Marshall de igreja\", com médio que corta no PA.",
+        "O drive vem do amp; o TS na frente entra com Gain baixo, só como boost (lição do 020: distorção empilhada embola).",
+        "Médio é o que faz a guitarra aparecer no meio da banda; o corte em 400 Hz no EQ tira o som de \"caixa\" sem perder corpo.",
+        "Duck Stereo: as repetições baixam enquanto você toca e aparecem nas pausas, então a base não embola."
+      ],
+      "ajustes": [
+        [
+          "Embolou",
+          "KNOB1 (Gain) −10 ou AMP Reso 10"
+        ],
+        [
+          "Falta presença",
+          "EQ 3.2kHz +2"
+        ],
+        [
+          "Chiando parado",
+          "Gate 45–50 ou High Cut 8.0K"
+        ]
+      ]
+    },
+    {
+      "slot": 39,
+      "nome": "AD PESADO",
+      "led": "laranja",
+      "categoria": "igreja",
+      "tags": [
+        "igreja",
+        "pentecostal",
+        "base",
+        "pesado",
+        "Bogner"
+      ],
+      "resumo": "Base pesada de refrão e congresso: parede de guitarra com grave encorpado e médio presente, sem embolar.",
+      "vol": 25,
+      "pan": "C",
+      "bpm": 72,
+      "modulos": {
+        "WAH": {
+          "on": false,
+          "modelo": "Cry-Wah",
+          "p": {
+            "Gain": 60,
+            "Level": 60
+          }
+        },
+        "FX": {
+          "on": false
+        },
+        "GATE": {
+          "on": true,
+          "modelo": "AI Gate",
+          "p": {
+            "Gate": 50,
+            "Bias": 0,
+            "Detect": "Input"
+          }
+        },
+        "DS": {
+          "on": true,
+          "modelo": "22TS-9",
+          "p": {
+            "Gain": 0,
+            "Level": 85,
+            "Bass": 40,
+            "Middle": 55,
+            "Treble": 50,
+            "Reso": 0,
+            "Pres": 45,
+            "Bright": 80
+          }
+        },
+        "AMP": {
+          "on": true,
+          "modelo": "70XC_OD",
+          "p": {
+            "Gain": 50,
+            "Level": 55,
+            "Bass": 55,
+            "Middle": 60,
+            "Treble": 55,
+            "Reso": 30,
+            "Pres": 45,
+            "Bright": 40
+          }
+        },
+        "CAB": {
+          "on": true,
+          "modelo": "12MESA_412_EC",
+          "p": {
+            "Level": 80,
+            "Low Cut": 90,
+            "High Cut": "8.0K"
+          }
+        },
+        "EQ": {
+          "on": true,
+          "modelo": "Guitar EQ 6",
+          "p": {
+            "100Hz": 1,
+            "200Hz": 0,
+            "400Hz": -3,
+            "800Hz": 1,
+            "1.6kHz": 2,
+            "3.2kHz": 0
+          }
+        },
+        "MOD": {
+          "on": false
+        },
+        "REV": {
+          "on": true,
+          "modelo": "Plate",
+          "p": {
+            "Decay": 30,
+            "Mix": 10
+          }
+        },
+        "DLY": {
+          "on": false,
+          "modelo": "Analog Stereo",
+          "p": {
+            "Time": "1/8D",
+            "Fb": 18,
+            "Mix": 12,
+            "Sync": "On"
+          }
+        },
+        "VOL": {
+          "on": true,
+          "modelo": "VOL",
+          "p": {
+            "VOL": 100
+          }
+        }
+      },
+      "porque": [
+        "Bogner Ecstasy no canal de drive: parede de som com médio (não é \"escavado\" como um Rectifier).",
+        "TS-9 de Gain 0 na frente aperta o grave: os acordes pesados ficam firmes em vez de \"embolados\".",
+        "Reso 30 e caixa Mesa 4x12 com MD421 dão o grave encorpado; o corte de 400 Hz evita a lama.",
+        "Delay desligado (CtrlB liga): base pesada fica mais clara seca."
+      ],
+      "ajustes": [
+        [
+          "Embolou nos acordes rápidos",
+          "Gain 40 ou Reso 15"
+        ],
+        [
+          "Pesado demais para a música",
+          "Use o 038 AD BASE"
+        ],
+        [
+          "Chiando parado",
+          "Gate 55 e abafe as cordas nas pausas"
+        ]
+      ]
+    },
+    {
+      "slot": 40,
+      "nome": "AD SOLO",
+      "led": "vermelho",
+      "categoria": "igreja",
+      "tags": [
+        "igreja",
+        "pentecostal",
+        "solo",
+        "Bogner"
+      ],
+      "resumo": "Solo pesado e cantado de louvor pentecostal: médio na frente, sustain, delay audível. Fica uns 2–3 dB acima da base.",
+      "vol": 35,
+      "pan": "C",
+      "bpm": 72,
+      "modulos": {
+        "WAH": {
+          "on": false,
+          "modelo": "Cry-Wah",
+          "p": {
+            "Gain": 60,
+            "Level": 60
+          }
+        },
+        "FX": {
+          "on": false
+        },
+        "GATE": {
+          "on": true,
+          "modelo": "AI Gate",
+          "p": {
+            "Gate": 45,
+            "Bias": 0,
+            "Detect": "Input"
+          }
+        },
+        "DS": {
+          "on": true,
+          "modelo": "2TS8",
+          "p": {
+            "Gain": 10,
+            "Level": 85,
+            "Bass": 40,
+            "Middle": 65,
+            "Treble": 50,
+            "Reso": 0,
+            "Pres": 45,
+            "Bright": 80
+          }
+        },
+        "AMP": {
+          "on": true,
+          "modelo": "85BOG_LEAD",
+          "p": {
+            "Gain": 50,
+            "Level": 55,
+            "Bass": 50,
+            "Middle": 65,
+            "Treble": 55,
+            "Reso": 15,
+            "Pres": 45,
+            "Bright": 45
+          }
+        },
+        "CAB": {
+          "on": true,
+          "modelo": "3JVM_G12_ECM",
+          "p": {
+            "Level": 80,
+            "Low Cut": 100,
+            "High Cut": "8.5K"
+          }
+        },
+        "EQ": {
+          "on": true,
+          "modelo": "Guitar EQ 6",
+          "p": {
+            "100Hz": 0,
+            "200Hz": 0,
+            "400Hz": -2,
+            "800Hz": 2,
+            "1.6kHz": 1,
+            "3.2kHz": 0
+          }
+        },
+        "MOD": {
+          "on": false
+        },
+        "REV": {
+          "on": true,
+          "modelo": "Hall",
+          "p": {
+            "Decay": 45,
+            "Mix": 18
+          }
+        },
+        "DLY": {
+          "on": true,
+          "modelo": "Analog Stereo",
+          "p": {
+            "Time": "1/4",
+            "Fb": 30,
+            "Mix": 20,
+            "Sync": "On"
+          }
+        },
+        "VOL": {
+          "on": true,
+          "modelo": "VOL",
+          "p": {
+            "VOL": 100
+          }
+        }
+      },
+      "porque": [
+        "Bogner Shiva lead com TS8 (Gain 10, médio 65): o solo canta e sustenta sem precisar de ganho exagerado.",
+        "Pesado como a base, mas com menos grave (Low Cut 100) e mais 800 Hz: cada nota aparece, sem embolar.",
+        "Delay de 1/4 audível e Hall médio: o solo pentecostal clássico, que \"enche\" o templo.",
+        "Preset Vol 35 contra 40 da base, mas com mais médio: soa uns 2–3 dB acima. Ajuste de ouvido."
+      ],
+      "ajustes": [
+        [
+          "Solo some na banda",
+          "Preset Vol 40 ou EQ 800Hz +3"
+        ],
+        [
+          "Saturado demais",
+          "KNOB1 (Gain) 40 ou DS Gain 0"
+        ],
+        [
+          "Muito ambiente",
+          "KNOB2 (REV Mix) 12 e KNOB3 (DLY Mix) 15"
+        ]
+      ]
+    },
+    {
+      "slot": 41,
+      "nome": "FIEL VIDA",
+      "led": "vermelho",
+      "categoria": "musica",
+      "tags": [
+        "igreja",
+        "pentecostal",
+        "Rose Nascimento",
+        "heavy",
+        "power chords",
+        "Mesa"
+      ],
+      "resumo": "Heavy de igreja: power chords pesados e definidos, médio-grave cheio e agudo contido (feito a partir da análise do áudio do vídeo). O CtrlA vira o modo solo.",
+      "vol": 25,
+      "pan": "C",
+      "bpm": 72,
+      "musica": {
+        "titulo": "Fiel Toda Vida",
+        "artista": "Rose Nascimento · guitarra no estilo dos covers ao vivo (referência: vídeo \"Jó\", Alef Sousa)"
+      },
+      "modulos": {
+        "WAH": {
+          "on": false,
+          "modelo": "Cry-Wah",
+          "p": {
+            "Gain": 60,
+            "Level": 60
+          }
+        },
+        "FX": {
+          "on": false,
+          "modelo": "E Boost",
+          "p": {
+            "Gain": 40,
+            "Bass": 40,
+            "Mid": 65,
+            "Treble": 45,
+            "Level": 65
+          }
+        },
+        "GATE": {
+          "on": true,
+          "modelo": "AI Gate",
+          "p": {
+            "Gate": 55,
+            "Bias": 0,
+            "Detect": "Input"
+          }
+        },
+        "DS": {
+          "on": true,
+          "modelo": "22TS-9",
+          "p": {
+            "Gain": 0,
+            "Level": 85,
+            "Bass": 40,
+            "Middle": 55,
+            "Treble": 40,
+            "Reso": 0,
+            "Pres": 40,
+            "Bright": 60
+          }
+        },
+        "AMP": {
+          "on": true,
+          "modelo": "16MES_RED",
+          "p": {
+            "Gain": 50,
+            "Level": 55,
+            "Bass": 50,
+            "Middle": 60,
+            "Treble": 40,
+            "Reso": 25,
+            "Pres": 30,
+            "Bright": 30
+          }
+        },
+        "CAB": {
+          "on": true,
+          "modelo": "24Chug_L",
+          "p": {
+            "Level": 80,
+            "Low Cut": 75,
+            "High Cut": "6.0K"
+          }
+        },
+        "EQ": {
+          "on": true,
+          "modelo": "Guitar EQ 6",
+          "p": {
+            "100Hz": 0,
+            "200Hz": 0,
+            "400Hz": 1,
+            "800Hz": 1,
+            "1.6kHz": -1,
+            "3.2kHz": -3
+          }
+        },
+        "MOD": {
+          "on": false
+        },
+        "REV": {
+          "on": true,
+          "modelo": "Plate",
+          "p": {
+            "Decay": 30,
+            "Mix": 8
+          }
+        },
+        "DLY": {
+          "on": false,
+          "modelo": "Duck Stereo",
+          "p": {
+            "Time": "1/4",
+            "Fb": 25,
+            "Mix": 18,
+            "Sync": "On"
+          }
+        },
+        "VOL": {
+          "on": true,
+          "modelo": "VOL",
+          "p": {
+            "VOL": 100
+          }
+        }
+      },
+      "controles": {
+        "CtrlA": "FX + DLY liga/desliga (modo solo: E Boost de médio + delay)",
+        "CtrlB": "DLY liga/desliga"
+      },
+      "porque": [
+        "Análise do áudio do vídeo (mono, 188 s): a energia se concentra em 250–500 Hz (+2 a +5 dB acima de 1 kHz) e o agudo cai a partir de 1,6 kHz (−3 dB em 1,6k, −7 em 2,5k, −9 em 5k). É um heavy escuro e encorpado. A versão 1 fazia o contrário (cortava 400 Hz e reforçava 1,6k e 3,2k) e soou estridente.",
+        "Rectifier com Treble 40 e Pres/Bright 30, caixa 'Chug' (1960A + Recto com microfone de fita M160, que é macio) e High Cut 6.0K: peso sem agudo áspero.",
+        "A definição dos power chords vem do TS-9 de Gain 0 na frente (aperta o grave) e do gate 55 (as paradas ficam secas), não do agudo.",
+        "Modo solo (CtrlA): o E Boost (médio) entra antes do amp e liga o delay Duck. Mais ganho e mais médio, então o solo fica pesado e aparece sem virar massa.",
+        "A mix do vídeo tem baixo e bateria juntos: os números são uma tendência, não a guitarra isolada. Ajuste de ouvido tocando junto."
+      ],
+      "ajustes": [
+        [
+          "Ainda estridente",
+          "High Cut 5.5K ou EQ 3.2kHz −5"
+        ],
+        [
+          "Embolando nos power chords",
+          "Reso 15 ou CAB Low Cut 90 (não corte o 400 Hz)"
+        ],
+        [
+          "Falta peso",
+          "KNOB1 (AMP Gain) 60 ou Bass 55"
+        ],
+        [
+          "Pouca definição no ataque",
+          "Gate 60 e palhetada mais forte; se precisar, EQ 1.6kHz 0"
+        ],
+        [
+          "Solo some",
+          "FX Level 75 ou FX Mid 75"
+        ],
+        [
+          "Solo saturado demais",
+          "FX Gain 25"
+        ]
+      ],
+      "fontes": [
+        {
+          "t": "Vídeo de referência: \"Jó - Rose Nascimento (Cover)\", Alef Sousa",
+          "u": "https://www.youtube.com/watch?v=ax7Mtadt5Zk"
+        },
+        {
+          "t": "Análise espectral do áudio do vídeo (11/12/2026, feita pelo Claude com yt-dlp + numpy)",
+          "u": "https://www.youtube.com/watch?v=ax7Mtadt5Zk"
+        },
+        {
+          "t": "Fiel Toda Vida (Ao Vivo), Rose Nascimento: Amazon Music",
+          "u": "https://music.amazon.com/tracks/B073QSLVMG"
+        }
+      ],
+      "afinacao": "❓ Hipótese da análise: as notas graves mais tocadas são D#/Eb e a afinação está ~11 cents abaixo do A=440. Se a música estiver em Eb standard (meio tom abaixo), afine a guitarra meio tom abaixo para tocar as mesmas formas do vídeo"
+    },
+    {
+      "slot": 160,
+      "nome": "CALIBRA",
+      "led": "azul",
+      "categoria": "ferramenta",
+      "tags": [
+        "calibração",
+        "medição"
+      ],
+      "resumo": "Todos os blocos desligados: a pedaleira vira um fio. Usado pela aba Medir do app para medir o caminho do som. Não é para tocar.",
+      "vol": 50,
+      "pan": "C",
+      "bpm": 120,
+      "modulos": {
+        "WAH": {
+          "on": false
+        },
+        "FX": {
+          "on": false
+        },
+        "GATE": {
+          "on": false
+        },
+        "DS": {
+          "on": false
+        },
+        "AMP": {
+          "on": false
+        },
+        "CAB": {
+          "on": false
+        },
+        "EQ": {
+          "on": false
+        },
+        "MOD": {
+          "on": false
+        },
+        "REV": {
+          "on": false
+        },
+        "DLY": {
+          "on": false
+        },
+        "VOL": {
+          "on": false
+        }
+      },
+      "controles": {
+        "CtrlA": "livre (nada ligado neste preset)",
+        "CtrlB": "livre (nada ligado neste preset)"
+      },
+      "porque": [
+        "Sem AMP, CAB nem efeitos, o que entra sai igual (a menos do Preset Vol). Assim o app compara a guitarra seca com o som que passou pela pedaleira e descobre o volume certo para o re-amp.",
+        "Não mude nada neste preset: a calibração da aba Medir depende dele ficar assim."
       ]
     }
   ]

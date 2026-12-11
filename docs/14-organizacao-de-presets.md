@@ -57,7 +57,9 @@ Todos os presets devem ter o **mesmo volume percebido** (exceto o LEAD, que deve
 | **6** | 021–024 | Igreja e louvor | 021 IG CLEAN · 022 IG CRUNCH · 023 IG LEAD · 024 IG PAD |
 | **7–8** | 025–032 | Músicas | 025 BIF SOLO · 026 SYMPHONY · 027 DECODE BS · 028 DECODE LD · 029 DEBIL RIFF · 030 SNUFF · 031 SIMPLE MAN · 032 ONE STEP |
 | **9** | 033–036 | Violão (acústicos) | 033 VL JUMBO · 034 VL NYLON · 035 VL 12CORD · 036 VL LOUVOR |
-| **10–40** | 037–160 | Livres | Próximas músicas, estudo, gravação, laboratório de capturas |
+| **10** | 037–040 | Igreja pentecostal | 037 AD CLEAN · 038 AD BASE · 039 AD PESADO · 040 AD SOLO |
+| **11** | 041–044 | Músicas 3 | 041 FIEL VIDA (Rose Nascimento) · 042–044 livres |
+| **12–40** | 045–160 | Livres | Próximas músicas, estudo, gravação, laboratório de capturas |
 
 > **Antes de reorganizar:** faça um "Share all presets" e guarde com data no nome (ex.: `packs/2026-12-06 MK300_AllPresets (pedaleira antes das fichas).adzh`, já feito). Eles também podem ser restaurados pelo editor a qualquer momento, e a lista completa está em [13](13-presets-de-fabrica.md).
 

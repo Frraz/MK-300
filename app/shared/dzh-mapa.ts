@@ -348,6 +348,12 @@ export function presetParaDzh(db: BaseDB, preset: Preset, base: Uint8Array, mold
     if (pan.certeza !== 'ok') add('confira', 'Pan', `${preset.pan}: só L100, C e R100 foram vistos num arquivo; confira na tela`);
   }
 
+  // blocos que algum footswitch liga/desliga
+  const ligadosPorBotao = new Set<Modulo>();
+  for (const [nome, c] of Object.entries(controlesEfetivos(preset, controlesPadrao))) {
+    if (nome in REG_BOTAO) for (const m of lerTextoBotao(c.texto) ?? []) ligadosPorBotao.add(m);
+  }
+
   // blocos
   for (const mod of MODS) {
     const id = idDe(mod);
@@ -363,7 +369,9 @@ export function presetParaDzh(db: BaseDB, preset: Preset, base: Uint8Array, mold
     if (!modelo || idx === null) { add('falta', mod, `modelo "${b.modelo}" não existe na base`); continue; }
     const cm = certezaModelo(mod, b.modelo);
     // Bloco desligado com modelo incerto: não vale a pena bloquear, só grava ligado = 0 e mantém a base.
-    if (!b.on && cm !== 'ok') { p.ligado[id] = false; continue; }
+    // Exceção: se um footswitch liga o bloco, o modelo tem de ir para o arquivo; senão o botão liga o modelo da base
+    // (o 041 ligava um "Boost" no lugar do "E Boost", 11/12/2026).
+    if (!b.on && cm !== 'ok' && !ligadosPorBotao.has(mod)) { p.ligado[id] = false; continue; }
     if (cm === 'falta') add('falta', mod, `${b.modelo}: disposição dos knobs ainda não decifrada${mod === 'DS' ? ' (drives MW)' : ''}`);
     else if (cm === 'confira') add('confira', mod, mod === 'DS' && /^MW-/.test(b.modelo)
       ? `${b.modelo}: modelo certo; confira na tela se os knobs ficaram ${modelo.params.map((x) => `${x} ${b.p?.[x] ?? '(padrão)'}`).join(', ')}`

@@ -42,6 +42,23 @@ As globais **valem para todos os presets** e são salvas com **GLOB 2x** ("Globa
 - No editor dá para **exportar e importar** o Global EQ. **Crie um EQ por ambiente:** `EQ-Igreja.json`, `EQ-Fone.json`, `EQ-Amp.json`.
 - O Global EQ consome CPU: em presets pesados (reverb + capturas), pode sobrecarregar.
 
+### Som "abafado", "anasalado" ou "dentro de uma caixa"
+É uma queixa comum da MK-300, sobretudo no **fone**. Não há relato específico da MK-300 online. O que vale para qualquer modelador:
+
+| Sensação | Faixa | O que fazer |
+|---|---|---|
+| "Caixa de papelão", dentro de uma caixa | **300–600 Hz** | Corte de 2–4 dB, Q ~1,4 |
+| Anasalado, fanhoso | **800 Hz–1,2 kHz** | Corte pequeno (−1 a −2 dB). É também o médio que faz a guitarra aparecer |
+| Sem definição, sem ataque | **2,5–4 kHz** | Reforço pequeno (+1 a +2 dB) |
+| Abafado "por cima" | High Cut baixo | Abrir o High Cut do CAB para 8–9K (e deixar o do Global EQ em OFF) |
+
+**Causas no preset**, antes de mexer no global:
+- CAB High Cut em 6,5–7,5K;
+- microfone SM57 (médio "nasal"): troque por MD421 ou U87;
+- Pres/Bright muito baixos.
+
+O banco 10 (037–040) já segue isso. Valores de partida para o fone e roteiro de teste: [`global-eq/EQ-Fone.md`](../global-eq/EQ-Fone.md).
+
 ## Re-Amp na DAW, passo a passo
 
 1. Na DAW: faixa 1 = playback. Deixe **BT&USB VOL = 100** e controle o volume pela DAW.

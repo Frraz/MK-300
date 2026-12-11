@@ -17,6 +17,7 @@
 | Problema | Solução |
 |---|---|
 | Som áspero, "zumbindo", com areia | **CAB ligado** (indo para mesa/fone); **High Cut** de 6–8 kHz no CAB ou no Global EQ |
+| Som abafado, anasalado, "dentro de uma caixa" | CAB **High Cut 8–9K** e microfone **MD421/U87** em vez de SM57; no Global EQ, corte em **500 Hz** e um pouco em **1 kHz**, reforço leve em **3,2 kHz**. Veja [10](10-configuracoes-globais.md#som-abafado-anasalado-ou-dentro-de-uma-caixa) e `global-eq/EQ-Fone.md` |
 | Som embolado, grave demais no PA | **Low Cut** de 80–130 Hz (CAB ou Global EQ). Baixe o **Reso** das capturas (o padrão passou a 0 na V075) |
 | Palm mute embolado em high gain | Tire grave **antes** do amp (EQ ou drive na frente com pouco grave, estilo Tube Screamer); Low Cut mais alto |
 | Captura AM4 não muda com Reso/Pres/Bright | Era bug, corrigido na **V067**. Para soar neutro: Reso 0, Pres 50, Bright 100 |

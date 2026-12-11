@@ -11,3 +11,8 @@ dist/
 Thumbs.db
 desktop.ini
 *.log
+# Python
+__pycache__/
+# Medição: gerados pelo medicao/medir.py (as gravações .wav ficam em medicao/.gitignore)
+medicao/roteiro-gravacao.html
+medicao/di/.partes/

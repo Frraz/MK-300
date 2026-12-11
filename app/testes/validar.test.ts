@@ -15,9 +15,14 @@ describe('presets atuais', () => {
     const erros = validarTodos(base, arq.presets).filter((x) => x.nivel === 'erro');
     expect(erros).toEqual([]);
   });
-  it('são 36 presets (1–36), sem slot repetido', () => {
-    expect(arq.presets.length).toBe(36);
-    expect(new Set(arq.presets.map((p) => p.slot)).size).toBe(36);
+  it('são 42 presets (1–41 e o 160 CALIBRA), sem slot repetido', () => {
+    expect(arq.presets.length).toBe(42);
+    expect(new Set(arq.presets.map((p) => p.slot)).size).toBe(42);
+  });
+  it('o 160 CALIBRA tem todos os blocos desligados (a aba Medir depende disso)', () => {
+    const c = arq.presets.find((p) => p.slot === 160)!;
+    expect(c.nome).toBe('CALIBRA');
+    expect(Object.values(c.modulos).every((m) => !m.on)).toBe(true);
   });
 });
 

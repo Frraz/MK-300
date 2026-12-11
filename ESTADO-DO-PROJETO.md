@@ -1,6 +1,6 @@
 # Estado do projeto MK-300
 
-*Atualizado em 08/12/2026. Leia isto primeiro ao voltar ao projeto.*
+*Atualizado em 11/12/2026. Leia isto primeiro ao voltar ao projeto.*
 
 ## Regras do projeto
 1. **A tela da pedaleira vale mais que o PDF, que vale mais que a internet.** A V076 é nova e quase não há nada online. O que é duvidoso leva ❓ e não vira regra.
@@ -19,7 +19,7 @@
 | App: presets, editor com validação V076, comparar, ajustes, painel | `app/`, `start.cmd` | em uso; revisão geral em 08/12/2026 (Pedaleira em 3 passos com coluna "Na pedaleira" e sugestão de marcar Montado; Comparar com resumo por bloco, LED, afinação e controles; fábrica só consulta) |
 | Modo rede (celular e tablet) | `start-rede.cmd` | funcionando |
 | Formato .dzh: ler e gerar presets, lote seguro | aba **Pedaleira**, `docs/19`, `dzh/` | **provado na pedaleira** (019 RF THRASH no slot 40) |
-| Presets | 1–8 fábrica (consulta) · 9–36 **na pedaleira** e revisados de ouvido em 08/12 (17 aprovados; 10 ajustados esperando reteste) | `meus-timbres/banco-01…09`, notas no app |
+| Presets | 1–8 fábrica (consulta) · 37–40 **banco 10 novo (11/12), ainda não importado** · 9–36 **na pedaleira** e revisados de ouvido em 08/12 (17 aprovados; 10 ajustados esperando reteste) | `meus-timbres/banco-01…09`, notas no app |
 | Testes automáticos | `app/testes/` (132 unitários; os de volume seguem a ficha), `npm run teste:pedaleira` (navegador) | passando |
 
 ## Decisões tomadas
@@ -42,9 +42,21 @@
 | 08/12 | Violão na MK-300 = a receita da fábrica (presets 61–64): compressor, AMP clean "direto", **CAB desligado**. Os CABs `AC-…` **não** são IRs de violão (docs 07 e 15 corrigidos). |
 | 08/12 | **Revisão de ouvido dos presets 9–36** (áudio e transcrição em `meus-timbres/avaliacoes/`, Share all em `dzh/backup/2026-12-08 15h15`). Na pedaleira só tinha mudado o **Preset Vol**, e ele foi trazido para o app. 016 e 032 foram baixados para 25. |
 | 08/12 | Ajustes de timbre a partir da revisão: <br>• 015 e 029: menos chiado <br>• 016: definição <br>• 020: TS-9 de boost no lugar do DS-1, porque embolava riff rápido <br>• 026: mais grave e menos agudo, médio e "rasgado" <br>• 033, 035 e 036: agudo contido <br>• 025: wah com a faixa invertida (100 → 0) ❓ <br>Os 17 aprovados só com volume ficaram **Aprovado** no app. As regras viraram a seção "Calibrado no meu equipamento" do doc 15. |
+| 11/12 | **Banco 10 = Igreja pentecostal** (AD raiz, ao vivo), separado do banco 6, que é worship moderno: **037 AD CLEAN · 038 AD BASE · 039 AD PESADO · 040 AD SOLO**. Médio na frente, grave encorpado, drive do amp com TS de boost, CAB High Cut 8–9K e microfone MD421/U87. Substituem os de fábrica Pop-CL/OD/OD2/SOLO nos slots 37–40. |
+| 11/12 | **Som "abafado / dentro da caixa"**: ficha `global-eq/EQ-Fone.md` (Low Cut 70, 500 Hz −3, 1 kHz −1,5, 3,2 kHz +2) e seção no doc 10. Parte da causa está nos presets (High Cut 6,5–7,5K, SM57). O lote que abre o High Cut dos presets antigos só sai depois do teste e com aprovação. |
+| 11/12 | **041 FIEL VIDA v2** (banco 11 = Músicas 3), refeito a partir da **análise do áudio do vídeo**. A v1 (Marshall DSL, agudo reforçado) soou estridente. O vídeo concentra energia em 250–500 Hz e derruba o agudo depois de 1,6 kHz. A v2 usa Rectifier `16MES_RED` + TS-9 de Gain 0, CAB `24Chug_L` (microfone M160) com High Cut 6.0K e EQ 400 +1 · 3.2k −3. O **CtrlA liga FX (E Boost) + DLY** (modo solo). Hipótese: Eb standard ❓. |
+| 11/12 | **Gerador .dzh corrigido:** um bloco desligado com modelo incerto que **um footswitch liga** agora é gravado (com "confira"). Antes ficava o modelo da base sem aviso (o 041 ligaria um "Boost"). Os outros 40 presets saem byte a byte iguais. |
+| 11/12 | **Presets passam a ser ajustados por medição**, não por fone. Re-amp pela USB com `medicao/medir.py`: LUFS + espectro de cada preset. Régua de volume = cleans de fábrica 1 e 5; solos +2 dB; fábrica 1–8 não é alterada. **Fone de referência = KZ EDX Pro X** (o Havit H2002d e a caixinha de PC não servem para timbre). A compensação do fone vai no Global EQ, que não afeta a USB. |
+
+| 11/12 | **Aba Medir no app** substitui o `medir.py` (que fica como alternativa). O app comanda a pedaleira por **MIDI USB** (CC59 USB Audio, CC61 Rec Vol, CC60 BT&USB, Program Change) e mede pela USB no navegador (Brave). Cada CC é provado por áudio (o chiado só volta em Resample). Etapas: conexão → calibração automática (curva real do Rec Vol) → guitarra (DI + ganho do caminho medido tocando) → re-amp automático → resultados com "Aplicar Preset Vol". Novo preset **160 CALIBRA** (tudo desligado, banco 40 Ferramentas) é a referência. |
 
 ## Pendências
 **Com você (na pedaleira):**
+- [ ] **Importar 37–41 e o 160 CALIBRA:** Share all novo → app → Pedaleira → marcar 37–41 e 160 → Import all.
+- [ ] **Sessão de medição na aba Medir** (~40 min, quase toda automática): 1 Conexão → 2 Calibração → 3 Sua guitarra → 4 Medir presets 1–41. Depois o Claude ajusta volume e agudo dos presets 9–41 e medimos de novo.
+- [ ] **Banco 10 (037–040):** Share all novo → app → Pedaleira → marcar 37–40 → Import all. Tocar no fone e anotar no app. Conferir o LED do 039 (laranja, tom aproximado) e o 1/8D do 038/039.
+- [ ] **041 FIEL VIDA:** importar junto com o lote 37–40 e comparar com o vídeo (Alef Sousa, "Jó").
+- [ ] **Global EQ Fone:** ajustar na pedaleira com `global-eq/EQ-Fone.md`, comparar ligado/desligado com o volume igual e exportar (Share EQ) para `global-eq/`.
 - [x] Importar tudo (9–36): feito. O backup das 01h47 já tinha tudo igual às fichas.
 - [x] Tocar os presets 9–36 e anotar: revisão de 08/12.
 - [ ] **Lote da revisão:** no app → Pedaleira, monte **15, 16, 20, 25, 26, 29, 32, 33, 35 e 36** sobre o backup `2026-12-08 15h15`. **Não mexa na pedaleira antes**; se mexer, faça um Share all novo. Depois: Import all, retestar e anotar no app.
@@ -62,7 +74,7 @@
 - [ ] Remover `Prints/`, se você quiser (a base V076 já está registrada).
 
 ## Próximo passo recomendado
-Monte o **lote da revisão** (15, 16, 20, 25, 26, 29, 32, 33, 35, 36) no app → Pedaleira, com o backup `2026-12-08 15h15`. Depois faça o Import all, toque os presets e anote no app. Para presets novos, use a seção **"Calibrado no meu equipamento"** do doc 15.
+Share all → lote com **37–41 e 160** no app → Pedaleira → Import all. Depois abra a aba **Medir** e siga as etapas 1 a 4 (o app avisa o que falta). O lote da revisão (15, 16, 20…) fica para depois da medição, que vai mexer nesses presets de novo.
 
 ## Relógio do PC (dual boot)
 O Windows fica umas 3 h errado depois de usar o Ubuntu: o Linux guarda a hora do computador em UTC e o Windows em hora local. Para resolver, rode uma vez no Ubuntu: `timedatectl set-local-rtc 1 --adjust-system-clock`. Enquanto isso, ponha **data e hora no nome** dos backups: o app usa o nome.

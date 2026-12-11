@@ -78,6 +78,16 @@
 - **Violão eletroacústico de verdade:** mesmo caminho, com o AMP mais neutro (ou desligado) e o CAB desligado.
 - **Prontos:** banco 9 (033 VL JUMBO, 034 VL NYLON, 035 VL 12CORD, 036 VL LOUVOR).
 
+
+### 7. Igreja pentecostal / Assembleia de Deus "raiz" (ao vivo)
+O som de congresso e de DVD ao vivo: guitarra **presente e forte**, médio na frente, grave encorpado, solos tão pesados quanto a base. Não é worship moderno: sem chorus, sem shimmer, com pouco ambiente.
+- **Drive do amp, TS de boost na frente** (Gain 0–10, Level 85). Nada de distorção empilhada.
+- **Amps com médio:** JVM (`38JVMcrunch`) para a base, Bogner Ecstasy (`70XC_OD`) para a base pesada e Bogner Shiva (`85BOG_LEAD`) para o solo. Evite os "escavados" (Rectifier) se quiser aparecer na banda.
+- **CAB aberto:** High Cut 8,0–9,0K, microfone **MD421/U87** (`3JVM_G12_ECM`, `12MESA_412_EC`, `18FD_TW1971`).
+- **EQ (Guitar EQ 6):** 400 Hz −2/−3 (tira a "caixa"), 800 Hz +1/+2 (aparece) e 1,6k/3,2k +1.
+- **Ambiente:** Plate curto na base (Mix 10–12). No solo, delay de **1/4** audível (Fb 30, Mix 20) e Hall médio.
+- **Clean "com um fio de drive":** Twin hot (`18FD_CH1_HOT`, Gain 35) com TS-9 de Gain 0 sempre ligado.
+- **Prontos:** banco 10 (037 AD CLEAN · 038 AD BASE · 039 AD PESADO · 040 AD SOLO).
 ## Calibrado no meu equipamento
 
 > Lições da revisão de ouvido de 08/12/2026: presets 9–36 tocados na superstrat (humbucker na ponte, mini humbuckers no meio e no braço), ouvidos no fone. Notas por preset no app; transcrição em `meus-timbres/avaliacoes/`. **Valem mais que as receitas genéricas acima.** No PA, confira os volumes de novo.

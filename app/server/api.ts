@@ -2,9 +2,11 @@
 //   GET    /api/dados             presets + estado
 //   PUT    /api/presets/:slot     grava um preset (cria se não existir). Valida antes; faz backup.
 //   DELETE /api/presets/:slot     apaga um preset (com backup)
+//   POST   /api/presets/volumes   muda o Preset Vol de vários presets (um backup só)
 //   PUT    /api/estado            grava situação, passos, anotações e pendências
 //   GET    /api/historico         lista os backups
 //   /api/dzh/…                    arquivos da pedaleira (ver dzh-api.ts)
+//   /api/medicao/…                gravações e resultados da aba Medir (ver medicao-api.ts)
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Plugin, Connect } from 'vite';
@@ -12,6 +14,7 @@ import type { ArquivoPresets, BaseDB, Estado, Preset } from '../shared/tipos.ts'
 import { validarPreset, temErro } from '../shared/validar.ts';
 import { gerarFichas } from './fichas.ts';
 import { criarDzh } from './dzh-api.ts';
+import { criarMedicao } from './medicao-api.ts';
 
 export function apiMk300(raiz: string): Plugin {
   const P = {
@@ -31,10 +34,12 @@ export function apiMk300(raiz: string): Plugin {
     fs.mkdirSync(P.historico, { recursive: true });
     fs.copyFileSync(P.presets, path.join(P.historico, `presets-${carimbo()}.json`));
     // guarda os 60 mais recentes
-    const l = fs.readdirSync(P.historico).filter((f) => f.startsWith('presets-')).sort();
+    // só os automáticos (presets-AAAAMMDD-HHMMSS.json): os backups com nome escrito à mão nunca são apagados
+    const l = fs.readdirSync(P.historico).filter((f) => /^presets-\d{8}-\d{6}\.json$/.test(f)).sort();
     for (const f of l.slice(0, Math.max(0, l.length - 60))) fs.unlinkSync(path.join(P.historico, f));
   };
   const dzh = criarDzh(raiz, ler, P);
+  const medicao = criarMedicao(raiz);
   const estadoVazio = (): Estado => ({ versao: 1, situacao: {}, passos: {}, notas: {}, pendencias: {} });
 
   function corpo(req: Connect.IncomingMessage): Promise<any> {
@@ -53,6 +58,7 @@ export function apiMk300(raiz: string): Plugin {
   const handler: Connect.NextHandleFunction = async (req, res, next) => {
     const url = (req.url || '').split('?')[0];
     if (!url.startsWith('/api/')) return next();
+    if (await medicao(req, res, url, json)) return;
     try {
       if (req.method === 'GET' && url === '/api/dados') {
         const estado = fs.existsSync(P.estado) ? ler<Estado>(P.estado) : estadoVazio();
@@ -86,6 +92,23 @@ export function apiMk300(raiz: string): Plugin {
         gravar(P.presets, arq);
         gerarFichas(raiz, arq, ler<BaseDB>(P.base));
         return json(res, 200, { ok: true, arquivo: arq });
+      }
+      if (req.method === 'POST' && url === '/api/presets/volumes') {
+        // vários Preset Vol de uma vez (aba Medir): um backup só
+        const l = (await corpo(req))?.mudancas as { slot: number; vol: number }[] | undefined;
+        if (!Array.isArray(l) || !l.length) return json(res, 400, { erro: 'Nenhuma mudança enviada.' });
+        const arq = ler<ArquivoPresets>(P.presets);
+        for (const { slot, vol } of l) {
+          if (!Number.isInteger(slot) || slot <= 8) return json(res, 400, { erro: `O slot ${slot} não pode ser mudado aqui (1–8 são de fábrica).` });
+          if (!Number.isInteger(vol) || vol < 0 || vol > 100) return json(res, 400, { erro: `Preset Vol inválido no slot ${slot}.` });
+          if (!arq.presets.some((p) => p.slot === slot)) return json(res, 404, { erro: `O slot ${slot} não tem preset.` });
+        }
+        backup();
+        for (const { slot, vol } of l) arq.presets.find((p) => p.slot === slot)!.vol = vol;
+        arq.atualizado = new Date().toISOString();
+        gravar(P.presets, arq);
+        const fichas = gerarFichas(raiz, arq, ler<BaseDB>(P.base));
+        return json(res, 200, { ok: true, arquivo: arq, fichas });
       }
       if (req.method === 'PUT' && url === '/api/estado') {
         const e = (await corpo(req)) as Estado;

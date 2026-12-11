@@ -99,7 +99,11 @@ describe('gerar a partir da ficha', () => {
     expect(dzhParaPreset(db, amostra(1)).led).toBe('azul'); // padrão de fábrica (30,144,255): azul na tela
   });
   it('depois dos Testes A/B/C: 18, 21–24 e 29 liberados; o 25 (MW-808) sai com "confira"', () => {
-    for (const s of [18, 21, 22, 23, 24, 29]) expect(presetParaDzh(db, ficha(s), base, moldes, arq.controlesPadrao).bloqueado, `slot ${s}`).toBe(false);
+    for (const s of [18, 21, 22, 23, 24, 29, 37, 38, 39, 40, 41]) expect(presetParaDzh(db, ficha(s), base, moldes, arq.controlesPadrao).bloqueado, `slot ${s}`).toBe(false);
+    const g160 = presetParaDzh(db, ficha(160), base, moldes, arq.controlesPadrao);
+    expect(g160.bloqueado).toBe(false);
+    const lido160 = dzhParaPreset(db, g160.bytes);
+    expect(Object.values(lido160.modulos).every((m) => !m.on), 'CALIBRA com tudo desligado').toBe(true);
     const g25 = presetParaDzh(db, ficha(25), base, moldes, arq.controlesPadrao);
     expect(g25.bloqueado).toBe(false);
     expect(g25.avisos.some((a) => a.nivel === 'confira' && a.onde === 'DS' && /MW-808/.test(a.texto))).toBe(true);
@@ -247,5 +251,21 @@ describe('presets novos 30–36', () => {
   it('banco 9 = violão: CAB desligado em todos', () => {
     for (let n = 33; n <= 36; n++) expect(ficha(n).modulos.CAB.on).toBe(false);
     expect(arq.bancos['9'].categoria).toBe('acustico');
+  });
+});
+
+describe('bloco desligado que um footswitch liga', () => {
+  it('grava o modelo mesmo incerto (041: CtrlA liga o E Boost, não o Boost da base)', () => {
+    const p = ficha(41);
+    expect(p.modulos.FX.on).toBe(false);
+    const g = presetParaDzh(db, p, base, moldes, arq.controlesPadrao);
+    expect(dzhParaPreset(db, g.bytes).modulos.FX.modelo).toBe('E Boost');
+    expect(g.avisos.some((a) => a.onde === 'FX' && a.nivel === 'confira')).toBe(true);
+  });
+  it('sem footswitch, o bloco desligado incerto continua como na base', () => {
+    const p = ficha(41);
+    p.controles = { ...p.controles, CtrlA: 'DS liga/desliga' };
+    const g = presetParaDzh(db, p, base, moldes, arq.controlesPadrao);
+    expect(dzhParaPreset(db, g.bytes).modulos.FX.modelo).not.toBe('E Boost');
   });
 });

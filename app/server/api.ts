@@ -9,6 +9,7 @@
 // O diário guarda só os presets que mudaram (antes e depois), não uma cópia do arquivo inteiro.
 //   /api/dzh/…                    arquivos da pedaleira (ver dzh-api.ts)
 //   /api/medicao/…                gravações e resultados da aba Medir (ver medicao-api.ts)
+//   /api/escuta/…                 trechos e notas da aba Escutar (ver escuta-api.ts)
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Plugin, Connect } from 'vite';
@@ -17,6 +18,7 @@ import { validarPreset, temErro } from '../shared/validar.ts';
 import { gerarFichas } from './fichas.ts';
 import { criarDzh } from './dzh-api.ts';
 import { criarMedicao } from './medicao-api.ts';
+import { criarEscuta } from './escuta-api.ts';
 
 /** Uma linha do diário de mudanças dos presets. */
 export interface Mudanca {
@@ -54,6 +56,7 @@ export function apiMk300(raiz: string): Plugin {
   const copia = <T,>(x: T): T => JSON.parse(JSON.stringify(x));
   const dzh = criarDzh(raiz, ler, P);
   const medicao = criarMedicao(raiz);
+  const escuta = criarEscuta(raiz);
   const estadoVazio = (): Estado => ({ versao: 1, situacao: {}, passos: {}, notas: {}, pendencias: {} });
 
   function corpo(req: Connect.IncomingMessage): Promise<any> {
@@ -73,6 +76,7 @@ export function apiMk300(raiz: string): Plugin {
     const url = (req.url || '').split('?')[0];
     if (!url.startsWith('/api/')) return next();
     if (await medicao(req, res, url, json)) return;
+    if (await escuta(req, res, url, json)) return;
     try {
       if (req.method === 'GET' && url === '/api/dados') {
         const estado = fs.existsSync(P.estado) ? ler<Estado>(P.estado) : estadoVazio();

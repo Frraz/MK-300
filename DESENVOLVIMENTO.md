@@ -13,9 +13,12 @@ app/
 │  ├─ main.tsx          rotas
 │  ├─ dados.tsx         contexto: presets + estado, pedir(), salvarPreset()
 │  ├─ docs.ts           quais .md entram na aba Guia e em que grupo (grupoDe)
-│  ├─ paginas/          uma página por aba (Painel, Presets, PresetVer, Editor, Comparar, Pedaleira, Medir, Base, Globais, Guia)
+│  ├─ paginas/          uma página por aba (Painel, Presets, PresetVer, Editor, Comparar, Pedaleira, Medir, Escutar, Base, Globais, Guia)
 │  ├─ componentes/      Layout (abas do topo), Pecas, Knob, Paleta (Ctrl+K), Medidor, DiagramaAcorde…
-│  └─ medir/            aba Medir: audio.ts (Web Audio + AudioWorklet), midi.ts (Web MIDI), passos.ts (procedimentos), roteiro.ts, servidor.ts
+│  └─ medir/            aba Medir: audio.ts (Web Audio + AudioWorklet), midi.ts (Web MIDI), passos.ts (procedimentos,
+│                       garantirModo/garantirRecVol: confere pelo som e cai para "à mão"), registro.ts (diário de
+│                       diagnóstico), roteiro.ts, servidor.ts
+│  └─ escuta/           aba Escutar: tocador.ts (toca os trechos com volume igualado, pela saída USB da MK300)
 ├─ shared/              usado pelo navegador, pelo servidor e pelos testes
 │  ├─ tipos.ts          Preset, ArquivoPresets, BaseDB…
 │  ├─ validar.ts        regras da V076 (a validação de verdade)
@@ -23,12 +26,15 @@ app/
 │  ├─ dzh.ts            ler/escrever o formato binário .dzh/.adzh
 │  ├─ dzh-mapa.ts       preset ⇄ .dzh, lote seguro sobre um backup
 │  ├─ analise-audio.ts  LUFS (BS.1770), espectro em 1/3 de oitava, alinhamento, WAV
-│  └─ medicao.ts        régua de volume, famílias, ganho do re-amp, relatório
+│  ├─ medicao.ts        régua de volume, famílias, ganho do re-amp, relatório, CapacidadesMidi, lerTela
+│  ├─ midi-mapa.ts      escala dos CCs 58–61 (usr_map 0–127) e leitura da tela no teste dos comandos
+│  └─ escuta.ts         aba Escutar: tipos do manifesto e da nota, volume igualado (LUFS), modo às cegas
 ├─ server/
 │  ├─ api.ts            /api/dados, /api/presets/:slot, /api/presets/volumes, /api/estado, /api/historico (+ /desfazer)
 │  ├─ dzh-api.ts        /api/dzh/* (ler, guardar backup, prévia, lote, fábrica, baixar)
 │  ├─ lixeira.ts        paraLixeira(): gio trash no Ubuntu; .lixeira/ no Windows e nos testes
 │  ├─ medicao-api.ts    /api/medicao/* (arquivos de medicao/, volumes do Linux)
+│  ├─ escuta-api.ts     /api/escuta/* (manifesto, trechos .wav de referencias/audio, notas do dia)
 │  └─ fichas.ts         gera meus-timbres/banco-NN-*.md
 ├─ scripts/             start/stop/servidor (.mjs), gerar-fichas, telas (screenshots), testes de navegador
 └─ testes/              vitest: validar, dzh, dzh-mapa, api (numa cópia temporária), analise-audio, interface
@@ -46,6 +52,10 @@ app/
 | `dzh/gerados/` | app (`POST /api/dzh/lote`) | só o último lote; fora do git. O `.dzh` de um preset (`/api/dzh/preset/:slot`) é só download |
 | `dzh/amostras/`, `dzh/referencia/` | à mão | vêm da pedaleira e do M-EFCS; **nunca** são apagados. `referencia/prova-lote/` é usado no teste `dzh-mapa` |
 | `medicao/` | app (aba Medir) e `medicao/medir.py` | `.wav` fora do git (`medicao/.gitignore`) |
+| `medicao/pedaleira-midi.json` | app (teste dos comandos) | o que o MIDI desta pedaleira aceita; os passos leem pelo `Ctx.cap` |
+| `referencias/medidas/escuta.json` | `referencias/varrer.py comparar` | o que a aba Escutar toca para cada alvo; os `.wav` ficam em `referencias/audio/` → `/opt/mk300-audio/referencias` (fora do git) |
+| `meus-timbres/avaliacoes/AAAA-MM-DD-escuta.json` | app (`PUT /api/escuta/avaliacao`) | as notas da aba Escutar; uma por versão escutada (a nova substitui a antiga) |
+| `medicao/diagnostico/` | app (`registro.ts`) | diário `.jsonl` (um evento por linha: app, usuario, midi, audio, passo, mensagem, erro, teste) e áudios curtos dos testes; o servidor guarda os 10 mais novos; fora do git |
 
 ## Comandos (dentro de `app/`)
 | Comando | Para quê |

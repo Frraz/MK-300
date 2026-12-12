@@ -20,6 +20,7 @@ O app abre em http://127.0.0.1:5300 e tem estas abas:
 | **Comparar** | Dois presets lado a lado |
 | **Pedaleira** | Gera os arquivos para o **Import all** do M-EFCS e lê o que está na pedaleira para comparar com as fichas ([19](docs/19-formato-dzh.md)) |
 | **Medir** | Grava a guitarra e mede o volume e o equilíbrio tonal de cada preset pela USB; o app comanda a pedaleira por MIDI ([20](docs/20-medicao-dos-presets.md)) |
+| **Escutar** | Toca a guitarra da música de referência e as versões da bancada no mesmo volume, às cegas se quiser, e guarda as suas notas ([21](docs/21-escuta-e-referencias.md)) |
 | **Base V076** | Todos os modelos e parâmetros do firmware, com o grau de certeza |
 | **Ajustes** | O que cada opção do GLOB e do preset faz |
 | **Guia** | Estes documentos, com busca (**Ctrl+K**) |
@@ -66,6 +67,7 @@ O app abre em http://127.0.0.1:5300 e tem estas abas:
 | [14 · Organização de presets](docs/14-organizacao-de-presets.md) | Bancos, nomes, cores, volume de referência, mapa em uso |
 | [15 · Guia de criação de timbres](docs/15-guia-criacao-de-timbres.md) | Método passo a passo e receitas (clean, worship, pentecostal, drive, solo…) |
 | [20 · Medição dos presets](docs/20-medicao-dos-presets.md) | A aba Medir: volume e equilíbrio tonal medidos pela USB |
+| [21 · Escuta e referências](docs/21-escuta-e-referencias.md) | Guitarra separada das músicas, bancada de versões medida sozinha e a aba Escutar |
 
 ### Referência
 | Doc | Conteúdo |
@@ -102,6 +104,8 @@ MK-300/
 │  ├─ gerados/               ←   só o último arquivo completo montado (fora do git)
 │  └─ referencia/            ←   presets de fábrica, molde-base e prova-lote/
 ├─ medicao/                  ← gravações e resultados da aba Medir (os .wav ficam fora do git)
+├─ referencias/              ← músicas de referência: links, scripts (baixar, separar a guitarra, medir a bancada) e medidas;
+│                               o áudio fica em referencias/audio → /opt/mk300-audio (fora do git)
 ├─ global-eq/                ← um Global EQ por lugar (fone, igreja, amp)
 ├─ docs/                     ← o guia; docs/base-de-dados/ = banco V076 (fonte: definicoes.js)
 ├─ templates/                ← fichas para copiar e preencher

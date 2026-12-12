@@ -60,8 +60,10 @@ Todos os presets devem ter o **mesmo volume percebido** (exceto o LEAD, que deve
 | **7–8** | 025–032 | Músicas | 025 BIF SOLO · 026 SYMPHONY · 027 DECODE BS · 028 DECODE LD · 029 DEBIL RIFF · 030 SNUFF · 031 SIMPLE MAN · 032 ONE STEP |
 | **9** | 033–036 | Violão (acústicos) | 033 VL JUMBO · 034 VL NYLON · 035 VL 12CORD · 036 VL LOUVOR |
 | **10** | 037–040 | Igreja pentecostal | 037 AD CLEAN · 038 AD BASE · 039 AD PESADO · 040 AD SOLO |
-| **11** | 041–044 | Músicas 3 | 041 FIEL VIDA (Rose Nascimento) · 042–044 livres |
-| **12–39** | 045–156 | Livres | Próximas músicas, estudo, gravação, laboratório de capturas |
+| **11** | 041–044 | Músicas 3 | 041 FIEL VIDA (Rose Nascimento) · 042 **CV SOLO** (solo de "Coração Valente", entra quando você aprovar uma versão da bancada) · 043–044 livres |
+| **12–15** | 045–060 | Livres | Próximas músicas e presets de verdade |
+| **16–32** | 061–128 | **Bancada de teste** | 061–068 régua de volume (cópias do 013) · 069–125 três versões (A/B/C) de cada preset de música e de igreja · 126–128 livres. Medidos sozinhos e escutados na aba **Escutar** ([21](21-escuta-e-referencias.md)). Não são presets finais |
+| **33–39** | 129–156 | Livres | Estudo, gravação, laboratório de capturas |
 | **40** | 157–160 | Ferramentas | 157–159 livres · **160 CALIBRA**: todos os blocos desligados, usado pela aba **Medir** ([20](20-medicao-dos-presets.md)). Não é para tocar nem mudar |
 
 > **Antes de reorganizar:** faça um "Share all presets" e guarde com data no nome (ex.: `packs/2026-12-06 MK300_AllPresets (pedaleira antes das fichas).adzh`, já feito). Eles também podem ser restaurados pelo editor a qualquer momento, e a lista completa está em [13](13-presets-de-fabrica.md).

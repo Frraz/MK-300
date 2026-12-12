@@ -1,0 +1,579 @@
+{
+ "61": {
+  "nome": "REG PV20",
+  "referencia": null,
+  "tags": [
+   "bancada",
+   "régua"
+  ]
+ },
+ "62": {
+  "nome": "REG PV40",
+  "referencia": null,
+  "tags": [
+   "bancada",
+   "régua"
+  ]
+ },
+ "63": {
+  "nome": "REG PV60",
+  "referencia": null,
+  "tags": [
+   "bancada",
+   "régua"
+  ]
+ },
+ "64": {
+  "nome": "REG PV80",
+  "referencia": null,
+  "tags": [
+   "bancada",
+   "régua"
+  ]
+ },
+ "65": {
+  "nome": "REG AL40",
+  "referencia": null,
+  "tags": [
+   "bancada",
+   "régua"
+  ]
+ },
+ "66": {
+  "nome": "REG AL60",
+  "referencia": null,
+  "tags": [
+   "bancada",
+   "régua"
+  ]
+ },
+ "67": {
+  "nome": "REG AL80",
+  "referencia": null,
+  "tags": [
+   "bancada",
+   "régua"
+  ]
+ },
+ "68": {
+  "nome": "REG AL100",
+  "referencia": null,
+  "tags": [
+   "bancada",
+   "régua"
+  ]
+ },
+ "69": {
+  "nome": "017A HIGI",
+  "referencia": "Angra, Rebirth (OMNI live), 2º solo",
+  "tags": [
+   "bancada",
+   "alvo 017",
+   "solo"
+  ]
+ },
+ "70": {
+  "nome": "017B BOG_",
+  "referencia": "Angra, Rebirth (OMNI live), 2º solo",
+  "tags": [
+   "bancada",
+   "alvo 017",
+   "solo"
+  ]
+ },
+ "71": {
+  "nome": "017C MT10",
+  "referencia": "Angra, Rebirth (OMNI live), 2º solo",
+  "tags": [
+   "bancada",
+   "alvo 017",
+   "solo"
+  ]
+ },
+ "72": {
+  "nome": "025A MES_",
+  "referencia": "Slipknot, Before I Forget, solo (Drop B)",
+  "tags": [
+   "bancada",
+   "alvo 025",
+   "solo"
+  ]
+ },
+ "73": {
+  "nome": "025B EHV5",
+  "referencia": "Slipknot, Before I Forget, solo (Drop B)",
+  "tags": [
+   "bancada",
+   "alvo 025",
+   "solo"
+  ]
+ },
+ "74": {
+  "nome": "025C HIGI",
+  "referencia": "Slipknot, Before I Forget, solo (Drop B)",
+  "tags": [
+   "bancada",
+   "alvo 025",
+   "solo"
+  ]
+ },
+ "75": {
+  "nome": "026A J800",
+  "referencia": "Megadeth, Symphony of Destruction, riff (JCM800 2203)",
+  "tags": [
+   "bancada",
+   "alvo 026",
+   "pesado"
+  ]
+ },
+ "76": {
+  "nome": "026B MAR_",
+  "referencia": "Megadeth, Symphony of Destruction, riff (JCM800 2203)",
+  "tags": [
+   "bancada",
+   "alvo 026",
+   "pesado"
+  ]
+ },
+ "77": {
+  "nome": "026C J900",
+  "referencia": "Megadeth, Symphony of Destruction, riff (JCM800 2203)",
+  "tags": [
+   "bancada",
+   "alvo 026",
+   "pesado"
+  ]
+ },
+ "78": {
+  "nome": "027A MES_",
+  "referencia": "Paramore, Decode, base",
+  "tags": [
+   "bancada",
+   "alvo 027",
+   "pesado"
+  ]
+ },
+ "79": {
+  "nome": "027B UK_D",
+  "referencia": "Paramore, Decode, base",
+  "tags": [
+   "bancada",
+   "alvo 027",
+   "pesado"
+  ]
+ },
+ "80": {
+  "nome": "027C MES_",
+  "referencia": "Paramore, Decode, base",
+  "tags": [
+   "bancada",
+   "alvo 027",
+   "pesado"
+  ]
+ },
+ "81": {
+  "nome": "028A MES_",
+  "referencia": "Paramore, Decode, solo",
+  "tags": [
+   "bancada",
+   "alvo 028",
+   "solo"
+  ]
+ },
+ "82": {
+  "nome": "028B UK_D",
+  "referencia": "Paramore, Decode, solo",
+  "tags": [
+   "bancada",
+   "alvo 028",
+   "solo"
+  ]
+ },
+ "83": {
+  "nome": "028C BOG_",
+  "referencia": "Paramore, Decode, solo",
+  "tags": [
+   "bancada",
+   "alvo 028",
+   "solo"
+  ]
+ },
+ "84": {
+  "nome": "029A J900",
+  "referencia": "Mamonas Assassinas, Débil Metal, riff (JCM900 + DS-1 ❓)",
+  "tags": [
+   "bancada",
+   "alvo 029",
+   "pesado"
+  ]
+ },
+ "85": {
+  "nome": "029B J900",
+  "referencia": "Mamonas Assassinas, Débil Metal, riff (JCM900 + DS-1 ❓)",
+  "tags": [
+   "bancada",
+   "alvo 029",
+   "pesado"
+  ]
+ },
+ "86": {
+  "nome": "029C MES_",
+  "referencia": "Mamonas Assassinas, Débil Metal, riff (JCM900 + DS-1 ❓)",
+  "tags": [
+   "bancada",
+   "alvo 029",
+   "pesado"
+  ]
+ },
+ "87": {
+  "nome": "030A OR_C",
+  "referencia": "Slipknot, Snuff (Resurrection Fest 2023)",
+  "tags": [
+   "bancada",
+   "alvo 030",
+   "pesado"
+  ]
+ },
+ "88": {
+  "nome": "030B HIGI",
+  "referencia": "Slipknot, Snuff (Resurrection Fest 2023)",
+  "tags": [
+   "bancada",
+   "alvo 030",
+   "pesado"
+  ]
+ },
+ "89": {
+  "nome": "030C MES_",
+  "referencia": "Slipknot, Snuff (Resurrection Fest 2023)",
+  "tags": [
+   "bancada",
+   "alvo 030",
+   "pesado"
+  ]
+ },
+ "90": {
+  "nome": "031A J800",
+  "referencia": "Lynyrd Skynyrd, Simple Man (ao vivo 2015)",
+  "tags": [
+   "bancada",
+   "alvo 031",
+   "crunch"
+  ]
+ },
+ "91": {
+  "nome": "031B J900",
+  "referencia": "Lynyrd Skynyrd, Simple Man (ao vivo 2015)",
+  "tags": [
+   "bancada",
+   "alvo 031",
+   "crunch"
+  ]
+ },
+ "92": {
+  "nome": "031C JVMc",
+  "referencia": "Lynyrd Skynyrd, Simple Man (ao vivo 2015)",
+  "tags": [
+   "bancada",
+   "alvo 031",
+   "crunch"
+  ]
+ },
+ "93": {
+  "nome": "032A MES_",
+  "referencia": "Linkin Park, One Step Closer (Dual Rectifier)",
+  "tags": [
+   "bancada",
+   "alvo 032",
+   "pesado"
+  ]
+ },
+ "94": {
+  "nome": "032B MES_",
+  "referencia": "Linkin Park, One Step Closer (Dual Rectifier)",
+  "tags": [
+   "bancada",
+   "alvo 032",
+   "pesado"
+  ]
+ },
+ "95": {
+  "nome": "032C MES_",
+  "referencia": "Linkin Park, One Step Closer (Dual Rectifier)",
+  "tags": [
+   "bancada",
+   "alvo 032",
+   "pesado"
+  ]
+ },
+ "96": {
+  "nome": "041A MES_",
+  "referencia": "Jó, Rose Nascimento (cover Alef Sousa)",
+  "tags": [
+   "bancada",
+   "alvo 041",
+   "pesado"
+  ]
+ },
+ "97": {
+  "nome": "041B EHV5",
+  "referencia": "Jó, Rose Nascimento (cover Alef Sousa)",
+  "tags": [
+   "bancada",
+   "alvo 041",
+   "pesado"
+  ]
+ },
+ "98": {
+  "nome": "041C XC_H",
+  "referencia": "Jó, Rose Nascimento (cover Alef Sousa)",
+  "tags": [
+   "bancada",
+   "alvo 041",
+   "pesado"
+  ]
+ },
+ "99": {
+  "nome": "042A BOG_",
+  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "tags": [
+   "bancada",
+   "alvo 042",
+   "solo"
+  ]
+ },
+ "100": {
+  "nome": "042B HIGI",
+  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "tags": [
+   "bancada",
+   "alvo 042",
+   "solo"
+  ]
+ },
+ "101": {
+  "nome": "042C EHV5",
+  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "tags": [
+   "bancada",
+   "alvo 042",
+   "solo"
+  ]
+ },
+ "102": {
+  "nome": "037A JOHN",
+  "referencia": "igreja pentecostal ao vivo, limpo",
+  "tags": [
+   "bancada",
+   "alvo 037",
+   "limpo"
+  ]
+ },
+ "103": {
+  "nome": "037B OR_C",
+  "referencia": "igreja pentecostal ao vivo, limpo",
+  "tags": [
+   "bancada",
+   "alvo 037",
+   "limpo"
+  ]
+ },
+ "104": {
+  "nome": "037C XC_C",
+  "referencia": "igreja pentecostal ao vivo, limpo",
+  "tags": [
+   "bancada",
+   "alvo 037",
+   "limpo"
+  ]
+ },
+ "105": {
+  "nome": "038A XC_D",
+  "referencia": "igreja pentecostal ao vivo, base",
+  "tags": [
+   "bancada",
+   "alvo 038",
+   "crunch"
+  ]
+ },
+ "106": {
+  "nome": "038B JVMc",
+  "referencia": "igreja pentecostal ao vivo, base",
+  "tags": [
+   "bancada",
+   "alvo 038",
+   "crunch"
+  ]
+ },
+ "107": {
+  "nome": "038C MES_",
+  "referencia": "igreja pentecostal ao vivo, base",
+  "tags": [
+   "bancada",
+   "alvo 038",
+   "crunch"
+  ]
+ },
+ "108": {
+  "nome": "039A MES_",
+  "referencia": "igreja pentecostal ao vivo, pesado",
+  "tags": [
+   "bancada",
+   "alvo 039",
+   "pesado"
+  ]
+ },
+ "109": {
+  "nome": "039B EHV5",
+  "referencia": "igreja pentecostal ao vivo, pesado",
+  "tags": [
+   "bancada",
+   "alvo 039",
+   "pesado"
+  ]
+ },
+ "110": {
+  "nome": "039C XC_H",
+  "referencia": "igreja pentecostal ao vivo, pesado",
+  "tags": [
+   "bancada",
+   "alvo 039",
+   "pesado"
+  ]
+ },
+ "111": {
+  "nome": "040A BOG_",
+  "referencia": "igreja pentecostal ao vivo, solo",
+  "tags": [
+   "bancada",
+   "alvo 040",
+   "solo"
+  ]
+ },
+ "112": {
+  "nome": "040B MES_",
+  "referencia": "igreja pentecostal ao vivo, solo",
+  "tags": [
+   "bancada",
+   "alvo 040",
+   "solo"
+  ]
+ },
+ "113": {
+  "nome": "040C MT10",
+  "referencia": "igreja pentecostal ao vivo, solo",
+  "tags": [
+   "bancada",
+   "alvo 040",
+   "solo"
+  ]
+ },
+ "114": {
+  "nome": "021A FD1_",
+  "referencia": "louvor, limpo",
+  "tags": [
+   "bancada",
+   "alvo 021",
+   "limpo"
+  ]
+ },
+ "115": {
+  "nome": "021B VXO_",
+  "referencia": "louvor, limpo",
+  "tags": [
+   "bancada",
+   "alvo 021",
+   "limpo"
+  ]
+ },
+ "116": {
+  "nome": "021C MT80",
+  "referencia": "louvor, limpo",
+  "tags": [
+   "bancada",
+   "alvo 021",
+   "limpo"
+  ]
+ },
+ "117": {
+  "nome": "022A VXO_",
+  "referencia": "louvor, crunch",
+  "tags": [
+   "bancada",
+   "alvo 022",
+   "crunch"
+  ]
+ },
+ "118": {
+  "nome": "022B JVMc",
+  "referencia": "louvor, crunch",
+  "tags": [
+   "bancada",
+   "alvo 022",
+   "crunch"
+  ]
+ },
+ "119": {
+  "nome": "022C XC_O",
+  "referencia": "louvor, crunch",
+  "tags": [
+   "bancada",
+   "alvo 022",
+   "crunch"
+  ]
+ },
+ "120": {
+  "nome": "023A JAZZ",
+  "referencia": "louvor, solo",
+  "tags": [
+   "bancada",
+   "alvo 023",
+   "solo"
+  ]
+ },
+ "121": {
+  "nome": "023B BOG_",
+  "referencia": "louvor, solo",
+  "tags": [
+   "bancada",
+   "alvo 023",
+   "solo"
+  ]
+ },
+ "122": {
+  "nome": "023C HIGI",
+  "referencia": "louvor, solo",
+  "tags": [
+   "bancada",
+   "alvo 023",
+   "solo"
+  ]
+ },
+ "123": {
+  "nome": "024A FD_C",
+  "referencia": "louvor, pad/ambiente",
+  "tags": [
+   "bancada",
+   "alvo 024",
+   "limpo"
+  ]
+ },
+ "124": {
+  "nome": "024B XC_C",
+  "referencia": "louvor, pad/ambiente",
+  "tags": [
+   "bancada",
+   "alvo 024",
+   "limpo"
+  ]
+ },
+ "125": {
+  "nome": "024C JOHN",
+  "referencia": "louvor, pad/ambiente",
+  "tags": [
+   "bancada",
+   "alvo 024",
+   "limpo"
+  ]
+ }
+}

@@ -39,7 +39,7 @@ describe('API local', () => {
   it('GET /api/dados devolve presets e estado vazio', async () => {
     const r = await chamar('GET', '/api/dados');
     expect(r.status).toBe(200);
-    expect(r.json.presets.presets.length).toBe(42);
+    expect(r.json.presets.presets.filter((p: { categoria: string }) => p.categoria !== 'bancada').length).toBe(42);
     expect(r.json.estado.notas).toEqual({});
   });
 
@@ -74,7 +74,7 @@ describe('API local', () => {
     expect(linhas[0].itens[0].antes.modulos.AMP.p.Gain).not.toBe(33);
     expect(linhas[0].itens[0].depois.modulos.AMP.p.Gain).toBe(33);
     const fichas = fs.readdirSync(path.join(tmp, 'meus-timbres')).filter((f) => f.startsWith('banco-'));
-    expect(fichas.length).toBe(12);
+    expect(fichas.length).toBe(12 + 17); // 12 bancos de verdade + 17 da bancada de teste (16–32)
     expect(fs.readFileSync(path.join(tmp, 'meus-timbres', fichas.find((f) => f.startsWith('banco-03'))!), 'utf8')).toContain('Gain 33');
   });
 

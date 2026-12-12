@@ -15,6 +15,7 @@ import { Globais } from './paginas/Globais';
 import { Guia } from './paginas/Guia';
 import { Pedaleira } from './paginas/Pedaleira';
 import { Medir } from './paginas/Medir';
+import { Escutar } from './paginas/Escutar';
 import { NaoAchei } from './paginas/NaoAchei';
 
 const rotas = createBrowserRouter([
@@ -29,6 +30,7 @@ const rotas = createBrowserRouter([
       { path: '/comparar', element: <Comparar /> },
       { path: '/pedaleira', element: <Pedaleira /> },
       { path: '/medir', element: <Medir /> },
+      { path: '/escutar', element: <Escutar /> },
       { path: '/base', element: <Base /> },
       { path: '/base/:mod', element: <Base /> },
       { path: '/globais', element: <Globais /> },

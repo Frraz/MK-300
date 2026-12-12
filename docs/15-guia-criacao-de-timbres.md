@@ -110,6 +110,15 @@ O som de congresso e de DVD ao vivo: guitarra **presente e forte**, médio na fr
 - High Cut em 6.5K.
 - Nas pausas, abafar as cordas com a mão da palheta.
 
+> **Revisto em 12/12/2026: essa regra vale para os presets de estudo, não para os de música.** Ela foi aplicada em todos os pesados e tirou a distorção que as músicas pedem. A medição mostrou isso: o 026 SYMPHONY reage como um som quase limpo (inclinação 0,41) e o 038 AD BASE reage como limpo (0,93) (veja [20](20-medicao-dos-presets.md)). Você achou os presets de música só "50% parecidos", e o 026 soava "sem amplificador".
+>
+> **Nos presets de música e de igreja:**
+> - O ganho é o que a música pede. Ele é conferido contra a guitarra separada da referência: saturação (crest) e espectro (veja [21](21-escuta-e-referencias.md)).
+> - O chiado se resolve com o gate ajustado (AI Gate 25–40), a mão abafando as cordas e o Low Cut do CAB. Não se resolve tirando a distorção.
+> - Nas capturas, Bright alto (85–100, o "como gravada" do doc 07) e o agudo controlado no **High Cut do CAB** (8–9 kHz). Pres/Bright em 40 junto com High Cut 6.5K abafa demais.
+>
+> A regra antiga continua para estudo (009–020), onde o silêncio importa mais que a fidelidade.
+
 **Riff rápido embola** com distorção empilhada: DS-1 em cima de um JCM900 saturado virou "massa" no 020.
 - Para riff rápido, o drive vem do amp, com um TS-9 ou TS8 de **Gain 0** apenas de boost.
 

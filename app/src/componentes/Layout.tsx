@@ -11,6 +11,7 @@ const ABAS = [
   ['/comparar', 'Comparar'],
   ['/pedaleira', 'Pedaleira'],
   ['/medir', 'Medir'],
+  ['/escutar', 'Escutar'],
   ['/base', 'Base V076'],
   ['/globais', 'Ajustes'],
   ['/guia', 'Guia'],

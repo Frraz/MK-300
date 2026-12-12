@@ -69,9 +69,17 @@
 | O ícone tem um X ou abre como texto | Clique direito no ícone → **Permitir execução** |
 | "A MK300 não aparece como entrada de áudio" | Cabo USB firme. Recarregue a página. No Ubuntu, a MK300 tem que aparecer em Configurações → Som |
 | "O navegador bloqueou o MIDI" | No Brave: cadeado ao lado do endereço → **Dispositivos MIDI** → Permitir, e recarregue. Use Brave, Chrome ou Edge (o Firefox não serve) |
-| No teste do USB Audio, o chiado volta também em "No" | O MIDI não está trocando o modo (CC59). Troque à mão (GLOB → Other → USB Audio) e avise o Claude |
+| "Abrir o 160" abre o 32, o 33 ou outro preset | A pedaleira ignorou a troca de **banco** (CC0): os presets 129–160 ficam no segundo banco do MIDI. Digite na etapa 1 o número que apareceu: o app corrige, tenta de novo mais devagar e, se ainda assim não der, passa a **pedir para você escolher o 160 na pedaleira** quando precisar dele |
+| O app diz que pôs em Dry, mas a pedaleira não muda | Faça o **teste dos comandos** (etapa 1 da aba Medir). Até 11/12/2026 o app mandava os valores do CC59/CC61 sem a escala 0–127 da tabela oficial, e o Dry caía em Nor. Se mesmo assim não mudar, o app passa a pedir para você trocar à mão (GLOB › Other › USB Audio) |
+| Quero mostrar ao Claude o que aconteceu na medição | Painel **Diagnóstico**, no fim da aba Medir: tudo fica salvo em `medicao/diagnostico/`. Diga "veja o último diagnóstico" ou use **Copiar resumo** |
 | A tela mostra outro preset no lugar do 160 CALIBRA | O CALIBRA ainda não foi importado: app → Pedaleira → lote com o 160 → Import all |
-| "Isto não é a guitarra seca" | O modo Dry não pegou: confira GLOB → Other → USB Audio |
+| A tela mostra Dry, mas o app diz que o som veio "processado" | Até 11/12/2026 o app olhava só o "ar" (acima de 8 kHz), e acorde suave seco também tem pouco "ar": era alarme falso. Agora ele procura o **corte brusco** que a caixa (CAB) faz acima de ~5 kHz. Se o aviso aparecer com a tela em Dry, siga e peça ao Claude para ver o diagnóstico |
+| A tela mostra Resample, mas o app diz que a pedaleira "não está em Resample" (etapa 4) | Alarme falso, corrigido em 11/12/2026. Nos presets o chiado de teste volta forte, mas **transformado** pela caixa e pelos efeitos, e o app só aceitava o chiado com a mesma forma (como no CALIBRA). Agora ele também olha a energia: o som sobe quando o chiado toca e cai quando ele para |
+| Na aba Resultados não aparece a caixinha "Aplicar" | Falta a **régua dos controles** (card no fim da etapa 4, ~4 min): sem ela o app não sabe quanto vale cada passo do Preset Vol e do AMP Level, e a sugestão sai só em dB |
+| O relatório diz "o re-amp não chegou no nível da guitarra" | Na etapa 4, escolha "Continuar …" em **Sessão** e clique em **Completar a sessão**: o app mede a inclinação de cada preset e corrige o volume dos pesados |
+| A aba **Escutar** diz que não há nada para escutar | Falta medir a bancada: importe os slots 61–125 e peça ao Claude para rodar `referencias/varrer.py medir` e `comparar` (no Ubuntu, com o fone fora). Veja [21](21-escuta-e-referencias.md) |
+| O M-EFCS não abre no Ubuntu (Wine) | Não funciona: ele precisa de partes do Windows que o Wine não tem e fala com a pedaleira direto pelo driver do Windows. Use um Windows de verdade ([07](07-amps-cabs-ir-nam.md#m-efcs-no-linux-wine-não-funciona-com-a-pedaleira-testado-em-12122026)) |
+| O teste de nível estourou (pico 0) | Guitarra forte: com a de 11/12 o Rec Vol certo da gravação seca ficou perto de **15**. Depois do teste o app já muda o Rec Vol sozinho; é só testar de novo |
 | Os pesados saem "aproximados" no resultado | O som do PC chega na pedaleira mais baixo que a guitarra. Os cleans medem certo; a diferença aparece em [20](20-medicao-dos-presets.md) |
 | A guitarra ficou muda depois de medir | A pedaleira ficou em **Resample**. Clique em **Voltar ao normal** na aba Medir, ou GLOB → Other → USB Audio = Nor |
 

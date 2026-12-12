@@ -139,6 +139,7 @@ main { outline: none; }
 .marca-led { width: 12px; height: 12px; border-radius: 50%; background: var(--led-green); box-shadow: var(--brilho) var(--led-green); }
 .marca-nome { font: 700 1.45rem 'Barlow Condensed', sans-serif; letter-spacing: 0.04em; }
 .marca-sub { font-size: 0.8rem; color: var(--tinta-3); }
+@media (max-width: 1400px) { .marca-sub { display: none; } } /* 9 abas: sem isso o "Guia" some da tela em 1280 px */
 .abas { display: flex; gap: 2px; flex: 1; overflow-x: auto; scrollbar-width: none; }
 .aba { display: flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 8px; color: var(--tinta-2); text-decoration: none; font-weight: 500; white-space: nowrap; position: relative; }
 .aba:hover { color: var(--tinta); background: var(--painel); }
@@ -870,3 +871,33 @@ dialog::backdrop { background: rgba(5, 8, 12, 0.6); backdrop-filter: blur(3px); 
 .desfazer { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
 .desfazer-msg { margin: 0; font-size: .875rem; color: var(--tinta-2); max-width: 40ch; text-align: right; }
 .ped-guarda { margin: 10px 0 0; font-size: .9rem; }
+
+/* Medir: teste dos comandos e diagnóstico */
+.teste-comandos .comandos { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 14px; }
+.teste-comandos .comandos > li { border-top: 1px solid var(--linha); padding-top: 12px; }
+.teste-comandos .comandos > li > .chk { list-style: none; }
+.teste-comandos .comandos > li.apagado { opacity: .55; }
+.teste-comandos form.acoes { align-items: flex-end; }
+.teste-comandos input[type='number'] { width: 8ch; }
+.medir-diag { margin-top: 28px; border: 1px solid var(--linha); border-radius: 12px; padding: 10px 14px; background: var(--painel); }
+.medir-diag > summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.diag-log { max-height: 420px; overflow: auto; font: 0.8rem ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', monospace; line-height: 1.45; white-space: pre-wrap; word-break: break-word; background: var(--codigo); border-radius: 8px; padding: 10px; margin: 10px 0 0; }
+
+/* régua dos controles (aba Medir, etapa 4) */
+.regua-pontos { border-top: 1px solid var(--linha); padding-top: 12px; margin-top: 12px; }
+.regua-pontos h3 { margin: 0 0 4px; font-size: 1rem; }
+.regua-pontos .btn.feito { border-color: var(--led-green); }
+.confirmar .lista-mudancas { max-height: 40vh; overflow: auto; padding-left: 1.2em; font-size: .9rem; }
+
+/* aba Escutar */
+.escutar-barra { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 20px; margin-bottom: 14px; }
+.escutar-barra .muted { flex-basis: 100%; margin: 0; display: flex; align-items: center; gap: 6px; }
+.escutar-refs, .escutar-versoes { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.escutar-topo { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px; margin-bottom: 10px; }
+.escutar-topo .campo.nota input { width: 6em; }
+.escolhas { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-bottom: 8px; }
+.escolha { border: 0; padding: 0; margin: 0; display: flex; align-items: center; gap: 6px; }
+.escolha legend { float: left; margin-right: 6px; font-size: 0.85rem; color: var(--tinta-2); }
+.btn.ativo { border-color: var(--led-blue); color: var(--led-blue); background: color-mix(in srgb, var(--led-blue) 12%, transparent); }
+.marcas { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 8px; }
+.marca-chk { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; font-size: 0.9rem; }

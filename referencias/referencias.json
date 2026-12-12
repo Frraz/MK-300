@@ -1,0 +1,264 @@
+{
+  "_leia": "Referências de timbre. 'trechos' em segundos [inicio, fim]; vazio = ainda não marcado. Áudio em referencias/audio/<chave>/ (fora do git). Rodar: referencias/processar.py",
+  "referencias": [
+    {
+      "chave": "017-rebirth",
+      "presets": [
+        17
+      ],
+      "musica": "Angra - Rebirth (Live Vídeo Version - OMNI)",
+      "versao": "ao vivo",
+      "id": "yMvuk1NFnnw",
+      "trechos": {
+        "solo": [
+          258,
+          290
+        ]
+      }
+    },
+    {
+      "chave": "025-before-i-forget",
+      "presets": [
+        25
+      ],
+      "musica": "Slipknot - Before I Forget",
+      "versao": "estúdio",
+      "id": "UXcB1X9G1Uo",
+      "trechos": {
+        "solo": [
+          150,
+          178
+        ]
+      }
+    },
+    {
+      "chave": "026-symphony",
+      "presets": [
+        26
+      ],
+      "musica": "Megadeth - Symphony Of Destruction",
+      "versao": "estúdio",
+      "id": "WdoXZf-FZyA",
+      "trechos": {}
+    },
+    {
+      "chave": "027-decode",
+      "presets": [
+        27,
+        28
+      ],
+      "musica": "Paramore - Decode",
+      "versao": "estúdio",
+      "id": "qdAAuirF7dE",
+      "trechos": {}
+    },
+    {
+      "chave": "029-debil-metal",
+      "presets": [
+        29
+      ],
+      "musica": "Mamonas Assassinas - Débil Metal",
+      "versao": "estúdio",
+      "id": "UVLWajelhQ0",
+      "trechos": {}
+    },
+    {
+      "chave": "030-snuff",
+      "presets": [
+        30
+      ],
+      "musica": "Slipknot - Snuff (Resurrection Fest 2023)",
+      "versao": "ao vivo",
+      "id": "PvB6QApisk8",
+      "trechos": {}
+    },
+    {
+      "chave": "031-simple-man",
+      "presets": [
+        31
+      ],
+      "musica": "Lynyrd Skynyrd - Simple Man (Florida Theatre 2015)",
+      "versao": "ao vivo",
+      "id": "Mqfwbf3X8SA",
+      "trechos": {}
+    },
+    {
+      "chave": "032-one-step-closer",
+      "presets": [
+        32
+      ],
+      "musica": "Linkin Park - One Step Closer",
+      "versao": "estúdio",
+      "id": "sKtl7-_6AjE",
+      "trechos": {}
+    },
+    {
+      "chave": "041-jo-alef",
+      "presets": [
+        41
+      ],
+      "musica": "Jó - Rose Nascimento (cover Alef Sousa)",
+      "versao": "ao vivo",
+      "id": "ax7Mtadt5Zk",
+      "trechos": {}
+    },
+    {
+      "chave": "042-coracao-valente",
+      "presets": [
+        42,
+        40,
+        23
+      ],
+      "musica": "Coração Valente - Anderson Freire (solo cover Paulo Vitor)",
+      "versao": "cover",
+      "id": "ECfD9nW4ClA",
+      "trechos": {
+        "solo": [
+          3,
+          66
+        ]
+      }
+    },
+    {
+      "chave": "ig-deus-dos-deuses-cover",
+      "presets": [
+        37,
+        38,
+        39,
+        40,
+        21,
+        22,
+        23,
+        24
+      ],
+      "musica": "Deus dos Deuses (cover Tiago Guitarra)",
+      "versao": "cover",
+      "id": "VKuYHvjQ7js",
+      "trechos": {}
+    },
+    {
+      "chave": "ig-deus-dos-deuses-eula",
+      "presets": [
+        37,
+        38,
+        39,
+        40,
+        21,
+        22,
+        23,
+        24
+      ],
+      "musica": "Eula Cris - Deus dos Deuses (IEADCG 2023)",
+      "versao": "ao vivo",
+      "id": "tRQHHDxu0-w",
+      "trechos": {}
+    },
+    {
+      "chave": "ig-igual-nao-ha",
+      "presets": [
+        37,
+        38,
+        39,
+        40,
+        21,
+        22,
+        23,
+        24
+      ],
+      "musica": "Eula Cris - Igual Não Há (IEADPE)",
+      "versao": "ao vivo",
+      "id": "__8FYJ9vzqI",
+      "trechos": {}
+    },
+    {
+      "chave": "ig-abra-os-meus-olhos",
+      "presets": [
+        37,
+        38,
+        39,
+        40,
+        21,
+        22,
+        23,
+        24
+      ],
+      "musica": "Jozyanne - Abra Os Meus Olhos (DVD Herança)",
+      "versao": "ao vivo",
+      "id": "nCPb3244hqc",
+      "trechos": {}
+    },
+    {
+      "chave": "ig-redencao",
+      "presets": [
+        37,
+        38,
+        39,
+        40,
+        21,
+        22,
+        23,
+        24
+      ],
+      "musica": "Fernanda Brum - Redenção",
+      "versao": "estúdio",
+      "id": "WpNlDiOEP9Q",
+      "trechos": {}
+    },
+    {
+      "chave": "ig-rei-e-santo",
+      "presets": [
+        37,
+        38,
+        39,
+        40,
+        21,
+        22,
+        23,
+        24
+      ],
+      "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+      "versao": "ao vivo",
+      "id": "Y-9BGthcxxA",
+      "trechos": {}
+    },
+    {
+      "chave": "ig-leao-e-cordeiro",
+      "presets": [
+        37,
+        38,
+        39,
+        40,
+        21,
+        22,
+        23,
+        24
+      ],
+      "musica": "Cassiane - O Leão e o Cordeiro (Especial de Natal)",
+      "versao": "ao vivo",
+      "id": "PvZS9IplTlk",
+      "trechos": {}
+    },
+    {
+      "chave": "ig-fidelidade-cover",
+      "presets": [
+        37,
+        38,
+        39,
+        40,
+        21,
+        22,
+        23,
+        24
+      ],
+      "musica": "Fidelidade - Danielle Cristina (cover Otávio Ferraz)",
+      "versao": "cover",
+      "id": "eS8hZkVR5_w",
+      "trechos": {
+        "guitarra": [
+          152,
+          0
+        ]
+      }
+    }
+  ]
+}

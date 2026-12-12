@@ -1,0 +1,212 @@
+{
+ "gerado": "2026-12-12 00:26",
+ "alvos": [
+  {
+   "slot": 17,
+   "nome": "LD MELODIC",
+   "alvoCrest": 12.6,
+   "referencias": [
+    {
+     "chave": "017-rebirth",
+     "musica": "Angra - Rebirth (Live Vídeo Version - OMNI)",
+     "versao": "ao vivo",
+     "trecho": "solo",
+     "crest": 12.6,
+     "guitarra": "017-rebirth/trecho-solo-guitarra.wav",
+     "mix": "017-rebirth/trecho-solo-mix.wav",
+     "resto": "017-rebirth/trecho-solo-resto.wav"
+    }
+   ],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 21,
+   "nome": "IG CLEAN",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 22,
+   "nome": "IG CRUNCH",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 23,
+   "nome": "IG LEAD",
+   "alvoCrest": 12.6,
+   "referencias": [
+    {
+     "chave": "042-coracao-valente",
+     "musica": "Coração Valente - Anderson Freire (solo cover Paulo Vitor)",
+     "versao": "cover",
+     "trecho": "solo",
+     "crest": 12.6,
+     "guitarra": "042-coracao-valente/trecho-solo-guitarra.wav",
+     "mix": "042-coracao-valente/trecho-solo-mix.wav",
+     "resto": "042-coracao-valente/trecho-solo-resto.wav"
+    }
+   ],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 24,
+   "nome": "IG PAD",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 25,
+   "nome": "BIF SOLO",
+   "alvoCrest": 11.0,
+   "referencias": [
+    {
+     "chave": "025-before-i-forget",
+     "musica": "Slipknot - Before I Forget",
+     "versao": "estúdio",
+     "trecho": "solo",
+     "crest": 11.0,
+     "guitarra": "025-before-i-forget/trecho-solo-guitarra.wav",
+     "mix": "025-before-i-forget/trecho-solo-mix.wav",
+     "resto": "025-before-i-forget/trecho-solo-resto.wav"
+    }
+   ],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 26,
+   "nome": "SYMPHONY",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 27,
+   "nome": "DECODE BS",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 28,
+   "nome": "DECODE LD",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 29,
+   "nome": "DEBIL RIFF",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 30,
+   "nome": "SNUFF",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 31,
+   "nome": "SIMPLE MAN",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 32,
+   "nome": "ONE STEP",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 37,
+   "nome": "AD CLEAN",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 38,
+   "nome": "AD BASE",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 39,
+   "nome": "AD PESADO",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 40,
+   "nome": "AD SOLO",
+   "alvoCrest": 12.6,
+   "referencias": [
+    {
+     "chave": "042-coracao-valente",
+     "musica": "Coração Valente - Anderson Freire (solo cover Paulo Vitor)",
+     "versao": "cover",
+     "trecho": "solo",
+     "crest": 12.6,
+     "guitarra": "042-coracao-valente/trecho-solo-guitarra.wav",
+     "mix": "042-coracao-valente/trecho-solo-mix.wav",
+     "resto": "042-coracao-valente/trecho-solo-resto.wav"
+    }
+   ],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 41,
+   "nome": "FIEL VIDA",
+   "alvoCrest": null,
+   "referencias": [],
+   "versoes": [],
+   "atual": null
+  },
+  {
+   "slot": 42,
+   "nome": "CV SOLO (novo)",
+   "alvoCrest": 12.6,
+   "referencias": [
+    {
+     "chave": "042-coracao-valente",
+     "musica": "Coração Valente - Anderson Freire (solo cover Paulo Vitor)",
+     "versao": "cover",
+     "trecho": "solo",
+     "crest": 12.6,
+     "guitarra": "042-coracao-valente/trecho-solo-guitarra.wav",
+     "mix": "042-coracao-valente/trecho-solo-mix.wav",
+     "resto": "042-coracao-valente/trecho-solo-resto.wav"
+    }
+   ],
+   "versoes": [],
+   "atual": null
+  }
+ ]
+}

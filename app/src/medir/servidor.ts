@@ -1,12 +1,16 @@
 // Conversa com /api/medicao (arquivos em medicao/).
 import { lerWav, type Audio } from '../../shared/analise-audio';
-import type { Calibracao, PerfilGuitarra, Sessao } from '../../shared/medicao';
+import type { Calibracao, CapacidadesMidi, PerfilGuitarra, Sessao } from '../../shared/medicao';
 
 export interface EstadoMedicao {
   dis: string[];
   sessoes: { nome: string; medidas: boolean; wavs: number }[];
   calibracao: Calibracao | null;
   perfil: PerfilGuitarra | null;
+  /** o que o teste dos comandos descobriu (medicao/pedaleira-midi.json) */
+  pedaleira?: CapacidadesMidi | null;
+  /** sessões do diário de diagnóstico, a mais nova primeiro */
+  diagnosticos?: string[];
 }
 
 async function ok(r: Response) {

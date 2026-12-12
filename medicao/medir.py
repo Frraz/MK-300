@@ -281,9 +281,10 @@ def faixa_slots(txt):
 
 # ------------------------------------------------------------------ comandos
 def parece_processado(x, sr):
-    """A guitarra seca tem agudo natural acima de 8 kHz (~−37 dB da energia total); com CAB ele cai para ~−55."""
-    _, f = espectro(x, sr)
-    return f['ar'] < -48
+    """A caixa (CAB) corta o agudo de repente acima de ~5 kHz (4k→6,3k cai ~40 dB); a guitarra seca cai 5–20 dB.
+    Igual ao app (app/shared/analise-audio.ts). O "ar" sozinho confundia acorde suave seco com som processado."""
+    t, _ = espectro(x, sr)
+    return t[4000] - t[6300] > 28 or t[3150] - t[8000] > 48
 
 
 def cmd_gravar_di(args):

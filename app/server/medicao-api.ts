@@ -1,18 +1,24 @@
 // API da aba Medir: guarda gravações e resultados em medicao/ e prepara o volume da MK300 no Linux.
-//   GET  /api/medicao/estado            DIs, sessões, calibração e perfil da guitarra
+//   GET  /api/medicao/estado            DIs, sessões, calibração, perfil da guitarra, teste dos comandos e diagnósticos
 //   GET  /api/medicao/arquivo?caminho=  lê um arquivo de medicao/ (só os caminhos permitidos)
 //   PUT  /api/medicao/arquivo?caminho=  grava (corpo binário, até 128 MB)
+//                                       um diário de diagnóstico novo (diagnostico/*.jsonl) manda os mais velhos que
+//                                       os 10 mais novos para a lixeira, com a pasta de áudios deles
 //   POST /api/medicao/preparar          Linux: volumes da MK300 em 100% (amixer + wpctl)
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import type { Connect } from 'vite';
+import { paraLixeira } from './lixeira.ts';
 
 const PERMITIDOS = [
   /^di\/[\w-]+\.wav$/,
   /^sessoes\/[\w-]+\/[\w.-]+\.(wav|json|md)$/,
-  /^(calibracao|perfil-guitarra)\.json$/,
+  /^(calibracao|perfil-guitarra|pedaleira-midi)\.json$/,
+  /^diagnostico\/[\w-]+\.jsonl$/,
+  /^diagnostico\/[\w-]+\/[\w.-]+\.wav$/,
 ];
+const DIAGNOSTICOS = 10;
 const LIMITE = 128 * 1024 * 1024;
 
 export function criarMedicao(raiz: string) {
@@ -47,7 +53,22 @@ export function criarMedicao(raiz: string) {
         wavs: fs.readdirSync(path.join(dirS, d)).filter((f) => /^\d{3}\.wav$/.test(f)).length,
       }))
       : [];
-    return { dis, sessoes, calibracao: lerJson(path.join(M, 'calibracao.json')), perfil: lerJson(path.join(M, 'perfil-guitarra.json')) };
+    return {
+      dis, sessoes, calibracao: lerJson(path.join(M, 'calibracao.json')), perfil: lerJson(path.join(M, 'perfil-guitarra.json')),
+      pedaleira: lerJson(path.join(M, 'pedaleira-midi.json')), diagnosticos: diagnosticos(),
+    };
+  }
+
+  const dirDiag = path.join(M, 'diagnostico');
+  /** sessões do diário, a mais nova primeiro (o nome começa com a data) */
+  const diagnosticos = () => (fs.existsSync(dirDiag) ? fs.readdirSync(dirDiag).filter((f) => f.endsWith('.jsonl')).map((f) => f.slice(0, -6)).sort().reverse() : []);
+  /** ficam os 10 diários mais novos; os outros (e a pasta de áudios deles) vão para a lixeira */
+  function limparDiagnosticos() {
+    for (const nome of diagnosticos().slice(DIAGNOSTICOS)) {
+      const reserva = path.join(dirDiag, '.lixeira');
+      paraLixeira(path.join(dirDiag, nome + '.jsonl'), reserva);
+      if (fs.existsSync(path.join(dirDiag, nome))) paraLixeira(path.join(dirDiag, nome), reserva);
+    }
   }
 
   /** Linux: põe a saída (PCM) e a entrada (Mic) da MK300 em 100% no ALSA e no PipeWire. */
@@ -87,17 +108,19 @@ export function criarMedicao(raiz: string) {
         if (req.method === 'GET') {
           if (!fs.existsSync(f)) { json(res, 404, { erro: 'Arquivo não encontrado.' }); return true; }
           res.statusCode = 200;
-          res.setHeader('Content-Type', f.endsWith('.json') ? 'application/json; charset=utf-8' : f.endsWith('.md') ? 'text/markdown; charset=utf-8' : 'audio/wav');
+          res.setHeader('Content-Type', f.endsWith('.json') ? 'application/json; charset=utf-8' : f.endsWith('.md') ? 'text/markdown; charset=utf-8' : f.endsWith('.jsonl') ? 'application/x-ndjson; charset=utf-8' : 'audio/wav');
           res.setHeader('Cache-Control', 'no-store');
           fs.createReadStream(f).pipe(res);
           return true;
         }
         if (req.method === 'PUT') {
           const dados = await binario(req);
+          const novoDiario = f.endsWith('.jsonl') && !fs.existsSync(f);
           fs.mkdirSync(path.dirname(f), { recursive: true });
           const tmp = f + '.tmp';
           fs.writeFileSync(tmp, dados);
           fs.renameSync(tmp, f);
+          if (novoDiario) limparDiagnosticos();
           json(res, 200, { ok: true, caminho: path.relative(raiz, f).split(path.sep).join('/'), bytes: dados.length });
           return true;
         }

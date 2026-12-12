@@ -1,6 +1,7 @@
 // Motor de áudio da aba Medir: grava a entrada USB da MK300 e toca na saída USB dela, no mesmo relógio.
 // Nada da guitarra vai para a saída (em Resample isso viraria realimentação).
 import type { Audio } from '../../shared/analise-audio';
+import { registro, resumoAudio } from './registro';
 
 const SR = 44100;
 const NOME_MK300 = /mk[\s-]?300|jieli/i;
@@ -62,6 +63,7 @@ export class Motor {
       const s = await navigator.mediaDevices.getUserMedia({ audio: true });
       s.getTracks().forEach((t) => t.stop());
       const d = await acharDispositivos();
+      registro.evento('audio', 'Aparelhos de áudio', { entradas: d.entradas.map((x) => x.label), saidas: d.saidas.map((x) => x.label), escolhida: { entrada: d.entrada?.label ?? null, saida: d.saida?.label ?? null } });
       if (!d.entrada) throw new Error('A MK300 não aparece como entrada de áudio. Ligue o cabo USB e recarregue a página.');
       entradaId = d.entrada.deviceId;
       saidaId = d.saida?.deviceId;
@@ -94,6 +96,10 @@ export class Motor {
       m.ouvintes.forEach((f) => f(m.nivel));
     };
     if (ctx.state === 'suspended') await ctx.resume();
+    const lat = ctx as AudioContext & { outputLatency?: number };
+    registro.evento('audio', `Áudio aberto: ${m.diag.taxa} Hz, ${m.diag.canais} canais, saída na MK300: ${saidaMk300 ? 'sim' : 'não'}`, {
+      ...m.diag, estado: ctx.state, latenciaBase: ctx.baseLatency, latenciaSaida: lat.outputLatency, ajustes: st,
+    });
     return m;
   }
 
@@ -125,7 +131,9 @@ export class Motor {
       aoLongo?.((performance.now() - t0) / (segundos * 1000));
       await espera(100);
     }
-    return this.parar();
+    const a = this.parar();
+    registro.evento('audio', `Gravou ${(a.canais[0].length / a.sr).toFixed(1)} s`, resumoAudio(a));
+    return a;
   }
 
   /** Toca o áudio na MK300 e grava o que volta, com `extra` segundos a mais no fim (cauda e atraso). */
@@ -152,10 +160,13 @@ export class Motor {
     }
     if (cancelado) try { src.stop(); } catch { /* já parou */ }
     src.disconnect();
-    return this.parar();
+    const rec = this.parar();
+    registro.evento('audio', `Tocou ${(n / a.sr).toFixed(1)} s na MK300 e gravou ${(rec.canais[0].length / rec.sr).toFixed(1)} s${cancelado ? ' (cancelado)' : ''}`, { tocado: resumoAudio(a), gravado: resumoAudio(rec) });
+    return rec;
   }
 
   async fechar() {
+    registro.evento('audio', 'Áudio fechado');
     this.node.port.onmessage = null;
     this.stream.getTracks().forEach((t) => t.stop());
     await this.ctx.close();

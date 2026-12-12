@@ -181,9 +181,22 @@ export function espectro(a: Audio): Espectro {
   return { tercos, faixas };
 }
 
-/** A guitarra seca tem agudo natural acima de 8 kHz (~−37 dB da energia total); com CAB ele cai para ~−55. */
+/**
+ * Quanto o agudo cai de 4 kHz para 6,3 kHz e de 3,15 kHz para 8 kHz (dB).
+ * A caixa (CAB) corta o agudo de repente acima de ~5 kHz: pelo preset a queda 4k→6,3k foi de 41 dB.
+ * A guitarra seca cai devagar: 5 a 20 dB nas gravações de 11/12/2026, mesmo em acordes suaves.
+ */
+export function quedaDoAgudo(e: Espectro): { q46: number; q38: number } {
+  return { q46: e.tercos['4000'] - e.tercos['6300'], q38: e.tercos['3150'] - e.tercos['8000'] };
+}
+
+/**
+ * Parece ter passado por uma caixa (CAB)? Olha o corte brusco do agudo, não o nível do "ar":
+ * acorde suave seco também fica com pouco "ar" (−57 dB), e a regra antiga (ar < −48) confundia os dois.
+ */
 export function pareceProcessado(a: Audio): boolean {
-  return espectro(a).faixas.ar < -48;
+  const { q46, q38 } = quedaDoAgudo(espectro(a));
+  return q46 > 28 || q38 > 48;
 }
 
 /** Centróide espectral (Hz) dos trechos tocados: o "brilho" do captador. */

@@ -2,7 +2,7 @@
 //   GET    /api/dados             presets + estado
 //   PUT    /api/presets/:slot     grava um preset (cria se não existir). Valida antes; anota no diário.
 //   DELETE /api/presets/:slot     apaga um preset (anota no diário)
-//   POST   /api/presets/volumes   muda o Preset Vol de vários presets (uma linha só no diário)
+//   POST   /api/presets/volumes   muda o Preset Vol (e o AMP Level) de vários presets (uma linha só no diário)
 //   PUT    /api/estado            grava situação, passos, anotações e pendências
 //   GET    /api/historico         as últimas mudanças do diário (presets/historico/mudancas.jsonl)
 //   POST   /api/historico/desfazer  volta a última mudança
@@ -110,16 +110,26 @@ export function apiMk300(raiz: string): Plugin {
       }
       if (req.method === 'POST' && url === '/api/presets/volumes') {
         // vários Preset Vol de uma vez (aba Medir): uma linha só no diário
-        const l = (await corpo(req))?.mudancas as { slot: number; vol: number }[] | undefined;
+        // cada item: Preset Vol e, se o Preset Vol não alcançar, o Level do bloco AMP
+        const l = (await corpo(req))?.mudancas as { slot: number; vol: number; ampLevel?: number }[] | undefined;
         if (!Array.isArray(l) || !l.length) return json(res, 400, { erro: 'Nenhuma mudança enviada.' });
         const arq = ler<ArquivoPresets>(P.presets);
-        for (const { slot, vol } of l) {
+        for (const { slot, vol, ampLevel } of l) {
           if (!Number.isInteger(slot) || slot <= 8) return json(res, 400, { erro: `O slot ${slot} não pode ser mudado aqui (1–8 são de fábrica).` });
           if (!Number.isInteger(vol) || vol < 0 || vol > 100) return json(res, 400, { erro: `Preset Vol inválido no slot ${slot}.` });
-          if (!arq.presets.some((p) => p.slot === slot)) return json(res, 404, { erro: `O slot ${slot} não tem preset.` });
+          const p = arq.presets.find((x) => x.slot === slot);
+          if (!p) return json(res, 404, { erro: `O slot ${slot} não tem preset.` });
+          if (ampLevel !== undefined) {
+            if (!Number.isInteger(ampLevel) || ampLevel < 0 || ampLevel > 100) return json(res, 400, { erro: `AMP Level inválido no slot ${slot}.` });
+            if (!p.modulos.AMP?.on || typeof p.modulos.AMP.p?.Level !== 'number') return json(res, 400, { erro: `O slot ${slot} não tem o AMP ligado com Level.` });
+          }
         }
         const antes = l.map(({ slot }) => copia(arq.presets.find((p) => p.slot === slot)!));
-        for (const { slot, vol } of l) arq.presets.find((p) => p.slot === slot)!.vol = vol;
+        for (const { slot, vol, ampLevel } of l) {
+          const p = arq.presets.find((x) => x.slot === slot)!;
+          p.vol = vol;
+          if (ampLevel !== undefined) p.modulos.AMP.p!.Level = ampLevel;
+        }
         registrar('volumes', antes.map((a) => ({ slot: a.slot, antes: a, depois: arq.presets.find((p) => p.slot === a.slot)! })));
         arq.atualizado = new Date().toISOString();
         gravar(P.presets, arq);

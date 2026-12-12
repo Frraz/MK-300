@@ -104,7 +104,7 @@ describe('API da aba Medir', () => {
   it('estado vazio sem medicao/', async () => {
     const r = await chamar('GET', '/api/medicao/estado');
     expect(r.status).toBe(200);
-    expect(r.json).toEqual({ dis: [], sessoes: [], calibracao: null, perfil: null });
+    expect(r.json).toEqual({ dis: [], sessoes: [], calibracao: null, perfil: null, pedaleira: null, diagnosticos: [] });
   });
   it('grava a calibração e uma sessão; o estado lista', async () => {
     expect((await chamar('PUT', '/api/medicao/arquivo?caminho=calibracao.json', { T: -3 })).status).toBe(200);
@@ -112,6 +112,23 @@ describe('API da aba Medir', () => {
     const r = await chamar('GET', '/api/medicao/estado');
     expect(r.json.calibracao).toEqual({ T: -3 });
     expect(r.json.sessoes).toEqual([{ nome: '2026-12-12-10h00', medidas: true, wavs: 0 }]);
+  });
+  it('diário de diagnóstico: aceita .jsonl e os áudios; guarda só os 10 mais novos', async () => {
+    const put = (c: string, corpo: unknown = { x: 1 }) => chamar('PUT', '/api/medicao/arquivo?caminho=' + encodeURIComponent(c), corpo);
+    for (let i = 1; i <= 12; i++) {
+      const nome = `2026-12-11-10h${String(i).padStart(2, '0')}m00s`;
+      expect((await put(`diagnostico/${nome}.jsonl`)).status).toBe(200);
+      if (i <= 2) expect((await put(`diagnostico/${nome}/01-modo-nor.wav`)).status).toBe(200);
+    }
+    const r = await chamar('GET', '/api/medicao/estado');
+    expect(r.json.diagnosticos.length).toBe(10);
+    expect(r.json.diagnosticos[0]).toBe('2026-12-11-10h12m00s');
+    const dir = path.join(tmp, 'medicao/diagnostico');
+    expect(fs.existsSync(path.join(dir, '2026-12-11-10h01m00s.jsonl'))).toBe(false);
+    expect(fs.existsSync(path.join(dir, '2026-12-11-10h01m00s'))).toBe(false);
+    expect(fs.readdirSync(path.join(dir, '.lixeira')).sort()).toEqual(['2026-12-11-10h01m00s', '2026-12-11-10h01m00s.jsonl', '2026-12-11-10h02m00s', '2026-12-11-10h02m00s.jsonl']);
+    expect((await put('pedaleira-midi.json', { escala: 'escala' })).status).toBe(200);
+    expect((await chamar('GET', '/api/medicao/estado')).json.pedaleira).toEqual({ escala: 'escala' });
   });
   it('recusa caminhos fora da lista (sem "..", sem outras pastas)', async () => {
     for (const c of ['../presets/presets.json', 'sessoes/../../x.json', 'di/a.json', 'outra/x.wav', 'sessoes/a/b/c.json']) {
@@ -132,6 +149,16 @@ describe('API da aba Medir', () => {
     expect(l.length).toBe(n + 1);
     expect(l[l.length - 1].acao).toBe('volumes');
     expect(l[l.length - 1].itens.map((i: { slot: number; depois: { vol: number } }) => [i.slot, i.depois.vol])).toEqual([[9, 77], [13, 66]]);
+  });
+  it('POST /api/presets/volumes também muda o AMP Level e recusa valor inválido', async () => {
+    expect((await chamar('POST', '/api/presets/volumes', { mudancas: [{ slot: 9, vol: 85, ampLevel: 101 }] })).status).toBe(400);
+    const r = await chamar('POST', '/api/presets/volumes', { mudancas: [{ slot: 9, vol: 85, ampLevel: 80 }] });
+    expect(r.status).toBe(200);
+    const p9 = lerArq().presets.find((p: { slot: number }) => p.slot === 9);
+    expect(p9.vol).toBe(85);
+    expect(p9.modulos.AMP.p.Level).toBe(80);
+    const d = lerDiario();
+    expect(d[d.length - 1].itens[0].depois.modulos.AMP.p.Level).toBe(80);
   });
 });
 

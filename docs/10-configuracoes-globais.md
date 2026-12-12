@@ -75,7 +75,8 @@ O banco 10 (037–040) já segue isso. Valores de partida para o fone e roteiro 
 - Entradas: **DIN de 5 pinos, USB-MIDI e BLE MIDI.** **Só recebe** (não envia).
 - **Canal 1** nos exemplos oficiais (status B0 = CC no canal 1).
 - **Program Change:** troca de preset. Um preset por número de PC é o comportamento esperado; confirme o deslocamento 0/1 no seu controlador.
-- **O app usa o MIDI pela USB** na aba Medir: CC59 (USB Audio), CC60 (BT&USB VOL), CC61 (USB Rec Vol), CC0 + Program Change (preset). ❓ Até 11/12/2026 nenhum deles tinha sido testado na sua unidade. A etapa 1 da aba prova cada um pelo som que volta, e o deslocamento do Program Change é confirmado olhando a tela.
+- **O app usa o MIDI pela USB** na aba Medir: CC59 (USB Audio), CC60 (BT&USB VOL), CC61 (USB Rec Vol), CC0 + Program Change (preset). A etapa 1 da aba (**teste dos comandos**) prova cada um pela tela e pelo som.
+- **CCs 58–61 em escala 0–127.** A tabela oficial diz: *"Continuous values 0–127 are mapped via usr_map to the target parameter range"*. Então o Dry (3 na tela) é mandado como **127**, o Resample como 90, o No como 53, e o Rec Vol 75 como 95. ❓ Até 11/12/2026 o app mandava o valor da tela (3 para Dry), o que explica o Dry não entrar. O teste dos comandos confirma na sua unidade (código em `app/shared/midi-mapa.ts`).
 - Valores: **≥64 = ON / executar, <64 = OFF.**
 
 ### Tabela oficial de CC (MK300 MIDI Control Mapping Table)
@@ -109,7 +110,7 @@ O banco 10 (037–040) já segue isso. Valores de partida para o fone e roteiro 
 
 | CC | Função |
 |---|---|
-| 0 | Bank select: **0** = presets 1–128 (PC 0–127); **1** = presets 129–160 (PC 0–31) |
+| 0 | Bank select: **0** = presets 1–128 (PC 0–127); **1** = presets 129–160 (PC 0–31). ❓ Na sua unidade (11/12/2026) o 160 abriu o 32/33: o banco foi ignorado com 40 ms entre o CC0 e o PC. A aba Medir testa com 1 s e, se não der, pede o 160 à mão |
 | 10 | WAH on/off |
 | 11 | FX on/off |
 | 12 | GATE on/off |

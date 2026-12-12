@@ -1,2 +1,4 @@
 sessoes/**/*.wav
 di/**/*.wav
+# diário de diagnóstico da aba Medir (o app guarda os 10 mais novos)
+diagnostico/

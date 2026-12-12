@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-11T22:17:47.640Z",
+ "desloc": 0,
+ "banco": "nao",
+ "pausaBanco": 300,
+ "escala": "escala",
+ "usbAudio": "sim",
+ "recVol": "sim",
+ "retorno": {
+  "nor": {
+   "volta": true,
+   "forca": 0.898,
+   "nivel": 2.5,
+   "atrasoMs": 156
+  },
+  "no": {
+   "volta": false,
+   "forca": 0.063,
+   "nivel": -62.9,
+   "atrasoMs": 438
+  },
+  "resample": {
+   "volta": true,
+   "forca": 0.957,
+   "nivel": -14.2,
+   "atrasoMs": 181
+  },
+  "dry": {
+   "volta": false,
+   "forca": 0.055,
+   "nivel": -45.5,
+   "atrasoMs": 0
+  }
+ },
+ "recVolDb": 5.4
+}

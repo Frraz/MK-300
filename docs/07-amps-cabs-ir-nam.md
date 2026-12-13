@@ -51,7 +51,7 @@ O editor tem restaurações separadas:
 ### M-EFCS no Linux (Wine): não funciona com a pedaleira (testado em 12/12/2026)
 - O editor de 04/12/2026 é um app **Flutter de Windows**. No Wine 10 (Ubuntu 26.04) a janela até começa a abrir, mas ele **fecha logo**: pede uma parte do Windows (rádio Bluetooth do WinRT, `Windows.Devices.Radios`) que o Wine não tem.
 - Mesmo que a tela abrisse, ele não veria a pedaleira: a conversa com a MK-300 é por **Kernel Streaming MIDI** (`mefcs_ks_bridge.exe`, chamadas diretas ao driver do Windows) e, no modo de atualização, por **WinUSB** (`mefcs_usb_io.dll`). O Wine não faz nenhum dos dois.
-- **Para importar capturas NAM e IRs, é preciso um Windows de verdade**: outro PC ou uma máquina virtual com a USB da pedaleira repassada. ❓ A máquina virtual ainda não foi testada.
+- **Para importar capturas NAM e IRs, é preciso um Windows de verdade**: outro PC ou uma máquina virtual com a USB da pedaleira repassada. ❓ A máquina virtual ainda não foi testada. O roteiro da sessão no Windows, com os **slots livres** para importar, está no [23](23-sessao-windows-nam.md).
 - Os presets normais não dependem disso: o app gera o arquivo e o Import all é feito como sempre ([19](19-formato-dzh.md)).
 
 ## Escolher amp e cab: guia prático

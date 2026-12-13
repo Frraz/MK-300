@@ -1,6 +1,6 @@
 # Estado do projeto MK-300
 
-*Atualizado em 11/12/2026. Leia isto primeiro ao voltar ao projeto.*
+*Atualizado em 12/12/2026. Leia isto primeiro ao voltar ao projeto.*
 
 ## Regras do projeto
 1. **A tela da pedaleira vale mais que o PDF, que vale mais que a internet.** A V076 é nova e quase não há nada online. O que é duvidoso leva ❓ e não vira regra.
@@ -16,14 +16,14 @@
 ## O que está pronto
 | Parte | Onde | Situação |
 |---|---|---|
-| Guia (00–21) | `docs/` e a aba Guia do app | completo; reorganizado em 11/12 (README novo, `start.md` único, doc 20 da medição); doc 21 (escuta e referências) em 12/12 |
+| Guia (00–23) | `docs/` e a aba Guia do app | completo; reorganizado em 11/12 (README novo, `start.md` único, doc 20 da medição); docs 21 (escuta e referências), 22 (plano do timbre automático) e 23 (sessão no Windows) em 12/12 |
 | Banco de dados V076 (conferido na tela) | `docs/18`, `docs/base-de-dados/` | completo; poucos itens ❓ (checklist no fim do doc 18) |
 | App: presets, editor com validação V076, comparar, ajustes, painel | `app/`; ícones **Abrir/Parar MK-300** no Ubuntu (`atalhos/`), `start.cmd` no Windows | em uso; revisão geral em 08/12/2026 (Pedaleira em 3 passos com coluna "Na pedaleira" e sugestão de marcar Montado; Comparar com resumo por bloco, LED, afinação e controles; fábrica só consulta) |
 | Modo rede (celular e tablet) | `start-rede.cmd` / `start-rede.sh` | funcionando |
 | **Aba Medir** (re-amp pela USB, comandado por MIDI) | `app/src/medir/`, `docs/20`, `medicao/` | **usada na pedaleira em 11/12**: MIDI provado (escala 0–127, Dry, Resample), primeira medição completa; volume com freios desde 11/12 |
-| **Referências + bancada + aba Escutar** | `referencias/`, `meus-timbres/referencias/`, `app/src/paginas/Escutar.tsx`, `docs/21` | **pronta, falta usar**: bancada gravada no `presets.json` (61–125), ainda não importada; a medição sozinha (`varrer.py`) espera o Import all; separação das referências rodando em `/opt/mk300-audio` (só no Ubuntu) |
+| **Referências + bancada + aba Escutar** | `referencias/`, `meus-timbres/referencias/`, `app/src/paginas/Escutar.tsx`, `docs/21` | bancada importada e medida, 18 referências separadas, primeira escuta feita (12/12). ⚠️ **O ranking automático contrariou a escuta: não usar** até a medida nova (`docs/22`). Áudio em `/opt/mk300-audio` (só no Ubuntu) |
 | Formato .dzh: ler e gerar presets, lote seguro | aba **Pedaleira**, `docs/19`, `dzh/` | **provado na pedaleira** (019 RF THRASH no slot 40) |
-| Presets | 1–8 fábrica (consulta) · 9–41 e 160 no `presets.json` com o volume de 08/12 (a pedaleira ainda pode estar com o volume errado de 11/12 até o Import all) · 61–125 **bancada de teste** (12/12, não importada) · 042 CV SOLO será criado a partir da bancada | `meus-timbres/banco-*`, notas no app |
+| Presets | 1–8 fábrica (consulta) · 9–41 e 160 no `presets.json` com o volume de 08/12 (importado em 12/12) · 61–125 **bancada de teste** (12/12, importada) · 042 CV SOLO será criado a partir da bancada | `meus-timbres/banco-*`, notas no app |
 | Testes automáticos | `app/testes/` (271 unitários, incluindo a análise de áudio conferida com gravações reais e a API da escuta), `npm run teste:pedaleira` (navegador) | passando |
 
 ## Decisões tomadas
@@ -60,28 +60,32 @@
 | 11/12 | **Resample nos presets (diagnóstico de 19:36):** na etapa 4 o app dizia "não está em Resample" com a tela em Resample. No preset, o chiado de teste voltava forte (−3,5 dB), mas transformado pela caixa e pelos efeitos (semelhança 0,2 < 0,3). Agora o chiado também conta como "voltou" pela **energia**: sobe ≥ 25 dB quando chega e cai ≥ 10 dB depois, ou parte do silêncio digital, que só o Resample tem. Conferido nas 41 sondas salvas: nenhum erro. |
 | 11/12 | **Primeira medição completa (sessão 19h46).** Três achados. (1) A caixinha "Aplicar" não aparecia porque o passo do Preset Vol nunca foi medido. Agora há a **régua dos controles** (Preset Vol no 013 e AMP Level no 009, à mão), em `calibracao.json`. (2) Os cleans 9–12, 21 e 24 ficam 13–22 dB abaixo da régua, e o Preset Vol não alcança: a sugestão passa o resto para o **AMP Level** (a API `/api/presets/volumes` aceita `ampLevel`). (3) O re-amp ficou **5,1 dB abaixo** da guitarra (falta de folga no som do PC). Os pesados comprimem e pareciam ~3 dB mais altos que os cleans. Agora o app mede a **inclinação** de cada preset (trecho em G e G − 6 dB) e corrige: `LUFS + inclinação × falta`. Sessões antigas usam **Completar a sessão**. Decidido com o usuário: tirar a aspereza de 015, 016, 025, 027, 028 e 032 e abrir o agudo de 023, 024, 039 e 041 (abafados no KZ), tudo no mesmo lote do volume. |
 | 11/12 | **Volume desfeito.** "Aplicar o volume" (3×) deixou 32 presets em Preset Vol 85 e AMP Level 100: volume absurdo no fone. Foram três erros: a régua era a fábrica alta (001), a régua do Preset Vol medida à mão subia e descia e foi aceita, e não havia freio. Voltou tudo ao Preset Vol de 08/12 pelo diário. **Freios novos:** régua = mediana dos seus presets 9+ (sem solos); no máximo ±4 dB por rodada; régua dos controles recusada se não crescer ou se variar < 3 dB; confirmação com a lista antes de gravar; "Aplicar" travado até medir de novo. **Timbres de música** (~50% parecidos; 026 "sem amp"): a regra anti-chiado de 08/12 virou receita fixa (Gain 48–60, TS Gain 0, High Cut 6,5K). Novo processo, com referência ao vivo quando for o caso: guitarra separada (Demucs), pesquisa por música, bancada de versões (ficou nos slots 61–125, ver 12/12), aba Escutar com notas. Ver `referencias/links.md`. |
-| 12/12 | **Referências, bancada e aba Escutar.** Links das músicas em `referencias/links.md`, conforme a sua preferência: Rebirth e Snuff ao vivo; Simple Man ao vivo de 2015; Decode, Débil Metal, One Step Closer, Before I Forget e Symphony de estúdio; 8 vídeos de igreja. O `ax7Mtadt5Zk` ("Jó", Alef Sousa) é a referência do 041 (confirmado). **Novo preset 042 CV SOLO** (solo de "Coração Valente"), o alvo nº 1 de solo de igreja. Ferramentas em `/opt/mk300-audio`, porque o `/home` está com 95%: Python 3.12 (uv), Demucs `htdemucs_6s`, yt-dlp e ffmpeg. **Bancada** nos slots 61–125 (bancos 16–32, categoria "bancada"): 3 versões de cada preset de música e de igreja, mais a régua de volume (61–68, cópias do 013). Em todas, KNOB1 = AMP Gain e KNOB2 = AMP Treble, para varrer pelo MIDI. **Medição sem navegador** (`referencias/varrer.py`): `aseqsend` + `pw-play`/`pw-record`. **Aba Escutar:** referência × versões no mesmo volume, às cegas, com notas em `meus-timbres/avaliacoes/`. A regra anti-chiado do doc 15 passa a valer **só para estudo**. **M-EFCS no Wine: não funciona** (WinRT Bluetooth + Kernel Streaming MIDI); capturas NAM/IR só com Windows de verdade. Ver `docs/21`. |
+| 12/12 | **Referências, bancada e aba Escutar.** Links das músicas em `referencias/links.md`, conforme a sua preferência: Rebirth e Snuff ao vivo; Simple Man ao vivo de 2015; Decode, Débil Metal, One Step Closer, Before I Forget e Symphony de estúdio; 8 vídeos de igreja. O `ax7Mtadt5Zk` ("Jó", Alef Sousa) é a referência do 041 (confirmado). **Novo preset 042 CV SOLO** (solo de "Coração Valente"), o alvo nº 1 de solo de igreja. Ferramentas em `/opt/mk300-audio`, porque o `/home` está com 95%: Python 3.12 (uv), Demucs `htdemucs_6s`, yt-dlp e ffmpeg. **Bancada** nos slots 61–125 (bancos 16–32, categoria "bancada"): 3 versões de cada preset de música e de igreja, mais a régua de volume (61–68, cópias do 013). Em todas, KNOB1 = AMP Gain e KNOB2 = AMP Treble, para varrer pelo MIDI. **Medição sem navegador** (`referencias/varrer.py`): `amidi` + `pw-play`/`pw-record` (o `aseqsend` não chega na pedaleira; o KNOB1 por MIDI mexe no AMP Gain, provado). **Aba Escutar:** referência × versões no mesmo volume, às cegas, com notas em `meus-timbres/avaliacoes/`. A regra anti-chiado do doc 15 passa a valer **só para estudo**. **M-EFCS no Wine: não funciona** (WinRT Bluetooth + Kernel Streaming MIDI); capturas NAM/IR só com Windows de verdade. Ver `docs/21`. |
+| 12/12 | **Primeira escuta e mudança de rumo.** Você avaliou 017, 021 e 022. Dois achados: (1) comparar solo com acordes não funciona; (2) o ranking do `comparar` contrariou o seu ouvido nos dois alvos avaliados. Decisões: só se compara **frase do mesmo tipo**; a medida nova tem que passar numa prova com resposta conhecida e nas suas notas **antes** de escolher qualquer coisa; você só escolhe entre dois sons, e o computador diz o que falta ou sobra. Antes disso, sessão no Windows com o M-EFCS. Capturas de terceiros ficam **fora do git** (licença). Ver `meus-timbres/avaliacoes/2026-12-12-analise.md`, `docs/22` e `docs/23`. |
 
 ## Pendências
 **Com você (na pedaleira):**
-- [ ] **Já:** Share all → app → Pedaleira → lote **9–41 e 61–125** (o volume de 08/12 + a bancada) → Import all.
-- [ ] Depois do Import all: deixe a pedaleira na USB, **tire o fone** (ou Master no 0) e avise o Claude. Ele mede sozinho a bancada e os seus presets (`referencias/varrer.py`, ~1 h 30).
-- [ ] Aba **Escutar:** para cada preset, escute às cegas, dê nota e salve. O Claude refina e passa para o slot de verdade.
-- [ ] **Capturas NAM/IRs no Windows:** você vai abrir este projeto no seu Windows, onde está o M-EFCS. Lá vamos ver o que o editor tem que sirva aqui: capturas do TONE3000, IRs, presets da comunidade, ferramentas. Antes de importar qualquer captura: Share all, e anotar qual slot de AMP/CAB foi substituído (`capturas-e-irs/`). O Wine não serve.
-- [ ] **Importar 37–41 e o 160 CALIBRA:** Share all novo → app → Pedaleira → marcar 37–41 e 160 → Import all.
-- [ ] **Sessão de medição na aba Medir** (~40 min, quase toda automática): 1 Conexão → 2 Calibração → 3 Sua guitarra → 4 Medir presets 1–41. Depois o Claude ajusta volume e agudo dos presets 9–41 e medimos de novo.
-- [ ] **Banco 10 (037–040):** Share all novo → app → Pedaleira → marcar 37–40 → Import all. Tocar no fone e anotar no app. Conferir o LED do 039 (laranja, tom aproximado) e o 1/8D do 038/039.
-- [ ] **041 FIEL VIDA:** importar junto com o lote 37–40 e comparar com o vídeo (Alef Sousa, "Jó").
+- [x] Share all → app → Pedaleira → lote **9–41 e 61–125** (o volume de 08/12 + a bancada) → Import all (feito em 12/12).
+- [x] **Medição da bancada** (12/12): 83 slots medidos pelo `varrer.py` (MIDI por `amidi`, KNOB1 mexendo no ganho), 18 referências medidas, `comparar` feito. A régua 61–68 saiu coerente (Preset Vol e AMP Level sobem o volume em todos os passos).
+- [x] **Primeira escuta** (12/12): 017, 021 e 022, com a [análise](meus-timbres/avaliacoes/2026-12-12-analise.md). **Não precisa avaliar o resto agora:** a aba vai mudar (`docs/22`).
+- [ ] **Já: sessão no Windows 11** com o M-EFCS, pelo roteiro do [doc 23](docs/23-sessao-windows-nam.md): Share all, inventário, **uma** captura de prova no AMP 105 e lista de candidatas.
+- [ ] **Gravar 5 frases curtas** na sua guitarra (~10 min, opcional), quando o Claude preparar a tela (`docs/22`, etapa B1).
+- [x] Importar 37–41 (foi no lote de 12/12).
+- [ ] **Importar o 160 CALIBRA**, se ainda não estiver na pedaleira ❓: ele não fazia parte do lote de 12/12.
+- [x] Sessão de medição na aba Medir (11/12, 19h46). A bancada foi medida em 12/12 pelo `varrer.py`.
+- [ ] **Banco 10 (037–040):** já importado. Tocar no fone e anotar no app. Conferir o LED do 039 (laranja, tom aproximado) e o 1/8D do 038/039.
+- [ ] **041 FIEL VIDA:** já importado. Comparar com o vídeo (Alef Sousa, "Jó").
 - [ ] **Global EQ Fone:** ajustar na pedaleira com `global-eq/EQ-Fone.md`, comparar ligado/desligado com o volume igual e exportar (Share EQ) para `global-eq/`.
 - [x] Importar tudo (9–36): feito. O backup das 01h47 já tinha tudo igual às fichas.
 - [x] Tocar os presets 9–36 e anotar: revisão de 08/12.
-- [ ] **Lote da revisão:** no app → Pedaleira, monte **15, 16, 20, 25, 26, 29, 32, 33, 35 e 36** sobre o backup `2026-12-08 15h15`. **Não mexa na pedaleira antes**; se mexer, faça um Share all novo. Depois: Import all, retestar e anotar no app.
+- [x] Lote da revisão (15, 16, 20, 25, 26, 29, 32, 33, 35 e 36): entrou no lote 9–41 de 12/12. Falta retestar e anotar no app.
 - [ ] **025 BIF SOLO:** confirmar se o wah com faixa invertida (Pedal 1 A = WAH Value 100 → 0) funciona. Se não, avisar o Claude (plano B: calibrar o pedal no Glob ou deixar o Value fixo).
 - [ ] Retocar ao ouvido os volumes dos ajustados (eles têm menos ganho e menos agudo, então podem ter ficado mais baixos).
 - [ ] Prints que faltam na base (fim do doc 18): Compress Pro, F Compress, Bass EQ 7 e outros.
 - [ ] Glob: TAIL em Auto, PEDAL-1 com A/B Convert ON, calibrar o Pedal 1 (o Painel do app lista).
 
 **Com o Claude (depois dos testes):**
+- [ ] **Timbre automático:** etapas B1 a B5 do [doc 22](docs/22-plano-timbre-automatico.md), depois da sessão no Windows.
 - [ ] Com o que você conferir na tela, confirmar a ordem dos knobs do MW-808, Dtype, Duck e Shimmer, e tirar os "confira".
 - [ ] Ainda ❓: Pedal 2, o segurar dos footswitches (bytes 4–5) e os delays/reverbs não vistos (Tremolo, Filter, Dual, Lofi, Pattern, Ice, Reverse, Bloom, Cloud, Swell).
 
@@ -91,7 +95,10 @@
 - [x] Backups enxutos (11/12/2026): 4 Share all antigos, 39 arquivos gerados e 11 cópias inteiras do `presets.json` foram para a Lixeira (continuam no git). `dzh/` caiu de 1,3 MB para 480 KB e `presets/historico/` de 912 KB para quase nada.
 
 ## Próximo passo recomendado
-Share all → no app → Pedaleira, lote com **9–41 e 61–125** → Import all. Depois, com o fone fora, avise o Claude para medir a bancada (`referencias/varrer.py testar`, depois `medir` e `comparar`). Em seguida, aba **Escutar**. O processo está no `docs/21`.
+1. **Você:** `git push` no Ubuntu e `git clone` no Windows 11.
+2. **Windows, com o Claude:** o roteiro do [doc 23](docs/23-sessao-windows-nam.md). Lá tem a frase pronta para colar.
+3. **De volta ao Ubuntu:** a automação do [doc 22](docs/22-plano-timbre-automatico.md), etapa por etapa, começando pela frase certa para cada música.
+4. **Por fim:** promover para os presets de verdade, começando pelo **042 Coração Valente**.
 
 ## Relógio do PC (dual boot)
 O Windows fica umas 3 h errado depois de usar o Ubuntu: o Linux guarda a hora do computador em UTC e o Windows em hora local. Para resolver, rode uma vez no Ubuntu: `timedatectl set-local-rtc 1 --adjust-system-clock`. Enquanto isso, ponha **data e hora no nome** dos backups: o app usa o nome.
@@ -108,6 +115,7 @@ O Windows fica umas 3 h errado depois de usar o Ubuntu: o Linux guarda a hora do
 | Desfazer uma mudança num preset | o app → Presets → **Desfazer a última mudança** |
 | Iniciar ou parar o app | ícones **Abrir/Parar MK-300**; detalhes em `start.md` |
 | Medir os presets | o app → Medir; guia em `docs/20`; arquivos em `medicao/` |
+| Ver os próximos passos do timbre | `docs/22` (automação) e `docs/23` (Windows e NAM) |
 | Comparar com a música e dar nota | o app → Escutar; guia em `docs/21`; referências em `referencias/`, fichas em `meus-timbres/referencias/` |
 | Mexer no código do app | `DESENVOLVIMENTO.md` |
 | Ver a estrutura das pastas | `README.md` → Estrutura da pasta |

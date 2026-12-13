@@ -4,7 +4,7 @@
 > **Convivência com os presets de fábrica:** este pack usa **só as posições 081–104** (vazias de fábrica). Os presets 001–080, incluindo os que você gostou, **não são alterados**.
 > Os valores são **ponto de partida** (0–100, salvo indicação). Ajuste ao ouvido, **no volume em que você vai tocar**.
 > **DS, dois tipos (corrigido em 06/12/2026):** os modelos **MW-xxx** (MW-808, MW-HRZ…) têm **Tone**. As **capturas** (TS8, TS-9, DS1…) têm **Gain · Level · Bass · Middle · Treble · Reso · Pres · Bright**, sem Tone. Na tela aparecem com o número na frente (ex.: `22TS-9`). Se não achar um MW-xxx na lista, me avise.
-> **Conferido em 07/12/2026 contra a base de dados V076 ([doc 18](../docs/18-base-de-dados-mk300.md), feita a partir dos prints do app):**
+> **Conferido em 07/12/2026 contra a base de dados V076 ([doc 18](../../docs/18-base-de-dados-mk300.md), feita a partir dos prints do app):**
 > - **Compress** (no GATE ou no FX) = **Sustain · Attack · Level · Blend**. "Wet Level" não existe.
 > - **REV High Pass / Low Pass** vão de **0 a 100** na tela, sem Hz. Os antigos "HP 200 Hz · LP 5 kHz" saíram: deixe esses dois knobs no padrão do modelo (o print mostrou High Pass 60 · Low Pass 65).
 > - **Tail não é do preset.** É global: **Glob → TAIL → Delay / Reverb → Auto**. Ligue uma vez e vale para todos os presets.

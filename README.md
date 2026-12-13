@@ -68,6 +68,8 @@ O app abre em http://127.0.0.1:5300 e tem estas abas:
 | [15 · Guia de criação de timbres](docs/15-guia-criacao-de-timbres.md) | Método passo a passo e receitas (clean, worship, pentecostal, drive, solo…) |
 | [20 · Medição dos presets](docs/20-medicao-dos-presets.md) | A aba Medir: volume e equilíbrio tonal medidos pela USB |
 | [21 · Escuta e referências](docs/21-escuta-e-referencias.md) | Guitarra separada das músicas, bancada de versões medida sozinha e a aba Escutar |
+| [22 · Plano do timbre automático](docs/22-plano-timbre-automatico.md) | Próximos passos: frase igual à da música, medida provada e busca automática |
+| [23 · Sessão no Windows](docs/23-sessao-windows-nam.md) | Roteiro do M-EFCS: backup, slots livres, capturas NAM e o que anotar |
 
 ### Referência
 | Doc | Conteúdo |
@@ -111,7 +113,7 @@ MK-300/
 ├─ templates/                ← fichas para copiar e preencher
 ├─ referencias-oficiais/     ← manual, release notes, guia V076, tabela MIDI, lista de DS, white papers
 ├─ packs/                    ← conjuntos completos de presets para guardar/compartilhar
-├─ capturas-e-irs/           ← NAM/AM4/IRs que você usar
+├─ capturas-e-irs/           ← tabela das NAM/AM4/IRs que você usar (os arquivos ficam fora do git)
 ├─ backups/                  ← backup completo antes de atualizar o firmware
 ├─ Downloads/                ← M-EFCS, M-UPGRADE e firmware (só no PC, fora do git)
 └─ temp/                     ← rascunhos locais (fora do git)

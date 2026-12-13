@@ -40,7 +40,7 @@ O ambiente dessas ferramentas fica em `/opt/mk300-audio` (o `/home` está quase 
 
 ## 3. A medição sozinha (`referencias/varrer.py`)
 Pelo terminal, sem o navegador e sem você clicar em nada:
-- **MIDI pelo ALSA** (`aseqsend`, funciona com o Brave aberto):
+- **MIDI pelo `amidi`** (direto na porta da pedaleira, `hw:1,0,0`). Testado em 12/12/2026: o `aseqsend` não chega na pedaleira (o modo USB Audio não mudava); o `amidi` chega, e o KNOB1 (CC46) mexe no AMP Gain de verdade:
   - USB Audio em Resample (CC59 = 90);
   - Rec Vol da calibração;
   - Program Change para o slot;
@@ -80,10 +80,21 @@ Pelo terminal, sem o navegador e sem você clicar em nada:
 2. Só o que você aprovou de ouvido passa para o slot de verdade. O volume sai da mediana dos seus presets, com os freios do [20](20-medicao-dos-presets.md).
 3. **Você:** Import all → escuta de confirmação às cegas. **Meta: nota ≥ 8 em cada um.** O que não chegar ganha outra rodada só para ele.
 
+## Primeira rodada (12/12/2026)
+- **83 slots medidos:** a régua 61–68, as 57 versões em 5 pontos de ganho e agudo, e os seus presets atuais. Mais as 18 referências separadas.
+- **A régua saiu coerente:** Preset Vol 20 → 80 dá −60 → −48 LUFS, e AMP Level 40 → 100 dá −57 → −49 LUFS. O volume sobe em todos os passos.
+- ⚠️ **O ranking não é confiável: a escuta contrariou.** No número, a bancada ganhou dos presets atuais na maioria dos alvos. Mas no 021 a ordem do computador saiu **contrária** à sua, e no 022 ele pôs na frente as duas versões que você achou estridentes ([análise](../meus-timbres/avaliacoes/2026-12-12-analise.md)). Nenhum preset muda com base nele.
+- **Motivo provável:** a referência e a versão tocam notas diferentes (solo × acordes), e isso pesa no espectro tanto quanto o amp. A correção está no [22](22-plano-timbre-automatico.md).
+- **Exceções:**
+  - no **041** o preset atual ficou mais perto que as versões;
+  - no **030** os trechos automáticos do Snuff pegaram a parte limpa (crest 17), enquanto as versões são pesadas, então o número engana. Vale a escuta.
+- **Agudo:** a melhor posição foi muitas vezes a de agudo baixo (KNOB2 em 25). ❓ O Demucs tende a tirar um pouco do topo da guitarra separada, então o agudo fino quem decide é a escuta, não esse número.
+- **Distância** (o número do `comparar`): o formato do espectro, mais 0,4 × a diferença de crest. Serve só de registro até a medida nova ser provada.
+
 ## Limites (o que ainda não está resolvido)
-- **O DI é genérico.** As versões tocam acordes e riffs da sua gravação seca, e não o riff de cada música. Para o solo de Coração Valente, por exemplo, um DI com frase solada seria melhor. Próximo passo: gravar o riff de cada música seco (fluxo da etapa 3 da aba Medir).
-- **Capturas NAM e IRs de terceiros** (o maior salto de qualidade possível) só entram pelo editor de Windows. O Wine não serve (veja [07](07-amps-cabs-ir-nam.md#m-efcs-no-linux-wine-não-funciona-com-a-pedaleira-testado-em-12122026)). Fica para uma máquina virtual ou outro PC.
+- **O DI é genérico.** As versões tocam acordes e riffs da sua gravação seca, e não o riff de cada música. Para o solo de Coração Valente, por exemplo, um DI com frase solada seria melhor. **É o problema principal**, confirmado na escuta de 12/12. O plano para resolver está no [22](22-plano-timbre-automatico.md#b1-a-frase-certa-para-cada-referência).
+- **Capturas NAM e IRs de terceiros** (o maior salto de qualidade possível) só entram pelo editor de Windows. O Wine não serve (veja [07](07-amps-cabs-ir-nam.md#m-efcs-no-linux-wine-não-funciona-com-a-pedaleira-testado-em-12122026)). O roteiro da sessão no Windows está no [23](23-sessao-windows-nam.md).
 - O palpite de tipo de som (limpo/base/pesado/solo) é automático e erra às vezes. Um solo bem saturado pode sair como "pesado".
-- **Só no Ubuntu.** Os scripts de `referencias/` usam `/opt/mk300-audio`, `pw-play`/`pw-record` e `aseqsend`, e o áudio não vai para o git. No Windows a aba Escutar abre, mas não tem o que tocar. No Windows a utilidade é outra: o M-EFCS, para capturas NAM e IRs.
+- **Só no Ubuntu.** Os scripts de `referencias/` usam `/opt/mk300-audio`, `pw-play`/`pw-record` e `amidi`, e o áudio não vai para o git. No Windows a aba Escutar abre, mas não tem o que tocar. No Windows a utilidade é outra: o M-EFCS, para capturas NAM e IRs.
 
 Fontes: Demucs (Meta AI, `htdemucs_6s`); pesquisa de equipamento em `meus-timbres/referencias/`; medições em `referencias/medidas/`.

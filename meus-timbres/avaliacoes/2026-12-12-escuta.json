@@ -1,0 +1,147 @@
+{
+ "data": "2026-12-12",
+ "avaliacoes": [
+  {
+   "alvo": 17,
+   "real": "slot:70",
+   "rotulo": "B · 017B BOG_",
+   "cego": false,
+   "nota": null,
+   "ganho": null,
+   "grave": null,
+   "medio": null,
+   "agudo": null,
+   "marcas": [],
+   "texto": "Não dá pra ter uma noção muito boa pq a musica é um solo nessa parte, e nos exemplos gravados por mim são acordes, então não dá pra ter noção alguma, será que não teria como baixar algum som cru da guitarra ou gravar mais",
+   "quando": "2026-12-13T01:52:49.203Z"
+  },
+  {
+   "alvo": 21,
+   "real": "slot:114",
+   "rotulo": "A · 021A FD1_",
+   "cego": false,
+   "nota": 9,
+   "ganho": "pouco",
+   "grave": null,
+   "medio": null,
+   "agudo": null,
+   "marcas": [],
+   "texto": "de todos o que mais me agradou eu acho",
+   "quando": "2026-12-13T01:55:51.273Z"
+  },
+  {
+   "alvo": 21,
+   "real": "slot:115",
+   "rotulo": "B · 021B VXO_",
+   "cego": false,
+   "nota": 8,
+   "ganho": "pouco",
+   "grave": null,
+   "medio": null,
+   "agudo": null,
+   "marcas": [],
+   "texto": "",
+   "quando": "2026-12-13T01:55:54.239Z"
+  },
+  {
+   "alvo": 21,
+   "real": "slot:116",
+   "rotulo": "C · 021C MT80",
+   "cego": false,
+   "nota": 5,
+   "ganho": "muito",
+   "grave": null,
+   "medio": null,
+   "agudo": null,
+   "marcas": [
+    "ganho demais",
+    "embolado",
+    "abafado",
+    "chiado"
+   ],
+   "texto": "",
+   "quando": "2026-12-13T01:55:55.264Z"
+  },
+  {
+   "alvo": 21,
+   "real": "atual:21",
+   "rotulo": "Seu preset atual (02",
+   "cego": false,
+   "nota": null,
+   "ganho": null,
+   "grave": null,
+   "medio": null,
+   "agudo": null,
+   "marcas": [],
+   "texto": "",
+   "quando": "2026-12-13T01:55:59.568Z"
+  },
+  {
+   "alvo": 22,
+   "real": "slot:117",
+   "rotulo": "A · 022A VXO_",
+   "cego": false,
+   "nota": null,
+   "ganho": "muito",
+   "grave": "pouco",
+   "medio": null,
+   "agudo": "muito",
+   "marcas": [
+    "estridente",
+    "chiado",
+    "embolado"
+   ],
+   "texto": "",
+   "quando": "2026-12-13T01:56:58.411Z"
+  },
+  {
+   "alvo": 22,
+   "real": "slot:118",
+   "rotulo": "B · 022B JVMc",
+   "cego": false,
+   "nota": null,
+   "ganho": null,
+   "grave": "pouco",
+   "medio": null,
+   "agudo": null,
+   "marcas": [
+    "abafado"
+   ],
+   "texto": "",
+   "quando": "2026-12-13T01:57:46.590Z"
+  },
+  {
+   "alvo": 22,
+   "real": "slot:119",
+   "rotulo": "C · 022C XC_O",
+   "cego": false,
+   "nota": null,
+   "ganho": "muito",
+   "grave": "pouco",
+   "medio": "muito",
+   "agudo": null,
+   "marcas": [
+    "estridente",
+    "chiado",
+    "fino",
+    "embolado"
+   ],
+   "texto": "",
+   "quando": "2026-12-13T01:57:47.720Z"
+  },
+  {
+   "alvo": 22,
+   "real": "atual:22",
+   "rotulo": "Seu preset atual (02",
+   "cego": false,
+   "nota": null,
+   "ganho": "pouco",
+   "grave": null,
+   "medio": null,
+   "agudo": null,
+   "marcas": [],
+   "texto": "",
+   "quando": "2026-12-13T01:57:56.466Z"
+  }
+ ]
+}

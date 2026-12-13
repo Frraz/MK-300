@@ -1,0 +1,2977 @@
+{
+ "chave": "ig-rei-e-santo",
+ "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+ "versao": "ao vivo",
+ "trechos_automaticos": true,
+ "trechos": {
+  "base1": {
+   "de": 72.0,
+   "ate": 78.0,
+   "lufs": -21.6,
+   "crest": 13.9,
+   "centroide": 550,
+   "faixas": {
+    "grave": -30.63,
+    "lama": -5.8,
+    "caixa": -2.2,
+    "medio": -12.17,
+    "presenca": -13.65,
+    "aspereza": -15.84,
+    "fizz": -29.0,
+    "ar": -29.71
+   },
+   "tercos": {
+    "63": -49.71,
+    "80": -47.28,
+    "100": -41.19,
+    "125": -33.01,
+    "160": -27.68,
+    "200": -29.27,
+    "250": -5.97,
+    "315": -5.7,
+    "400": -6.79,
+    "500": -15.69,
+    "630": -17.34,
+    "800": -19.96,
+    "1000": -16.08,
+    "1250": -17.91,
+    "1600": -29.5,
+    "2000": -23.65,
+    "2500": -16.05,
+    "3150": -21.84,
+    "4000": -17.63,
+    "5000": -28.61,
+    "6300": -33.06,
+    "8000": -36.21,
+    "10000": -32.36,
+    "12500": -33.67
+   }
+  },
+  "base2": {
+   "de": 343.5,
+   "ate": 349.5,
+   "lufs": -21.8,
+   "crest": 14.3,
+   "centroide": 876,
+   "faixas": {
+    "grave": -27.49,
+    "lama": -11.88,
+    "caixa": -2.85,
+    "medio": -6.73,
+    "presenca": -9.01,
+    "aspereza": -11.17,
+    "fizz": -31.98,
+    "ar": -55.21
+   },
+   "tercos": {
+    "63": -47.24,
+    "80": -38.01,
+    "100": -39.1,
+    "125": -28.16,
+    "160": -25.44,
+    "200": -17.51,
+    "250": -14.18,
+    "315": -4.87,
+    "400": -9.79,
+    "500": -12.44,
+    "630": -9.91,
+    "800": -13.48,
+    "1000": -14.46,
+    "1250": -9.73,
+    "1600": -17.74,
+    "2000": -14.11,
+    "2500": -17.41,
+    "3150": -15.64,
+    "4000": -14.66,
+    "5000": -20.31,
+    "6300": -37.49,
+    "8000": -51.48,
+    "10000": -60.45,
+    "12500": -67.56
+   }
+  },
+  "pesado1": {
+   "de": 303.0,
+   "ate": 309.0,
+   "lufs": -18.6,
+   "crest": 13.1,
+   "centroide": 1403,
+   "faixas": {
+    "grave": -20.84,
+    "lama": -11.04,
+    "caixa": -4.99,
+    "medio": -6.25,
+    "presenca": -8.38,
+    "aspereza": -6.8,
+    "fizz": -22.91,
+    "ar": -43.66
+   },
+   "tercos": {
+    "63": -46.89,
+    "80": -42.7,
+    "100": -30.14,
+    "125": -21.52,
+    "160": -19.69,
+    "200": -20.87,
+    "250": -12.41,
+    "315": -10.61,
+    "400": -8.8,
+    "500": -10.58,
+    "630": -13.59,
+    "800": -13.84,
+    "1000": -9.05,
+    "1250": -11.22,
+    "1600": -16.05,
+    "2000": -15.11,
+    "2500": -12.82,
+    "3150": -11.71,
+    "4000": -9.75,
+    "5000": -18.16,
+    "6300": -26.43,
+    "8000": -39.57,
+    "10000": -49.2,
+    "12500": -55.74
+   }
+  },
+  "pesado2": {
+   "de": 340.5,
+   "ate": 346.5,
+   "lufs": -21.2,
+   "crest": 13.1,
+   "centroide": 544,
+   "faixas": {
+    "grave": -29.31,
+    "lama": -4.03,
+    "caixa": -3.52,
+    "medio": -10.5,
+    "presenca": -14.57,
+    "aspereza": -14.63,
+    "fizz": -34.82,
+    "ar": -58.98
+   },
+   "tercos": {
+    "63": -50.18,
+    "80": -45.96,
+    "100": -40.09,
+    "125": -29.87,
+    "160": -29.63,
+    "200": -19.51,
+    "250": -4.19,
+    "315": -8.36,
+    "400": -6.93,
+    "500": -10.82,
+    "630": -16.19,
+    "800": -18.28,
+    "1000": -14.78,
+    "1250": -14.56,
+    "1600": -24.18,
+    "2000": -18.96,
+    "2500": -20.28,
+    "3150": -18.99,
+    "4000": -17.85,
+    "5000": -26.96,
+    "6300": -40.96,
+    "8000": -55.4,
+    "10000": -63.8,
+    "12500": -69.8
+   }
+  },
+  "solo1": {
+   "de": 304.5,
+   "ate": 310.5,
+   "lufs": -18.6,
+   "crest": 13.4,
+   "centroide": 1662,
+   "faixas": {
+    "grave": -21.03,
+    "lama": -11.39,
+    "caixa": -7.46,
+    "medio": -5.23,
+    "presenca": -7.59,
+    "aspereza": -5.86,
+    "fizz": -21.76,
+    "ar": -42.65
+   },
+   "tercos": {
+    "63": -46.78,
+    "80": -41.78,
+    "100": -34.08,
+    "125": -21.39,
+    "160": -28.12,
+    "200": -25.46,
+    "250": -11.77,
+    "315": -14.4,
+    "400": -15.71,
+    "500": -9.82,
+    "630": -15.19,
+    "800": -13.75,
+    "1000": -7.05,
+    "1250": -10.31,
+    "1600": -15.73,
+    "2000": -14.42,
+    "2500": -12.23,
+    "3150": -10.71,
+    "4000": -8.76,
+    "5000": -16.99,
+    "6300": -25.22,
+    "8000": -38.31,
+    "10000": -48.41,
+    "12500": -55.13
+   }
+  },
+  "solo2": {
+   "de": 370.5,
+   "ate": 376.5,
+   "lufs": -19.2,
+   "crest": 12.9,
+   "centroide": 1640,
+   "faixas": {
+    "grave": -24.16,
+    "lama": -9.59,
+    "caixa": -6.02,
+    "medio": -7.08,
+    "presenca": -8.21,
+    "aspereza": -5.44,
+    "fizz": -24.97,
+    "ar": -36.57
+   },
+   "tercos": {
+    "63": -40.91,
+    "80": -40.32,
+    "100": -34.57,
+    "125": -24.77,
+    "160": -30.35,
+    "200": -22.79,
+    "250": -10.21,
+    "315": -9.39,
+    "400": -13.76,
+    "500": -10.44,
+    "630": -11.32,
+    "800": -19.99,
+    "1000": -11.91,
+    "1250": -10.09,
+    "1600": -14.91,
+    "2000": -14.61,
+    "2500": -12.76,
+    "3150": -10.45,
+    "4000": -7.87,
+    "5000": -18.07,
+    "6300": -30.13,
+    "8000": -40.94,
+    "10000": -44.22,
+    "12500": -37.82
+   }
+  }
+ },
+ "tipos": {
+  "quase sem guitarra": 36,
+  "drive/base": 39,
+  "pesado": 176,
+  "solo": 29,
+  "limpo": 1
+ },
+ "linha_do_tempo": [
+  {
+   "t": 0.0,
+   "guitarra_db": -41.6,
+   "domina_db": -16.3,
+   "rel_db": -21.2,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 1.5,
+   "guitarra_db": -45.9,
+   "domina_db": -17.4,
+   "rel_db": -25.5,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 3.0,
+   "guitarra_db": -57.1,
+   "domina_db": -25.7,
+   "rel_db": -36.7,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 4.5,
+   "guitarra_db": -92.8,
+   "domina_db": -68.4,
+   "rel_db": -72.4,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 6.0,
+   "guitarra_db": -84.6,
+   "domina_db": -61.9,
+   "rel_db": -64.2,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 7.5,
+   "guitarra_db": -83.7,
+   "domina_db": -61.8,
+   "rel_db": -63.3,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 9.0,
+   "guitarra_db": -88.1,
+   "domina_db": -65.1,
+   "rel_db": -67.7,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 10.5,
+   "guitarra_db": -90.0,
+   "domina_db": -66.7,
+   "rel_db": -69.6,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 12.0,
+   "guitarra_db": -92.4,
+   "domina_db": -71.1,
+   "rel_db": -72.0,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 13.5,
+   "guitarra_db": -95.4,
+   "domina_db": -72.0,
+   "rel_db": -75.0,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 15.0,
+   "guitarra_db": -92.4,
+   "domina_db": -67.1,
+   "rel_db": -72.0,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 16.5,
+   "guitarra_db": -92.9,
+   "domina_db": -66.5,
+   "rel_db": -72.5,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 18.0,
+   "guitarra_db": -103.8,
+   "domina_db": -74.1,
+   "rel_db": -83.4,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 19.5,
+   "guitarra_db": -91.2,
+   "domina_db": -65.4,
+   "rel_db": -70.8,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 21.0,
+   "guitarra_db": -81.1,
+   "domina_db": -54.9,
+   "rel_db": -60.7,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 22.5,
+   "guitarra_db": -68.1,
+   "domina_db": -46.1,
+   "rel_db": -47.7,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 24.0,
+   "guitarra_db": -23.6,
+   "domina_db": -5.6,
+   "rel_db": -3.2,
+   "crest": 15.8,
+   "centroide": 482,
+   "grave": -12.73,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 25.5,
+   "guitarra_db": -19.9,
+   "domina_db": -1.6,
+   "rel_db": 0.5,
+   "crest": 12.1,
+   "centroide": 447,
+   "grave": -14.57,
+   "tipo": "pesado"
+  },
+  {
+   "t": 27.0,
+   "guitarra_db": -21.1,
+   "domina_db": -1.7,
+   "rel_db": -0.7,
+   "crest": 11.9,
+   "centroide": 411,
+   "grave": -17.57,
+   "tipo": "pesado"
+  },
+  {
+   "t": 28.5,
+   "guitarra_db": -22.2,
+   "domina_db": -4.0,
+   "rel_db": -1.8,
+   "crest": 11.9,
+   "centroide": 372,
+   "grave": -19.78,
+   "tipo": "pesado"
+  },
+  {
+   "t": 30.0,
+   "guitarra_db": -21.3,
+   "domina_db": -4.2,
+   "rel_db": -0.9,
+   "crest": 12.4,
+   "centroide": 478,
+   "grave": -22.22,
+   "tipo": "pesado"
+  },
+  {
+   "t": 31.5,
+   "guitarra_db": -21.8,
+   "domina_db": -4.4,
+   "rel_db": -1.4,
+   "crest": 13.0,
+   "centroide": 1162,
+   "grave": -23.98,
+   "tipo": "pesado"
+  },
+  {
+   "t": 33.0,
+   "guitarra_db": -22.1,
+   "domina_db": -4.8,
+   "rel_db": -1.7,
+   "crest": 13.1,
+   "centroide": 1419,
+   "grave": -25.47,
+   "tipo": "pesado"
+  },
+  {
+   "t": 34.5,
+   "guitarra_db": -23.7,
+   "domina_db": -7.1,
+   "rel_db": -3.3,
+   "crest": 14.0,
+   "centroide": 1222,
+   "grave": -27.8,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 36.0,
+   "guitarra_db": -25.9,
+   "domina_db": -9.0,
+   "rel_db": -5.5,
+   "crest": 13.4,
+   "centroide": 1575,
+   "grave": -22.26,
+   "tipo": "solo"
+  },
+  {
+   "t": 37.5,
+   "guitarra_db": -26.8,
+   "domina_db": -10.1,
+   "rel_db": -6.4,
+   "crest": 12.5,
+   "centroide": 1701,
+   "grave": -22.03,
+   "tipo": "solo"
+  },
+  {
+   "t": 39.0,
+   "guitarra_db": -26.5,
+   "domina_db": -9.1,
+   "rel_db": -6.1,
+   "crest": 12.8,
+   "centroide": 1653,
+   "grave": -27.45,
+   "tipo": "solo"
+  },
+  {
+   "t": 40.5,
+   "guitarra_db": -24.9,
+   "domina_db": -7.1,
+   "rel_db": -4.5,
+   "crest": 12.9,
+   "centroide": 1334,
+   "grave": -31.78,
+   "tipo": "pesado"
+  },
+  {
+   "t": 42.0,
+   "guitarra_db": -24.7,
+   "domina_db": -7.4,
+   "rel_db": -4.3,
+   "crest": 12.7,
+   "centroide": 1062,
+   "grave": -28.13,
+   "tipo": "pesado"
+  },
+  {
+   "t": 43.5,
+   "guitarra_db": -25.6,
+   "domina_db": -9.3,
+   "rel_db": -5.2,
+   "crest": 11.6,
+   "centroide": 679,
+   "grave": -23.97,
+   "tipo": "pesado"
+  },
+  {
+   "t": 45.0,
+   "guitarra_db": -24.3,
+   "domina_db": -8.7,
+   "rel_db": -3.9,
+   "crest": 11.7,
+   "centroide": 684,
+   "grave": -19.01,
+   "tipo": "pesado"
+  },
+  {
+   "t": 46.5,
+   "guitarra_db": -22.2,
+   "domina_db": -5.5,
+   "rel_db": -1.8,
+   "crest": 9.7,
+   "centroide": 490,
+   "grave": -20.6,
+   "tipo": "pesado"
+  },
+  {
+   "t": 48.0,
+   "guitarra_db": -22.4,
+   "domina_db": -5.1,
+   "rel_db": -2.0,
+   "crest": 9.9,
+   "centroide": 717,
+   "grave": -23.74,
+   "tipo": "pesado"
+  },
+  {
+   "t": 49.5,
+   "guitarra_db": -24.2,
+   "domina_db": -7.3,
+   "rel_db": -3.8,
+   "crest": 11.7,
+   "centroide": 1459,
+   "grave": -23.26,
+   "tipo": "pesado"
+  },
+  {
+   "t": 51.0,
+   "guitarra_db": -24.1,
+   "domina_db": -7.6,
+   "rel_db": -3.7,
+   "crest": 14.0,
+   "centroide": 1952,
+   "grave": -26.48,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 52.5,
+   "guitarra_db": -24.3,
+   "domina_db": -8.7,
+   "rel_db": -3.9,
+   "crest": 14.3,
+   "centroide": 2285,
+   "grave": -30.71,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 54.0,
+   "guitarra_db": -24.5,
+   "domina_db": -8.6,
+   "rel_db": -4.1,
+   "crest": 13.7,
+   "centroide": 1990,
+   "grave": -29.64,
+   "tipo": "solo"
+  },
+  {
+   "t": 55.5,
+   "guitarra_db": -23.9,
+   "domina_db": -6.8,
+   "rel_db": -3.5,
+   "crest": 13.1,
+   "centroide": 1743,
+   "grave": -27.75,
+   "tipo": "solo"
+  },
+  {
+   "t": 57.0,
+   "guitarra_db": -24.4,
+   "domina_db": -6.3,
+   "rel_db": -4.0,
+   "crest": 13.3,
+   "centroide": 1629,
+   "grave": -26.75,
+   "tipo": "solo"
+  },
+  {
+   "t": 58.5,
+   "guitarra_db": -25.9,
+   "domina_db": -8.9,
+   "rel_db": -5.5,
+   "crest": 13.6,
+   "centroide": 1267,
+   "grave": -28.3,
+   "tipo": "pesado"
+  },
+  {
+   "t": 60.0,
+   "guitarra_db": -24.4,
+   "domina_db": -8.2,
+   "rel_db": -4.0,
+   "crest": 13.1,
+   "centroide": 943,
+   "grave": -28.59,
+   "tipo": "pesado"
+  },
+  {
+   "t": 61.5,
+   "guitarra_db": -22.1,
+   "domina_db": -5.8,
+   "rel_db": -1.7,
+   "crest": 12.4,
+   "centroide": 876,
+   "grave": -30.6,
+   "tipo": "pesado"
+  },
+  {
+   "t": 63.0,
+   "guitarra_db": -21.4,
+   "domina_db": -5.1,
+   "rel_db": -1.0,
+   "crest": 11.7,
+   "centroide": 889,
+   "grave": -32.92,
+   "tipo": "pesado"
+  },
+  {
+   "t": 64.5,
+   "guitarra_db": -21.3,
+   "domina_db": -4.6,
+   "rel_db": -0.9,
+   "crest": 10.7,
+   "centroide": 658,
+   "grave": -35.91,
+   "tipo": "pesado"
+  },
+  {
+   "t": 66.0,
+   "guitarra_db": -22.1,
+   "domina_db": -4.6,
+   "rel_db": -1.7,
+   "crest": 10.1,
+   "centroide": 394,
+   "grave": -32.3,
+   "tipo": "pesado"
+  },
+  {
+   "t": 67.5,
+   "guitarra_db": -25.7,
+   "domina_db": -7.3,
+   "rel_db": -5.3,
+   "crest": 12.2,
+   "centroide": 437,
+   "grave": -26.92,
+   "tipo": "pesado"
+  },
+  {
+   "t": 69.0,
+   "guitarra_db": -22.8,
+   "domina_db": -4.1,
+   "rel_db": -2.4,
+   "crest": 14.8,
+   "centroide": 743,
+   "grave": -30.09,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 70.5,
+   "guitarra_db": -20.6,
+   "domina_db": -1.9,
+   "rel_db": -0.2,
+   "crest": 12.6,
+   "centroide": 601,
+   "grave": -33.05,
+   "tipo": "pesado"
+  },
+  {
+   "t": 72.0,
+   "guitarra_db": -21.3,
+   "domina_db": -2.7,
+   "rel_db": -0.9,
+   "crest": 14.1,
+   "centroide": 659,
+   "grave": -30.58,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 73.5,
+   "guitarra_db": -20.8,
+   "domina_db": -3.3,
+   "rel_db": -0.4,
+   "crest": 13.7,
+   "centroide": 687,
+   "grave": -29.22,
+   "tipo": "pesado"
+  },
+  {
+   "t": 75.0,
+   "guitarra_db": -21.2,
+   "domina_db": -2.3,
+   "rel_db": -0.8,
+   "crest": 10.8,
+   "centroide": 425,
+   "grave": -31.22,
+   "tipo": "pesado"
+  },
+  {
+   "t": 76.5,
+   "guitarra_db": -23.7,
+   "domina_db": -3.3,
+   "rel_db": -3.3,
+   "crest": 11.9,
+   "centroide": 412,
+   "grave": -28.85,
+   "tipo": "pesado"
+  },
+  {
+   "t": 78.0,
+   "guitarra_db": -24.0,
+   "domina_db": -5.7,
+   "rel_db": -3.6,
+   "crest": 15.0,
+   "centroide": 1184,
+   "grave": -28.2,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 79.5,
+   "guitarra_db": -21.3,
+   "domina_db": -4.1,
+   "rel_db": -0.9,
+   "crest": 12.5,
+   "centroide": 1500,
+   "grave": -22.97,
+   "tipo": "solo"
+  },
+  {
+   "t": 81.0,
+   "guitarra_db": -20.0,
+   "domina_db": -2.9,
+   "rel_db": 0.4,
+   "crest": 13.1,
+   "centroide": 1049,
+   "grave": -23.82,
+   "tipo": "pesado"
+  },
+  {
+   "t": 82.5,
+   "guitarra_db": -20.0,
+   "domina_db": -3.4,
+   "rel_db": 0.4,
+   "crest": 13.1,
+   "centroide": 692,
+   "grave": -30.79,
+   "tipo": "pesado"
+  },
+  {
+   "t": 84.0,
+   "guitarra_db": -20.3,
+   "domina_db": -3.6,
+   "rel_db": 0.1,
+   "crest": 12.5,
+   "centroide": 789,
+   "grave": -32.11,
+   "tipo": "pesado"
+  },
+  {
+   "t": 85.5,
+   "guitarra_db": -20.6,
+   "domina_db": -2.2,
+   "rel_db": -0.2,
+   "crest": 11.3,
+   "centroide": 662,
+   "grave": -33.81,
+   "tipo": "pesado"
+  },
+  {
+   "t": 87.0,
+   "guitarra_db": -23.2,
+   "domina_db": -6.3,
+   "rel_db": -2.8,
+   "crest": 11.8,
+   "centroide": 435,
+   "grave": -30.39,
+   "tipo": "pesado"
+  },
+  {
+   "t": 88.5,
+   "guitarra_db": -28.4,
+   "domina_db": -12.6,
+   "rel_db": -8.0,
+   "crest": 12.1,
+   "centroide": 591,
+   "grave": -26.0,
+   "tipo": "pesado"
+  },
+  {
+   "t": 90.0,
+   "guitarra_db": -27.8,
+   "domina_db": -12.6,
+   "rel_db": -7.4,
+   "crest": 13.4,
+   "centroide": 461,
+   "grave": -21.33,
+   "tipo": "pesado"
+  },
+  {
+   "t": 91.5,
+   "guitarra_db": -25.8,
+   "domina_db": -11.3,
+   "rel_db": -5.4,
+   "crest": 13.4,
+   "centroide": 310,
+   "grave": -14.89,
+   "tipo": "pesado"
+  },
+  {
+   "t": 93.0,
+   "guitarra_db": -25.7,
+   "domina_db": -10.6,
+   "rel_db": -5.3,
+   "crest": 14.5,
+   "centroide": 320,
+   "grave": -15.09,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 94.5,
+   "guitarra_db": -23.4,
+   "domina_db": -7.3,
+   "rel_db": -3.0,
+   "crest": 12.4,
+   "centroide": 319,
+   "grave": -26.59,
+   "tipo": "pesado"
+  },
+  {
+   "t": 96.0,
+   "guitarra_db": -21.6,
+   "domina_db": -4.8,
+   "rel_db": -1.2,
+   "crest": 10.2,
+   "centroide": 320,
+   "grave": -30.64,
+   "tipo": "pesado"
+  },
+  {
+   "t": 97.5,
+   "guitarra_db": -22.0,
+   "domina_db": -5.6,
+   "rel_db": -1.6,
+   "crest": 9.8,
+   "centroide": 372,
+   "grave": -30.85,
+   "tipo": "pesado"
+  },
+  {
+   "t": 99.0,
+   "guitarra_db": -23.7,
+   "domina_db": -6.9,
+   "rel_db": -3.3,
+   "crest": 11.4,
+   "centroide": 511,
+   "grave": -32.65,
+   "tipo": "pesado"
+  },
+  {
+   "t": 100.5,
+   "guitarra_db": -25.9,
+   "domina_db": -10.2,
+   "rel_db": -5.5,
+   "crest": 12.5,
+   "centroide": 816,
+   "grave": -29.85,
+   "tipo": "pesado"
+  },
+  {
+   "t": 102.0,
+   "guitarra_db": -23.7,
+   "domina_db": -8.0,
+   "rel_db": -3.3,
+   "crest": 13.9,
+   "centroide": 1280,
+   "grave": -33.21,
+   "tipo": "pesado"
+  },
+  {
+   "t": 103.5,
+   "guitarra_db": -23.4,
+   "domina_db": -7.1,
+   "rel_db": -3.0,
+   "crest": 13.7,
+   "centroide": 1443,
+   "grave": -31.95,
+   "tipo": "pesado"
+  },
+  {
+   "t": 105.0,
+   "guitarra_db": -25.7,
+   "domina_db": -9.7,
+   "rel_db": -5.3,
+   "crest": 13.8,
+   "centroide": 1296,
+   "grave": -26.33,
+   "tipo": "pesado"
+  },
+  {
+   "t": 106.5,
+   "guitarra_db": -24.8,
+   "domina_db": -8.8,
+   "rel_db": -4.4,
+   "crest": 12.1,
+   "centroide": 900,
+   "grave": -26.08,
+   "tipo": "pesado"
+  },
+  {
+   "t": 108.0,
+   "guitarra_db": -23.6,
+   "domina_db": -8.2,
+   "rel_db": -3.2,
+   "crest": 12.0,
+   "centroide": 632,
+   "grave": -26.52,
+   "tipo": "pesado"
+  },
+  {
+   "t": 109.5,
+   "guitarra_db": -23.5,
+   "domina_db": -7.4,
+   "rel_db": -3.1,
+   "crest": 11.9,
+   "centroide": 463,
+   "grave": -27.1,
+   "tipo": "pesado"
+  },
+  {
+   "t": 111.0,
+   "guitarra_db": -24.2,
+   "domina_db": -8.1,
+   "rel_db": -3.8,
+   "crest": 10.9,
+   "centroide": 446,
+   "grave": -27.66,
+   "tipo": "pesado"
+  },
+  {
+   "t": 112.5,
+   "guitarra_db": -25.8,
+   "domina_db": -9.7,
+   "rel_db": -5.4,
+   "crest": 11.9,
+   "centroide": 824,
+   "grave": -26.97,
+   "tipo": "pesado"
+  },
+  {
+   "t": 114.0,
+   "guitarra_db": -27.6,
+   "domina_db": -11.8,
+   "rel_db": -7.2,
+   "crest": 13.7,
+   "centroide": 1325,
+   "grave": -24.15,
+   "tipo": "pesado"
+  },
+  {
+   "t": 115.5,
+   "guitarra_db": -28.3,
+   "domina_db": -13.2,
+   "rel_db": -7.9,
+   "crest": 15.0,
+   "centroide": 1101,
+   "grave": -25.69,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 117.0,
+   "guitarra_db": -27.7,
+   "domina_db": -12.5,
+   "rel_db": -7.3,
+   "crest": 14.4,
+   "centroide": 1009,
+   "grave": -29.09,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 118.5,
+   "guitarra_db": -27.0,
+   "domina_db": -11.0,
+   "rel_db": -6.6,
+   "crest": 12.3,
+   "centroide": 773,
+   "grave": -29.42,
+   "tipo": "pesado"
+  },
+  {
+   "t": 120.0,
+   "guitarra_db": -24.2,
+   "domina_db": -6.8,
+   "rel_db": -3.8,
+   "crest": 13.0,
+   "centroide": 429,
+   "grave": -30.72,
+   "tipo": "pesado"
+  },
+  {
+   "t": 121.5,
+   "guitarra_db": -22.4,
+   "domina_db": -5.1,
+   "rel_db": -2.0,
+   "crest": 11.3,
+   "centroide": 395,
+   "grave": -27.0,
+   "tipo": "pesado"
+  },
+  {
+   "t": 123.0,
+   "guitarra_db": -22.0,
+   "domina_db": -5.3,
+   "rel_db": -1.6,
+   "crest": 10.7,
+   "centroide": 417,
+   "grave": -22.31,
+   "tipo": "pesado"
+  },
+  {
+   "t": 124.5,
+   "guitarra_db": -21.6,
+   "domina_db": -5.6,
+   "rel_db": -1.2,
+   "crest": 9.8,
+   "centroide": 391,
+   "grave": -22.8,
+   "tipo": "pesado"
+  },
+  {
+   "t": 126.0,
+   "guitarra_db": -22.5,
+   "domina_db": -6.9,
+   "rel_db": -2.1,
+   "crest": 10.7,
+   "centroide": 415,
+   "grave": -18.3,
+   "tipo": "pesado"
+  },
+  {
+   "t": 127.5,
+   "guitarra_db": -24.8,
+   "domina_db": -9.9,
+   "rel_db": -4.4,
+   "crest": 11.9,
+   "centroide": 593,
+   "grave": -14.0,
+   "tipo": "pesado"
+  },
+  {
+   "t": 129.0,
+   "guitarra_db": -24.4,
+   "domina_db": -9.3,
+   "rel_db": -4.0,
+   "crest": 12.8,
+   "centroide": 691,
+   "grave": -14.61,
+   "tipo": "pesado"
+  },
+  {
+   "t": 130.5,
+   "guitarra_db": -24.1,
+   "domina_db": -8.4,
+   "rel_db": -3.7,
+   "crest": 12.5,
+   "centroide": 705,
+   "grave": -14.68,
+   "tipo": "pesado"
+  },
+  {
+   "t": 132.0,
+   "guitarra_db": -24.8,
+   "domina_db": -9.7,
+   "rel_db": -4.4,
+   "crest": 12.9,
+   "centroide": 646,
+   "grave": -14.61,
+   "tipo": "pesado"
+  },
+  {
+   "t": 133.5,
+   "guitarra_db": -25.2,
+   "domina_db": -9.6,
+   "rel_db": -4.8,
+   "crest": 13.1,
+   "centroide": 989,
+   "grave": -18.56,
+   "tipo": "pesado"
+  },
+  {
+   "t": 135.0,
+   "guitarra_db": -25.4,
+   "domina_db": -9.6,
+   "rel_db": -5.0,
+   "crest": 12.7,
+   "centroide": 985,
+   "grave": -21.45,
+   "tipo": "pesado"
+  },
+  {
+   "t": 136.5,
+   "guitarra_db": -25.4,
+   "domina_db": -9.9,
+   "rel_db": -5.0,
+   "crest": 13.7,
+   "centroide": 716,
+   "grave": -21.73,
+   "tipo": "pesado"
+  },
+  {
+   "t": 138.0,
+   "guitarra_db": -25.2,
+   "domina_db": -9.9,
+   "rel_db": -4.8,
+   "crest": 14.4,
+   "centroide": 756,
+   "grave": -21.66,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 139.5,
+   "guitarra_db": -25.1,
+   "domina_db": -9.7,
+   "rel_db": -4.7,
+   "crest": 14.3,
+   "centroide": 690,
+   "grave": -20.69,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 141.0,
+   "guitarra_db": -26.5,
+   "domina_db": -10.8,
+   "rel_db": -6.1,
+   "crest": 14.3,
+   "centroide": 701,
+   "grave": -20.32,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 142.5,
+   "guitarra_db": -27.1,
+   "domina_db": -11.6,
+   "rel_db": -6.7,
+   "crest": 12.7,
+   "centroide": 621,
+   "grave": -20.73,
+   "tipo": "pesado"
+  },
+  {
+   "t": 144.0,
+   "guitarra_db": -26.1,
+   "domina_db": -10.7,
+   "rel_db": -5.7,
+   "crest": 11.7,
+   "centroide": 525,
+   "grave": -19.99,
+   "tipo": "pesado"
+  },
+  {
+   "t": 145.5,
+   "guitarra_db": -26.3,
+   "domina_db": -11.0,
+   "rel_db": -5.9,
+   "crest": 10.9,
+   "centroide": 607,
+   "grave": -17.66,
+   "tipo": "pesado"
+  },
+  {
+   "t": 147.0,
+   "guitarra_db": -27.6,
+   "domina_db": -12.3,
+   "rel_db": -7.2,
+   "crest": 12.2,
+   "centroide": 771,
+   "grave": -17.34,
+   "tipo": "pesado"
+  },
+  {
+   "t": 148.5,
+   "guitarra_db": -28.8,
+   "domina_db": -13.5,
+   "rel_db": -8.4,
+   "crest": 12.6,
+   "centroide": 908,
+   "grave": -17.33,
+   "tipo": "pesado"
+  },
+  {
+   "t": 150.0,
+   "guitarra_db": -28.5,
+   "domina_db": -13.2,
+   "rel_db": -8.1,
+   "crest": 13.4,
+   "centroide": 763,
+   "grave": -14.93,
+   "tipo": "pesado"
+  },
+  {
+   "t": 151.5,
+   "guitarra_db": -26.2,
+   "domina_db": -11.0,
+   "rel_db": -5.8,
+   "crest": 13.7,
+   "centroide": 724,
+   "grave": -17.95,
+   "tipo": "pesado"
+  },
+  {
+   "t": 153.0,
+   "guitarra_db": -26.3,
+   "domina_db": -10.8,
+   "rel_db": -5.9,
+   "crest": 13.8,
+   "centroide": 814,
+   "grave": -18.09,
+   "tipo": "pesado"
+  },
+  {
+   "t": 154.5,
+   "guitarra_db": -30.8,
+   "domina_db": -15.5,
+   "rel_db": -10.4,
+   "crest": 17.3,
+   "centroide": 944,
+   "grave": -15.08,
+   "tipo": "limpo"
+  },
+  {
+   "t": 156.0,
+   "guitarra_db": -29.0,
+   "domina_db": -13.8,
+   "rel_db": -8.6,
+   "crest": 15.9,
+   "centroide": 908,
+   "grave": -18.21,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 157.5,
+   "guitarra_db": -26.0,
+   "domina_db": -10.8,
+   "rel_db": -5.6,
+   "crest": 13.0,
+   "centroide": 885,
+   "grave": -19.02,
+   "tipo": "pesado"
+  },
+  {
+   "t": 159.0,
+   "guitarra_db": -24.4,
+   "domina_db": -8.5,
+   "rel_db": -4.0,
+   "crest": 13.1,
+   "centroide": 1209,
+   "grave": -22.68,
+   "tipo": "pesado"
+  },
+  {
+   "t": 160.5,
+   "guitarra_db": -24.1,
+   "domina_db": -7.9,
+   "rel_db": -3.7,
+   "crest": 12.9,
+   "centroide": 1452,
+   "grave": -20.59,
+   "tipo": "pesado"
+  },
+  {
+   "t": 162.0,
+   "guitarra_db": -25.7,
+   "domina_db": -10.5,
+   "rel_db": -5.3,
+   "crest": 12.5,
+   "centroide": 1448,
+   "grave": -18.42,
+   "tipo": "pesado"
+  },
+  {
+   "t": 163.5,
+   "guitarra_db": -24.9,
+   "domina_db": -9.6,
+   "rel_db": -4.5,
+   "crest": 12.4,
+   "centroide": 754,
+   "grave": -21.36,
+   "tipo": "pesado"
+  },
+  {
+   "t": 165.0,
+   "guitarra_db": -25.4,
+   "domina_db": -9.7,
+   "rel_db": -5.0,
+   "crest": 12.8,
+   "centroide": 527,
+   "grave": -20.22,
+   "tipo": "pesado"
+  },
+  {
+   "t": 166.5,
+   "guitarra_db": -26.8,
+   "domina_db": -11.3,
+   "rel_db": -6.4,
+   "crest": 12.8,
+   "centroide": 615,
+   "grave": -14.74,
+   "tipo": "pesado"
+  },
+  {
+   "t": 168.0,
+   "guitarra_db": -26.9,
+   "domina_db": -11.5,
+   "rel_db": -6.5,
+   "crest": 13.0,
+   "centroide": 620,
+   "grave": -14.46,
+   "tipo": "pesado"
+  },
+  {
+   "t": 169.5,
+   "guitarra_db": -28.6,
+   "domina_db": -13.4,
+   "rel_db": -8.2,
+   "crest": 12.8,
+   "centroide": 728,
+   "grave": -16.59,
+   "tipo": "pesado"
+  },
+  {
+   "t": 171.0,
+   "guitarra_db": -27.3,
+   "domina_db": -11.5,
+   "rel_db": -6.9,
+   "crest": 12.7,
+   "centroide": 710,
+   "grave": -23.41,
+   "tipo": "pesado"
+  },
+  {
+   "t": 172.5,
+   "guitarra_db": -26.9,
+   "domina_db": -10.4,
+   "rel_db": -6.5,
+   "crest": 13.0,
+   "centroide": 713,
+   "grave": -24.34,
+   "tipo": "pesado"
+  },
+  {
+   "t": 174.0,
+   "guitarra_db": -25.6,
+   "domina_db": -8.4,
+   "rel_db": -5.2,
+   "crest": 12.5,
+   "centroide": 719,
+   "grave": -25.67,
+   "tipo": "pesado"
+  },
+  {
+   "t": 175.5,
+   "guitarra_db": -24.8,
+   "domina_db": -6.3,
+   "rel_db": -4.4,
+   "crest": 12.3,
+   "centroide": 1134,
+   "grave": -25.36,
+   "tipo": "pesado"
+  },
+  {
+   "t": 177.0,
+   "guitarra_db": -25.4,
+   "domina_db": -7.7,
+   "rel_db": -5.0,
+   "crest": 12.9,
+   "centroide": 1435,
+   "grave": -25.45,
+   "tipo": "pesado"
+  },
+  {
+   "t": 178.5,
+   "guitarra_db": -25.6,
+   "domina_db": -8.6,
+   "rel_db": -5.2,
+   "crest": 13.0,
+   "centroide": 1206,
+   "grave": -28.8,
+   "tipo": "pesado"
+  },
+  {
+   "t": 180.0,
+   "guitarra_db": -27.1,
+   "domina_db": -9.9,
+   "rel_db": -6.7,
+   "crest": 14.4,
+   "centroide": 1337,
+   "grave": -25.88,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 181.5,
+   "guitarra_db": -29.5,
+   "domina_db": -13.2,
+   "rel_db": -9.1,
+   "crest": 13.2,
+   "centroide": 1199,
+   "grave": -21.92,
+   "tipo": "pesado"
+  },
+  {
+   "t": 183.0,
+   "guitarra_db": -29.5,
+   "domina_db": -14.2,
+   "rel_db": -9.1,
+   "crest": 13.6,
+   "centroide": 782,
+   "grave": -20.86,
+   "tipo": "pesado"
+  },
+  {
+   "t": 184.5,
+   "guitarra_db": -27.7,
+   "domina_db": -12.6,
+   "rel_db": -7.3,
+   "crest": 12.4,
+   "centroide": 577,
+   "grave": -17.79,
+   "tipo": "pesado"
+  },
+  {
+   "t": 186.0,
+   "guitarra_db": -27.8,
+   "domina_db": -12.0,
+   "rel_db": -7.4,
+   "crest": 12.5,
+   "centroide": 552,
+   "grave": -16.49,
+   "tipo": "pesado"
+  },
+  {
+   "t": 187.5,
+   "guitarra_db": -27.8,
+   "domina_db": -11.6,
+   "rel_db": -7.4,
+   "crest": 12.5,
+   "centroide": 531,
+   "grave": -19.34,
+   "tipo": "pesado"
+  },
+  {
+   "t": 189.0,
+   "guitarra_db": -28.2,
+   "domina_db": -11.4,
+   "rel_db": -7.8,
+   "crest": 12.9,
+   "centroide": 525,
+   "grave": -22.61,
+   "tipo": "pesado"
+  },
+  {
+   "t": 190.5,
+   "guitarra_db": -29.3,
+   "domina_db": -13.0,
+   "rel_db": -8.9,
+   "crest": 12.5,
+   "centroide": 738,
+   "grave": -22.33,
+   "tipo": "pesado"
+  },
+  {
+   "t": 192.0,
+   "guitarra_db": -26.6,
+   "domina_db": -10.5,
+   "rel_db": -6.2,
+   "crest": 14.4,
+   "centroide": 1224,
+   "grave": -27.6,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 193.5,
+   "guitarra_db": -24.3,
+   "domina_db": -7.5,
+   "rel_db": -3.9,
+   "crest": 12.8,
+   "centroide": 1446,
+   "grave": -32.77,
+   "tipo": "pesado"
+  },
+  {
+   "t": 195.0,
+   "guitarra_db": -24.1,
+   "domina_db": -8.3,
+   "rel_db": -3.7,
+   "crest": 12.6,
+   "centroide": 1399,
+   "grave": -32.13,
+   "tipo": "pesado"
+  },
+  {
+   "t": 196.5,
+   "guitarra_db": -24.2,
+   "domina_db": -8.4,
+   "rel_db": -3.8,
+   "crest": 12.1,
+   "centroide": 1148,
+   "grave": -25.24,
+   "tipo": "pesado"
+  },
+  {
+   "t": 198.0,
+   "guitarra_db": -23.4,
+   "domina_db": -7.1,
+   "rel_db": -3.0,
+   "crest": 15.0,
+   "centroide": 678,
+   "grave": -12.91,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 199.5,
+   "guitarra_db": -22.8,
+   "domina_db": -7.0,
+   "rel_db": -2.4,
+   "crest": 14.3,
+   "centroide": 322,
+   "grave": -8.09,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 201.0,
+   "guitarra_db": -23.0,
+   "domina_db": -7.8,
+   "rel_db": -2.6,
+   "crest": 11.8,
+   "centroide": 261,
+   "grave": -6.91,
+   "tipo": "pesado"
+  },
+  {
+   "t": 202.5,
+   "guitarra_db": -23.6,
+   "domina_db": -8.7,
+   "rel_db": -3.2,
+   "crest": 12.4,
+   "centroide": 282,
+   "grave": -7.69,
+   "tipo": "pesado"
+  },
+  {
+   "t": 204.0,
+   "guitarra_db": -23.5,
+   "domina_db": -8.3,
+   "rel_db": -3.1,
+   "crest": 11.7,
+   "centroide": 303,
+   "grave": -7.54,
+   "tipo": "pesado"
+  },
+  {
+   "t": 205.5,
+   "guitarra_db": -23.7,
+   "domina_db": -8.2,
+   "rel_db": -3.3,
+   "crest": 12.0,
+   "centroide": 434,
+   "grave": -8.47,
+   "tipo": "pesado"
+  },
+  {
+   "t": 207.0,
+   "guitarra_db": -24.7,
+   "domina_db": -9.5,
+   "rel_db": -4.3,
+   "crest": 12.9,
+   "centroide": 689,
+   "grave": -11.88,
+   "tipo": "pesado"
+  },
+  {
+   "t": 208.5,
+   "guitarra_db": -26.6,
+   "domina_db": -11.6,
+   "rel_db": -6.2,
+   "crest": 14.1,
+   "centroide": 776,
+   "grave": -14.42,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 210.0,
+   "guitarra_db": -27.2,
+   "domina_db": -12.4,
+   "rel_db": -6.8,
+   "crest": 14.0,
+   "centroide": 614,
+   "grave": -18.51,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 211.5,
+   "guitarra_db": -26.4,
+   "domina_db": -11.5,
+   "rel_db": -6.0,
+   "crest": 12.4,
+   "centroide": 928,
+   "grave": -17.15,
+   "tipo": "pesado"
+  },
+  {
+   "t": 213.0,
+   "guitarra_db": -25.4,
+   "domina_db": -10.3,
+   "rel_db": -5.0,
+   "crest": 14.4,
+   "centroide": 1561,
+   "grave": -17.84,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 214.5,
+   "guitarra_db": -24.8,
+   "domina_db": -9.8,
+   "rel_db": -4.4,
+   "crest": 13.7,
+   "centroide": 1491,
+   "grave": -21.66,
+   "tipo": "pesado"
+  },
+  {
+   "t": 216.0,
+   "guitarra_db": -24.9,
+   "domina_db": -9.3,
+   "rel_db": -4.5,
+   "crest": 12.8,
+   "centroide": 1310,
+   "grave": -22.87,
+   "tipo": "pesado"
+  },
+  {
+   "t": 217.5,
+   "guitarra_db": -24.3,
+   "domina_db": -8.4,
+   "rel_db": -3.9,
+   "crest": 12.3,
+   "centroide": 1327,
+   "grave": -24.45,
+   "tipo": "pesado"
+  },
+  {
+   "t": 219.0,
+   "guitarra_db": -24.3,
+   "domina_db": -8.8,
+   "rel_db": -3.9,
+   "crest": 11.6,
+   "centroide": 1295,
+   "grave": -27.67,
+   "tipo": "pesado"
+  },
+  {
+   "t": 220.5,
+   "guitarra_db": -24.4,
+   "domina_db": -8.6,
+   "rel_db": -4.0,
+   "crest": 12.0,
+   "centroide": 1496,
+   "grave": -28.52,
+   "tipo": "pesado"
+  },
+  {
+   "t": 222.0,
+   "guitarra_db": -23.6,
+   "domina_db": -7.8,
+   "rel_db": -3.2,
+   "crest": 12.6,
+   "centroide": 1339,
+   "grave": -22.18,
+   "tipo": "pesado"
+  },
+  {
+   "t": 223.5,
+   "guitarra_db": -24.6,
+   "domina_db": -9.1,
+   "rel_db": -4.2,
+   "crest": 13.6,
+   "centroide": 1068,
+   "grave": -20.77,
+   "tipo": "pesado"
+  },
+  {
+   "t": 225.0,
+   "guitarra_db": -26.8,
+   "domina_db": -11.5,
+   "rel_db": -6.4,
+   "crest": 14.7,
+   "centroide": 1096,
+   "grave": -18.14,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 226.5,
+   "guitarra_db": -24.9,
+   "domina_db": -9.0,
+   "rel_db": -4.5,
+   "crest": 14.3,
+   "centroide": 1550,
+   "grave": -17.82,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 228.0,
+   "guitarra_db": -24.9,
+   "domina_db": -8.9,
+   "rel_db": -4.5,
+   "crest": 14.3,
+   "centroide": 1724,
+   "grave": -16.96,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 229.5,
+   "guitarra_db": -26.1,
+   "domina_db": -10.7,
+   "rel_db": -5.7,
+   "crest": 12.5,
+   "centroide": 1664,
+   "grave": -16.98,
+   "tipo": "solo"
+  },
+  {
+   "t": 231.0,
+   "guitarra_db": -26.0,
+   "domina_db": -10.2,
+   "rel_db": -5.6,
+   "crest": 12.5,
+   "centroide": 1506,
+   "grave": -19.86,
+   "tipo": "solo"
+  },
+  {
+   "t": 232.5,
+   "guitarra_db": -25.9,
+   "domina_db": -9.4,
+   "rel_db": -5.5,
+   "crest": 13.1,
+   "centroide": 1383,
+   "grave": -20.17,
+   "tipo": "pesado"
+  },
+  {
+   "t": 234.0,
+   "guitarra_db": -26.4,
+   "domina_db": -10.6,
+   "rel_db": -6.0,
+   "crest": 13.6,
+   "centroide": 1439,
+   "grave": -24.24,
+   "tipo": "pesado"
+  },
+  {
+   "t": 235.5,
+   "guitarra_db": -26.9,
+   "domina_db": -11.7,
+   "rel_db": -6.5,
+   "crest": 15.0,
+   "centroide": 1681,
+   "grave": -25.2,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 237.0,
+   "guitarra_db": -25.4,
+   "domina_db": -10.2,
+   "rel_db": -5.0,
+   "crest": 13.6,
+   "centroide": 1337,
+   "grave": -25.69,
+   "tipo": "pesado"
+  },
+  {
+   "t": 238.5,
+   "guitarra_db": -25.2,
+   "domina_db": -9.5,
+   "rel_db": -4.8,
+   "crest": 12.9,
+   "centroide": 1230,
+   "grave": -22.29,
+   "tipo": "pesado"
+  },
+  {
+   "t": 240.0,
+   "guitarra_db": -26.1,
+   "domina_db": -9.8,
+   "rel_db": -5.7,
+   "crest": 13.7,
+   "centroide": 1376,
+   "grave": -20.63,
+   "tipo": "pesado"
+  },
+  {
+   "t": 241.5,
+   "guitarra_db": -26.8,
+   "domina_db": -10.9,
+   "rel_db": -6.4,
+   "crest": 13.4,
+   "centroide": 1635,
+   "grave": -21.34,
+   "tipo": "solo"
+  },
+  {
+   "t": 243.0,
+   "guitarra_db": -27.6,
+   "domina_db": -11.4,
+   "rel_db": -7.2,
+   "crest": 14.5,
+   "centroide": 1688,
+   "grave": -22.86,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 244.5,
+   "guitarra_db": -27.4,
+   "domina_db": -11.1,
+   "rel_db": -7.0,
+   "crest": 14.2,
+   "centroide": 1388,
+   "grave": -21.75,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 246.0,
+   "guitarra_db": -27.0,
+   "domina_db": -10.3,
+   "rel_db": -6.6,
+   "crest": 13.5,
+   "centroide": 1649,
+   "grave": -21.42,
+   "tipo": "solo"
+  },
+  {
+   "t": 247.5,
+   "guitarra_db": -26.8,
+   "domina_db": -10.8,
+   "rel_db": -6.4,
+   "crest": 13.4,
+   "centroide": 1627,
+   "grave": -23.33,
+   "tipo": "solo"
+  },
+  {
+   "t": 249.0,
+   "guitarra_db": -25.8,
+   "domina_db": -9.4,
+   "rel_db": -5.4,
+   "crest": 12.5,
+   "centroide": 1532,
+   "grave": -26.21,
+   "tipo": "solo"
+  },
+  {
+   "t": 250.5,
+   "guitarra_db": -25.6,
+   "domina_db": -8.2,
+   "rel_db": -5.2,
+   "crest": 12.2,
+   "centroide": 1648,
+   "grave": -25.76,
+   "tipo": "solo"
+  },
+  {
+   "t": 252.0,
+   "guitarra_db": -25.2,
+   "domina_db": -8.7,
+   "rel_db": -4.8,
+   "crest": 14.0,
+   "centroide": 1479,
+   "grave": -23.46,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 253.5,
+   "guitarra_db": -24.5,
+   "domina_db": -8.1,
+   "rel_db": -4.1,
+   "crest": 13.3,
+   "centroide": 1111,
+   "grave": -22.77,
+   "tipo": "pesado"
+  },
+  {
+   "t": 255.0,
+   "guitarra_db": -25.9,
+   "domina_db": -9.8,
+   "rel_db": -5.5,
+   "crest": 13.1,
+   "centroide": 1036,
+   "grave": -20.58,
+   "tipo": "pesado"
+  },
+  {
+   "t": 256.5,
+   "guitarra_db": -26.3,
+   "domina_db": -10.2,
+   "rel_db": -5.9,
+   "crest": 12.4,
+   "centroide": 1150,
+   "grave": -18.96,
+   "tipo": "pesado"
+  },
+  {
+   "t": 258.0,
+   "guitarra_db": -25.5,
+   "domina_db": -8.5,
+   "rel_db": -5.1,
+   "crest": 11.7,
+   "centroide": 1139,
+   "grave": -23.12,
+   "tipo": "pesado"
+  },
+  {
+   "t": 259.5,
+   "guitarra_db": -24.7,
+   "domina_db": -7.0,
+   "rel_db": -4.3,
+   "crest": 13.0,
+   "centroide": 1389,
+   "grave": -27.94,
+   "tipo": "pesado"
+  },
+  {
+   "t": 261.0,
+   "guitarra_db": -24.6,
+   "domina_db": -7.3,
+   "rel_db": -4.2,
+   "crest": 12.9,
+   "centroide": 1566,
+   "grave": -27.01,
+   "tipo": "solo"
+  },
+  {
+   "t": 262.5,
+   "guitarra_db": -24.1,
+   "domina_db": -7.3,
+   "rel_db": -3.7,
+   "crest": 14.1,
+   "centroide": 1785,
+   "grave": -24.93,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 264.0,
+   "guitarra_db": -22.9,
+   "domina_db": -6.2,
+   "rel_db": -2.5,
+   "crest": 13.3,
+   "centroide": 1779,
+   "grave": -24.55,
+   "tipo": "solo"
+  },
+  {
+   "t": 265.5,
+   "guitarra_db": -22.4,
+   "domina_db": -5.1,
+   "rel_db": -2.0,
+   "crest": 12.8,
+   "centroide": 1497,
+   "grave": -23.17,
+   "tipo": "pesado"
+  },
+  {
+   "t": 267.0,
+   "guitarra_db": -22.5,
+   "domina_db": -4.8,
+   "rel_db": -2.1,
+   "crest": 12.4,
+   "centroide": 1061,
+   "grave": -19.93,
+   "tipo": "pesado"
+  },
+  {
+   "t": 268.5,
+   "guitarra_db": -24.0,
+   "domina_db": -6.8,
+   "rel_db": -3.6,
+   "crest": 13.3,
+   "centroide": 693,
+   "grave": -17.13,
+   "tipo": "pesado"
+  },
+  {
+   "t": 270.0,
+   "guitarra_db": -23.5,
+   "domina_db": -6.4,
+   "rel_db": -3.1,
+   "crest": 13.9,
+   "centroide": 669,
+   "grave": -18.65,
+   "tipo": "pesado"
+  },
+  {
+   "t": 271.5,
+   "guitarra_db": -23.1,
+   "domina_db": -6.1,
+   "rel_db": -2.7,
+   "crest": 13.5,
+   "centroide": 595,
+   "grave": -21.37,
+   "tipo": "pesado"
+  },
+  {
+   "t": 273.0,
+   "guitarra_db": -24.4,
+   "domina_db": -8.0,
+   "rel_db": -4.0,
+   "crest": 13.6,
+   "centroide": 517,
+   "grave": -26.21,
+   "tipo": "pesado"
+  },
+  {
+   "t": 274.5,
+   "guitarra_db": -24.5,
+   "domina_db": -7.7,
+   "rel_db": -4.1,
+   "crest": 15.1,
+   "centroide": 691,
+   "grave": -23.56,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 276.0,
+   "guitarra_db": -24.5,
+   "domina_db": -7.5,
+   "rel_db": -4.1,
+   "crest": 15.1,
+   "centroide": 899,
+   "grave": -23.98,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 277.5,
+   "guitarra_db": -24.9,
+   "domina_db": -8.2,
+   "rel_db": -4.5,
+   "crest": 13.4,
+   "centroide": 899,
+   "grave": -23.76,
+   "tipo": "pesado"
+  },
+  {
+   "t": 279.0,
+   "guitarra_db": -26.0,
+   "domina_db": -9.4,
+   "rel_db": -5.6,
+   "crest": 13.3,
+   "centroide": 942,
+   "grave": -21.39,
+   "tipo": "pesado"
+  },
+  {
+   "t": 280.5,
+   "guitarra_db": -25.1,
+   "domina_db": -8.3,
+   "rel_db": -4.7,
+   "crest": 14.0,
+   "centroide": 762,
+   "grave": -15.05,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 282.0,
+   "guitarra_db": -24.1,
+   "domina_db": -7.5,
+   "rel_db": -3.7,
+   "crest": 13.6,
+   "centroide": 857,
+   "grave": -12.7,
+   "tipo": "pesado"
+  },
+  {
+   "t": 283.5,
+   "guitarra_db": -24.8,
+   "domina_db": -8.5,
+   "rel_db": -4.4,
+   "crest": 14.1,
+   "centroide": 1196,
+   "grave": -11.81,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 285.0,
+   "guitarra_db": -24.9,
+   "domina_db": -8.6,
+   "rel_db": -4.5,
+   "crest": 13.1,
+   "centroide": 987,
+   "grave": -10.65,
+   "tipo": "pesado"
+  },
+  {
+   "t": 286.5,
+   "guitarra_db": -24.6,
+   "domina_db": -8.4,
+   "rel_db": -4.2,
+   "crest": 12.8,
+   "centroide": 648,
+   "grave": -9.33,
+   "tipo": "pesado"
+  },
+  {
+   "t": 288.0,
+   "guitarra_db": -24.2,
+   "domina_db": -8.0,
+   "rel_db": -3.8,
+   "crest": 12.3,
+   "centroide": 554,
+   "grave": -10.54,
+   "tipo": "pesado"
+  },
+  {
+   "t": 289.5,
+   "guitarra_db": -24.4,
+   "domina_db": -8.3,
+   "rel_db": -4.0,
+   "crest": 12.6,
+   "centroide": 558,
+   "grave": -10.22,
+   "tipo": "pesado"
+  },
+  {
+   "t": 291.0,
+   "guitarra_db": -25.5,
+   "domina_db": -9.4,
+   "rel_db": -5.1,
+   "crest": 13.5,
+   "centroide": 726,
+   "grave": -9.59,
+   "tipo": "pesado"
+  },
+  {
+   "t": 292.5,
+   "guitarra_db": -25.8,
+   "domina_db": -10.0,
+   "rel_db": -5.4,
+   "crest": 12.8,
+   "centroide": 1020,
+   "grave": -13.89,
+   "tipo": "pesado"
+  },
+  {
+   "t": 294.0,
+   "guitarra_db": -26.3,
+   "domina_db": -10.4,
+   "rel_db": -5.9,
+   "crest": 13.3,
+   "centroide": 1013,
+   "grave": -19.54,
+   "tipo": "pesado"
+  },
+  {
+   "t": 295.5,
+   "guitarra_db": -26.2,
+   "domina_db": -9.8,
+   "rel_db": -5.8,
+   "crest": 13.8,
+   "centroide": 1101,
+   "grave": -23.62,
+   "tipo": "pesado"
+  },
+  {
+   "t": 297.0,
+   "guitarra_db": -23.8,
+   "domina_db": -7.3,
+   "rel_db": -3.4,
+   "crest": 14.0,
+   "centroide": 1178,
+   "grave": -27.44,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 298.5,
+   "guitarra_db": -20.6,
+   "domina_db": -4.0,
+   "rel_db": -0.2,
+   "crest": 12.5,
+   "centroide": 1122,
+   "grave": -30.52,
+   "tipo": "pesado"
+  },
+  {
+   "t": 300.0,
+   "guitarra_db": -19.5,
+   "domina_db": -2.2,
+   "rel_db": 0.9,
+   "crest": 11.4,
+   "centroide": 972,
+   "grave": -26.87,
+   "tipo": "pesado"
+  },
+  {
+   "t": 301.5,
+   "guitarra_db": -19.3,
+   "domina_db": -0.4,
+   "rel_db": 1.1,
+   "crest": 12.6,
+   "centroide": 798,
+   "grave": -23.17,
+   "tipo": "pesado"
+  },
+  {
+   "t": 303.0,
+   "guitarra_db": -19.1,
+   "domina_db": 1.1,
+   "rel_db": 1.3,
+   "crest": 13.0,
+   "centroide": 1143,
+   "grave": -19.46,
+   "tipo": "pesado"
+  },
+  {
+   "t": 304.5,
+   "guitarra_db": -19.5,
+   "domina_db": 1.1,
+   "rel_db": 0.9,
+   "crest": 13.3,
+   "centroide": 1655,
+   "grave": -19.45,
+   "tipo": "solo"
+  },
+  {
+   "t": 306.0,
+   "guitarra_db": -19.9,
+   "domina_db": -0.6,
+   "rel_db": 0.5,
+   "crest": 12.5,
+   "centroide": 1705,
+   "grave": -23.85,
+   "tipo": "solo"
+  },
+  {
+   "t": 307.5,
+   "guitarra_db": -20.2,
+   "domina_db": -1.6,
+   "rel_db": 0.2,
+   "crest": 13.3,
+   "centroide": 1646,
+   "grave": -24.32,
+   "tipo": "solo"
+  },
+  {
+   "t": 309.0,
+   "guitarra_db": -20.4,
+   "domina_db": -1.5,
+   "rel_db": 0.0,
+   "crest": 13.5,
+   "centroide": 1549,
+   "grave": -23.91,
+   "tipo": "solo"
+  },
+  {
+   "t": 310.5,
+   "guitarra_db": -21.0,
+   "domina_db": -3.5,
+   "rel_db": -0.6,
+   "crest": 12.0,
+   "centroide": 1173,
+   "grave": -25.21,
+   "tipo": "pesado"
+  },
+  {
+   "t": 312.0,
+   "guitarra_db": -20.8,
+   "domina_db": -4.3,
+   "rel_db": -0.4,
+   "crest": 11.0,
+   "centroide": 645,
+   "grave": -24.94,
+   "tipo": "pesado"
+  },
+  {
+   "t": 313.5,
+   "guitarra_db": -21.4,
+   "domina_db": -5.0,
+   "rel_db": -1.0,
+   "crest": 12.3,
+   "centroide": 751,
+   "grave": -23.5,
+   "tipo": "pesado"
+  },
+  {
+   "t": 315.0,
+   "guitarra_db": -23.8,
+   "domina_db": -8.0,
+   "rel_db": -3.4,
+   "crest": 14.6,
+   "centroide": 1267,
+   "grave": -22.63,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 316.5,
+   "guitarra_db": -25.0,
+   "domina_db": -9.5,
+   "rel_db": -4.6,
+   "crest": 13.8,
+   "centroide": 1597,
+   "grave": -22.57,
+   "tipo": "solo"
+  },
+  {
+   "t": 318.0,
+   "guitarra_db": -24.1,
+   "domina_db": -8.7,
+   "rel_db": -3.7,
+   "crest": 13.2,
+   "centroide": 1534,
+   "grave": -24.89,
+   "tipo": "solo"
+  },
+  {
+   "t": 319.5,
+   "guitarra_db": -23.3,
+   "domina_db": -7.6,
+   "rel_db": -2.9,
+   "crest": 13.2,
+   "centroide": 1371,
+   "grave": -19.61,
+   "tipo": "pesado"
+  },
+  {
+   "t": 321.0,
+   "guitarra_db": -22.5,
+   "domina_db": -6.9,
+   "rel_db": -2.1,
+   "crest": 12.8,
+   "centroide": 1489,
+   "grave": -20.49,
+   "tipo": "pesado"
+  },
+  {
+   "t": 322.5,
+   "guitarra_db": -21.4,
+   "domina_db": -5.4,
+   "rel_db": -1.0,
+   "crest": 12.4,
+   "centroide": 1521,
+   "grave": -19.74,
+   "tipo": "solo"
+  },
+  {
+   "t": 324.0,
+   "guitarra_db": -20.5,
+   "domina_db": -4.1,
+   "rel_db": -0.1,
+   "crest": 12.0,
+   "centroide": 1234,
+   "grave": -17.8,
+   "tipo": "pesado"
+  },
+  {
+   "t": 325.5,
+   "guitarra_db": -20.4,
+   "domina_db": -4.3,
+   "rel_db": 0.0,
+   "crest": 11.9,
+   "centroide": 1128,
+   "grave": -16.65,
+   "tipo": "pesado"
+  },
+  {
+   "t": 327.0,
+   "guitarra_db": -21.5,
+   "domina_db": -5.5,
+   "rel_db": -1.1,
+   "crest": 12.8,
+   "centroide": 1207,
+   "grave": -17.47,
+   "tipo": "pesado"
+  },
+  {
+   "t": 328.5,
+   "guitarra_db": -22.3,
+   "domina_db": -6.2,
+   "rel_db": -1.9,
+   "crest": 12.8,
+   "centroide": 1144,
+   "grave": -20.91,
+   "tipo": "pesado"
+  },
+  {
+   "t": 330.0,
+   "guitarra_db": -21.5,
+   "domina_db": -4.7,
+   "rel_db": -1.1,
+   "crest": 13.0,
+   "centroide": 1163,
+   "grave": -21.62,
+   "tipo": "pesado"
+  },
+  {
+   "t": 331.5,
+   "guitarra_db": -21.4,
+   "domina_db": -4.9,
+   "rel_db": -1.0,
+   "crest": 12.9,
+   "centroide": 1276,
+   "grave": -25.23,
+   "tipo": "pesado"
+  },
+  {
+   "t": 333.0,
+   "guitarra_db": -21.4,
+   "domina_db": -5.5,
+   "rel_db": -1.0,
+   "crest": 12.2,
+   "centroide": 1278,
+   "grave": -28.02,
+   "tipo": "pesado"
+  },
+  {
+   "t": 334.5,
+   "guitarra_db": -22.1,
+   "domina_db": -6.2,
+   "rel_db": -1.7,
+   "crest": 12.9,
+   "centroide": 1305,
+   "grave": -27.81,
+   "tipo": "pesado"
+  },
+  {
+   "t": 336.0,
+   "guitarra_db": -22.8,
+   "domina_db": -7.0,
+   "rel_db": -2.4,
+   "crest": 13.6,
+   "centroide": 1304,
+   "grave": -27.17,
+   "tipo": "pesado"
+  },
+  {
+   "t": 337.5,
+   "guitarra_db": -22.0,
+   "domina_db": -4.9,
+   "rel_db": -1.6,
+   "crest": 12.6,
+   "centroide": 970,
+   "grave": -21.27,
+   "tipo": "pesado"
+  },
+  {
+   "t": 339.0,
+   "guitarra_db": -19.8,
+   "domina_db": -0.6,
+   "rel_db": 0.6,
+   "crest": 11.9,
+   "centroide": 492,
+   "grave": -23.28,
+   "tipo": "pesado"
+  },
+  {
+   "t": 340.5,
+   "guitarra_db": -19.8,
+   "domina_db": -0.5,
+   "rel_db": 0.6,
+   "crest": 11.9,
+   "centroide": 429,
+   "grave": -30.54,
+   "tipo": "pesado"
+  },
+  {
+   "t": 342.0,
+   "guitarra_db": -22.5,
+   "domina_db": -3.4,
+   "rel_db": -2.1,
+   "crest": 11.9,
+   "centroide": 577,
+   "grave": -34.53,
+   "tipo": "pesado"
+  },
+  {
+   "t": 343.5,
+   "guitarra_db": -21.9,
+   "domina_db": -2.8,
+   "rel_db": -1.5,
+   "crest": 14.3,
+   "centroide": 745,
+   "grave": -27.36,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 345.0,
+   "guitarra_db": -20.9,
+   "domina_db": -3.0,
+   "rel_db": -0.5,
+   "crest": 13.3,
+   "centroide": 965,
+   "grave": -25.91,
+   "tipo": "pesado"
+  },
+  {
+   "t": 346.5,
+   "guitarra_db": -21.9,
+   "domina_db": -4.3,
+   "rel_db": -1.5,
+   "crest": 13.9,
+   "centroide": 946,
+   "grave": -28.33,
+   "tipo": "pesado"
+  },
+  {
+   "t": 348.0,
+   "guitarra_db": -21.0,
+   "domina_db": -3.5,
+   "rel_db": -0.6,
+   "crest": 13.5,
+   "centroide": 1024,
+   "grave": -21.16,
+   "tipo": "pesado"
+  },
+  {
+   "t": 349.5,
+   "guitarra_db": -21.4,
+   "domina_db": -5.2,
+   "rel_db": -1.0,
+   "crest": 13.9,
+   "centroide": 1063,
+   "grave": -18.38,
+   "tipo": "pesado"
+  },
+  {
+   "t": 351.0,
+   "guitarra_db": -24.9,
+   "domina_db": -9.2,
+   "rel_db": -4.5,
+   "crest": 12.7,
+   "centroide": 994,
+   "grave": -17.43,
+   "tipo": "pesado"
+  },
+  {
+   "t": 352.5,
+   "guitarra_db": -25.4,
+   "domina_db": -9.0,
+   "rel_db": -5.0,
+   "crest": 15.0,
+   "centroide": 1119,
+   "grave": -19.58,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 354.0,
+   "guitarra_db": -24.4,
+   "domina_db": -7.7,
+   "rel_db": -4.0,
+   "crest": 14.0,
+   "centroide": 1070,
+   "grave": -20.22,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 355.5,
+   "guitarra_db": -22.8,
+   "domina_db": -5.9,
+   "rel_db": -2.4,
+   "crest": 11.3,
+   "centroide": 667,
+   "grave": -20.04,
+   "tipo": "pesado"
+  },
+  {
+   "t": 357.0,
+   "guitarra_db": -22.5,
+   "domina_db": -5.8,
+   "rel_db": -2.1,
+   "crest": 11.0,
+   "centroide": 551,
+   "grave": -21.39,
+   "tipo": "pesado"
+  },
+  {
+   "t": 358.5,
+   "guitarra_db": -23.8,
+   "domina_db": -7.4,
+   "rel_db": -3.4,
+   "crest": 12.3,
+   "centroide": 844,
+   "grave": -23.07,
+   "tipo": "pesado"
+  },
+  {
+   "t": 360.0,
+   "guitarra_db": -23.8,
+   "domina_db": -7.1,
+   "rel_db": -3.4,
+   "crest": 12.9,
+   "centroide": 1263,
+   "grave": -25.5,
+   "tipo": "pesado"
+  },
+  {
+   "t": 361.5,
+   "guitarra_db": -23.2,
+   "domina_db": -6.7,
+   "rel_db": -2.8,
+   "crest": 12.3,
+   "centroide": 1431,
+   "grave": -30.23,
+   "tipo": "pesado"
+  },
+  {
+   "t": 363.0,
+   "guitarra_db": -22.7,
+   "domina_db": -6.0,
+   "rel_db": -2.3,
+   "crest": 11.6,
+   "centroide": 1406,
+   "grave": -27.81,
+   "tipo": "pesado"
+  },
+  {
+   "t": 364.5,
+   "guitarra_db": -22.2,
+   "domina_db": -5.6,
+   "rel_db": -1.8,
+   "crest": 12.1,
+   "centroide": 1114,
+   "grave": -29.01,
+   "tipo": "pesado"
+  },
+  {
+   "t": 366.0,
+   "guitarra_db": -21.2,
+   "domina_db": -4.7,
+   "rel_db": -0.8,
+   "crest": 13.1,
+   "centroide": 1305,
+   "grave": -31.11,
+   "tipo": "pesado"
+  },
+  {
+   "t": 367.5,
+   "guitarra_db": -20.6,
+   "domina_db": -3.4,
+   "rel_db": -0.2,
+   "crest": 12.6,
+   "centroide": 1621,
+   "grave": -28.93,
+   "tipo": "solo"
+  },
+  {
+   "t": 369.0,
+   "guitarra_db": -20.3,
+   "domina_db": -2.5,
+   "rel_db": 0.1,
+   "crest": 12.5,
+   "centroide": 1327,
+   "grave": -25.31,
+   "tipo": "pesado"
+  },
+  {
+   "t": 370.5,
+   "guitarra_db": -19.8,
+   "domina_db": -1.2,
+   "rel_db": 0.6,
+   "crest": 12.5,
+   "centroide": 1652,
+   "grave": -25.95,
+   "tipo": "solo"
+  },
+  {
+   "t": 372.0,
+   "guitarra_db": -20.4,
+   "domina_db": -2.3,
+   "rel_db": 0.0,
+   "crest": 13.1,
+   "centroide": 2066,
+   "grave": -27.94,
+   "tipo": "solo"
+  },
+  {
+   "t": 373.5,
+   "guitarra_db": -21.1,
+   "domina_db": -4.1,
+   "rel_db": -0.7,
+   "crest": 12.8,
+   "centroide": 1628,
+   "grave": -22.21,
+   "tipo": "solo"
+  },
+  {
+   "t": 375.0,
+   "guitarra_db": -21.0,
+   "domina_db": -4.1,
+   "rel_db": -0.6,
+   "crest": 12.5,
+   "centroide": 1382,
+   "grave": -18.15,
+   "tipo": "pesado"
+  },
+  {
+   "t": 376.5,
+   "guitarra_db": -21.1,
+   "domina_db": -4.3,
+   "rel_db": -0.7,
+   "crest": 12.6,
+   "centroide": 1569,
+   "grave": -18.99,
+   "tipo": "solo"
+  },
+  {
+   "t": 378.0,
+   "guitarra_db": -21.5,
+   "domina_db": -4.4,
+   "rel_db": -1.1,
+   "crest": 12.5,
+   "centroide": 1519,
+   "grave": -22.78,
+   "tipo": "solo"
+  },
+  {
+   "t": 379.5,
+   "guitarra_db": -22.1,
+   "domina_db": -4.3,
+   "rel_db": -1.7,
+   "crest": 12.6,
+   "centroide": 1294,
+   "grave": -17.85,
+   "tipo": "pesado"
+  },
+  {
+   "t": 381.0,
+   "guitarra_db": -22.5,
+   "domina_db": -4.3,
+   "rel_db": -2.1,
+   "crest": 12.3,
+   "centroide": 1053,
+   "grave": -17.92,
+   "tipo": "pesado"
+  },
+  {
+   "t": 382.5,
+   "guitarra_db": -22.5,
+   "domina_db": -4.5,
+   "rel_db": -2.1,
+   "crest": 12.0,
+   "centroide": 1286,
+   "grave": -25.7,
+   "tipo": "pesado"
+  },
+  {
+   "t": 384.0,
+   "guitarra_db": -22.1,
+   "domina_db": -4.8,
+   "rel_db": -1.7,
+   "crest": 11.1,
+   "centroide": 1154,
+   "grave": -27.58,
+   "tipo": "pesado"
+  },
+  {
+   "t": 385.5,
+   "guitarra_db": -22.1,
+   "domina_db": -5.0,
+   "rel_db": -1.7,
+   "crest": 11.3,
+   "centroide": 1111,
+   "grave": -31.43,
+   "tipo": "pesado"
+  },
+  {
+   "t": 387.0,
+   "guitarra_db": -22.1,
+   "domina_db": -3.9,
+   "rel_db": -1.7,
+   "crest": 11.3,
+   "centroide": 1041,
+   "grave": -39.21,
+   "tipo": "pesado"
+  },
+  {
+   "t": 388.5,
+   "guitarra_db": -22.2,
+   "domina_db": -3.4,
+   "rel_db": -1.8,
+   "crest": 11.9,
+   "centroide": 761,
+   "grave": -37.34,
+   "tipo": "pesado"
+  },
+  {
+   "t": 390.0,
+   "guitarra_db": -25.8,
+   "domina_db": -5.1,
+   "rel_db": -5.4,
+   "crest": 15.5,
+   "centroide": 832,
+   "grave": -35.67,
+   "tipo": "drive/base"
+  },
+  {
+   "t": 391.5,
+   "guitarra_db": -40.9,
+   "domina_db": -15.5,
+   "rel_db": -20.5,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 393.0,
+   "guitarra_db": -46.5,
+   "domina_db": -19.8,
+   "rel_db": -26.1,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 394.5,
+   "guitarra_db": -44.3,
+   "domina_db": -16.2,
+   "rel_db": -23.9,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 396.0,
+   "guitarra_db": -44.4,
+   "domina_db": -16.2,
+   "rel_db": -24.0,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 397.5,
+   "guitarra_db": -42.6,
+   "domina_db": -14.7,
+   "rel_db": -22.2,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 399.0,
+   "guitarra_db": -42.9,
+   "domina_db": -15.8,
+   "rel_db": -22.5,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 400.5,
+   "guitarra_db": -42.1,
+   "domina_db": -16.1,
+   "rel_db": -21.7,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 402.0,
+   "guitarra_db": -40.0,
+   "domina_db": -14.9,
+   "rel_db": -19.6,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 403.5,
+   "guitarra_db": -39.0,
+   "domina_db": -14.0,
+   "rel_db": -18.6,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 405.0,
+   "guitarra_db": -39.0,
+   "domina_db": -13.5,
+   "rel_db": -18.6,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 406.5,
+   "guitarra_db": -40.6,
+   "domina_db": -14.2,
+   "rel_db": -20.2,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 408.0,
+   "guitarra_db": -42.4,
+   "domina_db": -13.8,
+   "rel_db": -22.0,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 409.5,
+   "guitarra_db": -43.8,
+   "domina_db": -14.3,
+   "rel_db": -23.4,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 411.0,
+   "guitarra_db": -44.3,
+   "domina_db": -14.8,
+   "rel_db": -23.9,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 412.5,
+   "guitarra_db": -45.1,
+   "domina_db": -16.1,
+   "rel_db": -24.7,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 414.0,
+   "guitarra_db": -45.6,
+   "domina_db": -16.2,
+   "rel_db": -25.2,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 415.5,
+   "guitarra_db": -46.1,
+   "domina_db": -13.9,
+   "rel_db": -25.7,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 417.0,
+   "guitarra_db": -52.5,
+   "domina_db": -16.8,
+   "rel_db": -32.1,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 418.5,
+   "guitarra_db": -71.4,
+   "domina_db": -30.0,
+   "rel_db": -51.0,
+   "tipo": "quase sem guitarra"
+  },
+  {
+   "t": 420.0,
+   "guitarra_db": -81.3,
+   "domina_db": -22.8,
+   "rel_db": -60.9,
+   "tipo": "quase sem guitarra"
+  }
+ ]
+}

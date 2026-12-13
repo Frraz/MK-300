@@ -5,7 +5,7 @@
     /opt/mk300-audio/venv/bin/python -I referencias/varrer.py comparar        # ranking por alvo
 
 Como funciona (sem você clicar em nada):
-- MIDI pelo ALSA (aseqsend, funciona mesmo com o Brave aberto): CC59 = 90 (USB Audio Resample),
+- MIDI pelo amidi (rawmidi do ALSA; o aseqsend não chega na pedaleira): CC59 = 90 (USB Audio Resample),
   CC61 = Rec Vol da calibração, Program Change para o slot, CC46/CC47 = KNOB1/KNOB2.
   Nas versões da bancada KNOB1 = AMP Gain e KNOB2 = AMP Treble (0 → 100).
 - Toca o seu DI (o mesmo da aba Medir, com o ganho do perfil) pela USB e grava a volta (pw-play/pw-record).
@@ -40,15 +40,17 @@ SEG_TRECHO = 10.0
 
 # ------------------------------------------------------------------ MIDI
 def porta_midi():
-    out = subprocess.run(["aseqsend", "-l"], capture_output=True, text=True).stdout
+    """Porta rawmidi da MK-300 (ex.: hw:1,0,0). O aseqsend (sequenciador ALSA) não chega na pedaleira
+    (testado em 12/12/2026: o modo USB Audio não mudava); o amidi, direto no rawmidi, chega."""
+    out = subprocess.run(["amidi", "-l"], capture_output=True, text=True).stdout
     for linha in out.splitlines():
         if "MK300" in linha:
-            return linha.split()[0]
-    sys.exit("MK-300 não aparece no MIDI (aseqsend -l). A pedaleira está ligada na USB?")
+            return linha.split()[1]
+    sys.exit("MK-300 não aparece no MIDI (amidi -l). A pedaleira está ligada na USB?")
 
 
 def midi(porta, *bytes_):
-    subprocess.run(["aseqsend", "-p", porta, " ".join(f"{b:02X}" for b in bytes_)], check=True)
+    subprocess.run(["amidi", "-p", porta, "-S", " ".join(f"{b:02X}" for b in bytes_)], check=True)
 
 
 def cc(porta, n, v):

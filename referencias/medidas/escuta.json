@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12 00:26",
+ "gerado": "2026-12-12 01:59",
  "alvos": [
   {
    "slot": 17,
@@ -17,29 +17,270 @@
      "resto": "017-rebirth/trecho-solo-resto.wav"
     }
    ],
-   "versoes": [],
-   "atual": null
+   "versoes": [
+    {
+     "slot": 70,
+     "nome": "017B BOG_",
+     "letra": "B",
+     "ajuste": "g65-t50",
+     "distancia": 2.78,
+     "crest": 12.64,
+     "arquivo": "_bancada/070-g65-t50.wav"
+    },
+    {
+     "slot": 71,
+     "nome": "017C MT10",
+     "letra": "C",
+     "ajuste": "g65-t75",
+     "distancia": 3.31,
+     "crest": 11.87,
+     "arquivo": "_bancada/071-g65-t75.wav"
+    },
+    {
+     "slot": 69,
+     "nome": "017A HIGI",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 5.3,
+     "crest": 12.96,
+     "arquivo": "_bancada/069-g65-t25.wav"
+    }
+   ],
+   "atual": {
+    "slot": 17,
+    "arquivo": "_bancada/017.wav",
+    "crest": 15.12,
+    "distancia": 4.5
+   }
   },
   {
    "slot": 21,
    "nome": "IG CLEAN",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 18.1,
+   "referencias": [
+    {
+     "chave": "ig-deus-dos-deuses-eula",
+     "musica": "Eula Cris - Deus dos Deuses (IEADCG 2023)",
+     "versao": "ao vivo",
+     "trecho": "limpo1",
+     "crest": 17.8,
+     "guitarra": "ig-deus-dos-deuses-eula/trecho-limpo1-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-eula/trecho-limpo1-mix.wav",
+     "resto": "ig-deus-dos-deuses-eula/trecho-limpo1-resto.wav"
+    },
+    {
+     "chave": "ig-leao-e-cordeiro",
+     "musica": "Cassiane - O Leão e o Cordeiro (Especial de Natal)",
+     "versao": "ao vivo",
+     "trecho": "limpo1",
+     "crest": 18.3,
+     "guitarra": "ig-leao-e-cordeiro/trecho-limpo1-guitarra.wav",
+     "mix": "ig-leao-e-cordeiro/trecho-limpo1-mix.wav",
+     "resto": "ig-leao-e-cordeiro/trecho-limpo1-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 116,
+     "nome": "021C MT80",
+     "letra": "C",
+     "ajuste": "g90-t50",
+     "distancia": 5.19,
+     "crest": 16.79,
+     "arquivo": "_bancada/116-g90-t50.wav"
+    },
+    {
+     "slot": 115,
+     "nome": "021B VXO_",
+     "letra": "B",
+     "ajuste": "g90-t50",
+     "distancia": 5.91,
+     "crest": 20.29,
+     "arquivo": "_bancada/115-g90-t50.wav"
+    },
+    {
+     "slot": 114,
+     "nome": "021A FD1_",
+     "letra": "A",
+     "ajuste": "g90-t50",
+     "distancia": 8.9,
+     "crest": 18.15,
+     "arquivo": "_bancada/114-g90-t50.wav"
+    }
+   ],
+   "atual": {
+    "slot": 21,
+    "arquivo": "_bancada/021.wav",
+    "crest": 17.17,
+    "distancia": 15.92
+   }
   },
   {
    "slot": 22,
    "nome": "IG CRUNCH",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 15.2,
+   "referencias": [
+    {
+     "chave": "ig-deus-dos-deuses-cover",
+     "musica": "Deus dos Deuses (cover Tiago Guitarra)",
+     "versao": "cover",
+     "trecho": "base1",
+     "crest": 14.8,
+     "guitarra": "ig-deus-dos-deuses-cover/trecho-base1-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-cover/trecho-base1-mix.wav",
+     "resto": "ig-deus-dos-deuses-cover/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-deus-dos-deuses-cover",
+     "musica": "Deus dos Deuses (cover Tiago Guitarra)",
+     "versao": "cover",
+     "trecho": "base2",
+     "crest": 16.5,
+     "guitarra": "ig-deus-dos-deuses-cover/trecho-base2-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-cover/trecho-base2-mix.wav",
+     "resto": "ig-deus-dos-deuses-cover/trecho-base2-resto.wav"
+    },
+    {
+     "chave": "ig-deus-dos-deuses-eula",
+     "musica": "Eula Cris - Deus dos Deuses (IEADCG 2023)",
+     "versao": "ao vivo",
+     "trecho": "base1",
+     "crest": 17.3,
+     "guitarra": "ig-deus-dos-deuses-eula/trecho-base1-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-eula/trecho-base1-mix.wav",
+     "resto": "ig-deus-dos-deuses-eula/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-deus-dos-deuses-eula",
+     "musica": "Eula Cris - Deus dos Deuses (IEADCG 2023)",
+     "versao": "ao vivo",
+     "trecho": "base2",
+     "crest": 14.9,
+     "guitarra": "ig-deus-dos-deuses-eula/trecho-base2-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-eula/trecho-base2-mix.wav",
+     "resto": "ig-deus-dos-deuses-eula/trecho-base2-resto.wav"
+    },
+    {
+     "chave": "ig-igual-nao-ha",
+     "musica": "Eula Cris - Igual Não Há (IEADPE)",
+     "versao": "ao vivo",
+     "trecho": "base1",
+     "crest": 16.0,
+     "guitarra": "ig-igual-nao-ha/trecho-base1-guitarra.wav",
+     "mix": "ig-igual-nao-ha/trecho-base1-mix.wav",
+     "resto": "ig-igual-nao-ha/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-igual-nao-ha",
+     "musica": "Eula Cris - Igual Não Há (IEADPE)",
+     "versao": "ao vivo",
+     "trecho": "base2",
+     "crest": 13.0,
+     "guitarra": "ig-igual-nao-ha/trecho-base2-guitarra.wav",
+     "mix": "ig-igual-nao-ha/trecho-base2-mix.wav",
+     "resto": "ig-igual-nao-ha/trecho-base2-resto.wav"
+    },
+    {
+     "chave": "ig-abra-os-meus-olhos",
+     "musica": "Jozyanne - Abra Os Meus Olhos (DVD Herança)",
+     "versao": "ao vivo",
+     "trecho": "base1",
+     "crest": 16.7,
+     "guitarra": "ig-abra-os-meus-olhos/trecho-base1-guitarra.wav",
+     "mix": "ig-abra-os-meus-olhos/trecho-base1-mix.wav",
+     "resto": "ig-abra-os-meus-olhos/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-redencao",
+     "musica": "Fernanda Brum - Redenção",
+     "versao": "estúdio",
+     "trecho": "base1",
+     "crest": 15.9,
+     "guitarra": "ig-redencao/trecho-base1-guitarra.wav",
+     "mix": "ig-redencao/trecho-base1-mix.wav",
+     "resto": "ig-redencao/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-rei-e-santo",
+     "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+     "versao": "ao vivo",
+     "trecho": "base1",
+     "crest": 13.9,
+     "guitarra": "ig-rei-e-santo/trecho-base1-guitarra.wav",
+     "mix": "ig-rei-e-santo/trecho-base1-mix.wav",
+     "resto": "ig-rei-e-santo/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-rei-e-santo",
+     "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+     "versao": "ao vivo",
+     "trecho": "base2",
+     "crest": 14.3,
+     "guitarra": "ig-rei-e-santo/trecho-base2-guitarra.wav",
+     "mix": "ig-rei-e-santo/trecho-base2-mix.wav",
+     "resto": "ig-rei-e-santo/trecho-base2-resto.wav"
+    },
+    {
+     "chave": "ig-leao-e-cordeiro",
+     "musica": "Cassiane - O Leão e o Cordeiro (Especial de Natal)",
+     "versao": "ao vivo",
+     "trecho": "base1",
+     "crest": 13.9,
+     "guitarra": "ig-leao-e-cordeiro/trecho-base1-guitarra.wav",
+     "mix": "ig-leao-e-cordeiro/trecho-base1-mix.wav",
+     "resto": "ig-leao-e-cordeiro/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-leao-e-cordeiro",
+     "musica": "Cassiane - O Leão e o Cordeiro (Especial de Natal)",
+     "versao": "ao vivo",
+     "trecho": "base2",
+     "crest": 14.7,
+     "guitarra": "ig-leao-e-cordeiro/trecho-base2-guitarra.wav",
+     "mix": "ig-leao-e-cordeiro/trecho-base2-mix.wav",
+     "resto": "ig-leao-e-cordeiro/trecho-base2-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 117,
+     "nome": "022A VXO_",
+     "letra": "A",
+     "ajuste": "g90-t50",
+     "distancia": 4.14,
+     "crest": 13.35,
+     "arquivo": "_bancada/117-g90-t50.wav"
+    },
+    {
+     "slot": 119,
+     "nome": "022C XC_O",
+     "letra": "C",
+     "ajuste": "g35-t50",
+     "distancia": 4.58,
+     "crest": 14.87,
+     "arquivo": "_bancada/119-g35-t50.wav"
+    },
+    {
+     "slot": 118,
+     "nome": "022B JVMc",
+     "letra": "B",
+     "ajuste": "g65-t25",
+     "distancia": 8.56,
+     "crest": 16.67,
+     "arquivo": "_bancada/118-g65-t25.wav"
+    }
+   ],
+   "atual": {
+    "slot": 22,
+    "arquivo": "_bancada/022.wav",
+    "crest": 18.9,
+    "distancia": 7.23
+   }
   },
   {
    "slot": 23,
    "nome": "IG LEAD",
-   "alvoCrest": 12.6,
+   "alvoCrest": 12.4,
    "referencias": [
     {
      "chave": "042-coracao-valente",
@@ -50,18 +291,145 @@
      "guitarra": "042-coracao-valente/trecho-solo-guitarra.wav",
      "mix": "042-coracao-valente/trecho-solo-mix.wav",
      "resto": "042-coracao-valente/trecho-solo-resto.wav"
+    },
+    {
+     "chave": "ig-redencao",
+     "musica": "Fernanda Brum - Redenção",
+     "versao": "estúdio",
+     "trecho": "solo1",
+     "crest": 11.9,
+     "guitarra": "ig-redencao/trecho-solo1-guitarra.wav",
+     "mix": "ig-redencao/trecho-solo1-mix.wav",
+     "resto": "ig-redencao/trecho-solo1-resto.wav"
+    },
+    {
+     "chave": "ig-redencao",
+     "musica": "Fernanda Brum - Redenção",
+     "versao": "estúdio",
+     "trecho": "solo2",
+     "crest": 11.2,
+     "guitarra": "ig-redencao/trecho-solo2-guitarra.wav",
+     "mix": "ig-redencao/trecho-solo2-mix.wav",
+     "resto": "ig-redencao/trecho-solo2-resto.wav"
+    },
+    {
+     "chave": "ig-rei-e-santo",
+     "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+     "versao": "ao vivo",
+     "trecho": "solo1",
+     "crest": 13.4,
+     "guitarra": "ig-rei-e-santo/trecho-solo1-guitarra.wav",
+     "mix": "ig-rei-e-santo/trecho-solo1-mix.wav",
+     "resto": "ig-rei-e-santo/trecho-solo1-resto.wav"
+    },
+    {
+     "chave": "ig-rei-e-santo",
+     "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+     "versao": "ao vivo",
+     "trecho": "solo2",
+     "crest": 12.9,
+     "guitarra": "ig-rei-e-santo/trecho-solo2-guitarra.wav",
+     "mix": "ig-rei-e-santo/trecho-solo2-mix.wav",
+     "resto": "ig-rei-e-santo/trecho-solo2-resto.wav"
     }
    ],
-   "versoes": [],
-   "atual": null
+   "versoes": [
+    {
+     "slot": 121,
+     "nome": "023B BOG_",
+     "letra": "B",
+     "ajuste": "g35-t50",
+     "distancia": 5.57,
+     "crest": 13.4,
+     "arquivo": "_bancada/121-g35-t50.wav"
+    },
+    {
+     "slot": 122,
+     "nome": "023C HIGI",
+     "letra": "C",
+     "ajuste": "g35-t50",
+     "distancia": 7.49,
+     "crest": 13.9,
+     "arquivo": "_bancada/122-g35-t50.wav"
+    },
+    {
+     "slot": 120,
+     "nome": "023A JAZZ",
+     "letra": "A",
+     "ajuste": "g90-t50",
+     "distancia": 8.41,
+     "crest": 15.53,
+     "arquivo": "_bancada/120-g90-t50.wav"
+    }
+   ],
+   "atual": {
+    "slot": 23,
+    "arquivo": "_bancada/023.wav",
+    "crest": 19.38,
+    "distancia": 15.38
+   }
   },
   {
    "slot": 24,
    "nome": "IG PAD",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 18.1,
+   "referencias": [
+    {
+     "chave": "ig-deus-dos-deuses-eula",
+     "musica": "Eula Cris - Deus dos Deuses (IEADCG 2023)",
+     "versao": "ao vivo",
+     "trecho": "limpo1",
+     "crest": 17.8,
+     "guitarra": "ig-deus-dos-deuses-eula/trecho-limpo1-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-eula/trecho-limpo1-mix.wav",
+     "resto": "ig-deus-dos-deuses-eula/trecho-limpo1-resto.wav"
+    },
+    {
+     "chave": "ig-leao-e-cordeiro",
+     "musica": "Cassiane - O Leão e o Cordeiro (Especial de Natal)",
+     "versao": "ao vivo",
+     "trecho": "limpo1",
+     "crest": 18.3,
+     "guitarra": "ig-leao-e-cordeiro/trecho-limpo1-guitarra.wav",
+     "mix": "ig-leao-e-cordeiro/trecho-limpo1-mix.wav",
+     "resto": "ig-leao-e-cordeiro/trecho-limpo1-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 125,
+     "nome": "024C JOHN",
+     "letra": "C",
+     "ajuste": "g65-t50",
+     "distancia": 6.5,
+     "crest": 17.85,
+     "arquivo": "_bancada/125-g65-t50.wav"
+    },
+    {
+     "slot": 124,
+     "nome": "024B XC_C",
+     "letra": "B",
+     "ajuste": "g65-t75",
+     "distancia": 7.76,
+     "crest": 15.25,
+     "arquivo": "_bancada/124-g65-t75.wav"
+    },
+    {
+     "slot": 123,
+     "nome": "024A FD_C",
+     "letra": "A",
+     "ajuste": "g65-t75",
+     "distancia": 12.96,
+     "crest": 17.53,
+     "arquivo": "_bancada/123-g65-t75.wav"
+    }
+   ],
+   "atual": {
+    "slot": 24,
+    "arquivo": "_bancada/024.wav",
+    "crest": 14.81,
+    "distancia": 15.0
+   }
   },
   {
    "slot": 25,
@@ -79,93 +447,936 @@
      "resto": "025-before-i-forget/trecho-solo-resto.wav"
     }
    ],
-   "versoes": [],
-   "atual": null
+   "versoes": [
+    {
+     "slot": 73,
+     "nome": "025B EHV5",
+     "letra": "B",
+     "ajuste": "g90-t50",
+     "distancia": 5.21,
+     "crest": 13.75,
+     "arquivo": "_bancada/073-g90-t50.wav"
+    },
+    {
+     "slot": 74,
+     "nome": "025C HIGI",
+     "letra": "C",
+     "ajuste": "g90-t50",
+     "distancia": 5.39,
+     "crest": 13.21,
+     "arquivo": "_bancada/074-g90-t50.wav"
+    },
+    {
+     "slot": 72,
+     "nome": "025A MES_",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 5.75,
+     "crest": 15.45,
+     "arquivo": "_bancada/072-g65-t25.wav"
+    }
+   ],
+   "atual": {
+    "slot": 25,
+    "arquivo": "_bancada/025.wav",
+    "crest": 13.65,
+    "distancia": 7.65
+   }
   },
   {
    "slot": 26,
    "nome": "SYMPHONY",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 12.6,
+   "referencias": [
+    {
+     "chave": "026-symphony",
+     "musica": "Megadeth - Symphony Of Destruction",
+     "versao": "estúdio",
+     "trecho": "auto1",
+     "crest": 11.6,
+     "guitarra": "026-symphony/trecho-auto1-guitarra.wav",
+     "mix": "026-symphony/trecho-auto1-mix.wav",
+     "resto": "026-symphony/trecho-auto1-resto.wav"
+    },
+    {
+     "chave": "026-symphony",
+     "musica": "Megadeth - Symphony Of Destruction",
+     "versao": "estúdio",
+     "trecho": "auto2",
+     "crest": 12.7,
+     "guitarra": "026-symphony/trecho-auto2-guitarra.wav",
+     "mix": "026-symphony/trecho-auto2-mix.wav",
+     "resto": "026-symphony/trecho-auto2-resto.wav"
+    },
+    {
+     "chave": "026-symphony",
+     "musica": "Megadeth - Symphony Of Destruction",
+     "versao": "estúdio",
+     "trecho": "auto3",
+     "crest": 13.6,
+     "guitarra": "026-symphony/trecho-auto3-guitarra.wav",
+     "mix": "026-symphony/trecho-auto3-mix.wav",
+     "resto": "026-symphony/trecho-auto3-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 75,
+     "nome": "026A J800",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 4.23,
+     "crest": 13.46,
+     "arquivo": "_bancada/075-g65-t25.wav"
+    },
+    {
+     "slot": 76,
+     "nome": "026B MAR_",
+     "letra": "B",
+     "ajuste": "g65-t75",
+     "distancia": 4.49,
+     "crest": 13.24,
+     "arquivo": "_bancada/076-g65-t75.wav"
+    },
+    {
+     "slot": 77,
+     "nome": "026C J900",
+     "letra": "C",
+     "ajuste": "g65-t50",
+     "distancia": 4.5,
+     "crest": 13.01,
+     "arquivo": "_bancada/077-g65-t50.wav"
+    }
+   ],
+   "atual": {
+    "slot": 26,
+    "arquivo": "_bancada/026.wav",
+    "crest": 16.09,
+    "distancia": 5.53
+   }
   },
   {
    "slot": 27,
    "nome": "DECODE BS",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 12.2,
+   "referencias": [
+    {
+     "chave": "027-decode",
+     "musica": "Paramore - Decode",
+     "versao": "estúdio",
+     "trecho": "auto1",
+     "crest": 11.9,
+     "guitarra": "027-decode/trecho-auto1-guitarra.wav",
+     "mix": "027-decode/trecho-auto1-mix.wav",
+     "resto": "027-decode/trecho-auto1-resto.wav"
+    },
+    {
+     "chave": "027-decode",
+     "musica": "Paramore - Decode",
+     "versao": "estúdio",
+     "trecho": "auto2",
+     "crest": 11.7,
+     "guitarra": "027-decode/trecho-auto2-guitarra.wav",
+     "mix": "027-decode/trecho-auto2-mix.wav",
+     "resto": "027-decode/trecho-auto2-resto.wav"
+    },
+    {
+     "chave": "027-decode",
+     "musica": "Paramore - Decode",
+     "versao": "estúdio",
+     "trecho": "auto3",
+     "crest": 12.9,
+     "guitarra": "027-decode/trecho-auto3-guitarra.wav",
+     "mix": "027-decode/trecho-auto3-mix.wav",
+     "resto": "027-decode/trecho-auto3-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 80,
+     "nome": "027C MES_",
+     "letra": "C",
+     "ajuste": "g90-t50",
+     "distancia": 5.59,
+     "crest": 9.94,
+     "arquivo": "_bancada/080-g90-t50.wav"
+    },
+    {
+     "slot": 79,
+     "nome": "027B UK_D",
+     "letra": "B",
+     "ajuste": "g65-t25",
+     "distancia": 6.57,
+     "crest": 14.36,
+     "arquivo": "_bancada/079-g65-t25.wav"
+    },
+    {
+     "slot": 78,
+     "nome": "027A MES_",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 7.83,
+     "crest": 14.02,
+     "arquivo": "_bancada/078-g65-t25.wav"
+    }
+   ],
+   "atual": {
+    "slot": 27,
+    "arquivo": "_bancada/027.wav",
+    "crest": 15.28,
+    "distancia": 9.44
+   }
   },
   {
    "slot": 28,
    "nome": "DECODE LD",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 12.2,
+   "referencias": [
+    {
+     "chave": "027-decode",
+     "musica": "Paramore - Decode",
+     "versao": "estúdio",
+     "trecho": "auto1",
+     "crest": 11.9,
+     "guitarra": "027-decode/trecho-auto1-guitarra.wav",
+     "mix": "027-decode/trecho-auto1-mix.wav",
+     "resto": "027-decode/trecho-auto1-resto.wav"
+    },
+    {
+     "chave": "027-decode",
+     "musica": "Paramore - Decode",
+     "versao": "estúdio",
+     "trecho": "auto2",
+     "crest": 11.7,
+     "guitarra": "027-decode/trecho-auto2-guitarra.wav",
+     "mix": "027-decode/trecho-auto2-mix.wav",
+     "resto": "027-decode/trecho-auto2-resto.wav"
+    },
+    {
+     "chave": "027-decode",
+     "musica": "Paramore - Decode",
+     "versao": "estúdio",
+     "trecho": "auto3",
+     "crest": 12.9,
+     "guitarra": "027-decode/trecho-auto3-guitarra.wav",
+     "mix": "027-decode/trecho-auto3-mix.wav",
+     "resto": "027-decode/trecho-auto3-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 83,
+     "nome": "028C BOG_",
+     "letra": "C",
+     "ajuste": "g65-t25",
+     "distancia": 5.83,
+     "crest": 12.57,
+     "arquivo": "_bancada/083-g65-t25.wav"
+    },
+    {
+     "slot": 81,
+     "nome": "028A MES_",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 6.01,
+     "crest": 15.69,
+     "arquivo": "_bancada/081-g65-t25.wav"
+    },
+    {
+     "slot": 82,
+     "nome": "028B UK_D",
+     "letra": "B",
+     "ajuste": "g65-t25",
+     "distancia": 7.6,
+     "crest": 15.82,
+     "arquivo": "_bancada/082-g65-t25.wav"
+    }
+   ],
+   "atual": {
+    "slot": 28,
+    "arquivo": "_bancada/028.wav",
+    "crest": 14.8,
+    "distancia": 8.39
+   }
   },
   {
    "slot": 29,
    "nome": "DEBIL RIFF",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 12.5,
+   "referencias": [
+    {
+     "chave": "029-debil-metal",
+     "musica": "Mamonas Assassinas - Débil Metal",
+     "versao": "estúdio",
+     "trecho": "auto1",
+     "crest": 11.6,
+     "guitarra": "029-debil-metal/trecho-auto1-guitarra.wav",
+     "mix": "029-debil-metal/trecho-auto1-mix.wav",
+     "resto": "029-debil-metal/trecho-auto1-resto.wav"
+    },
+    {
+     "chave": "029-debil-metal",
+     "musica": "Mamonas Assassinas - Débil Metal",
+     "versao": "estúdio",
+     "trecho": "auto2",
+     "crest": 13.6,
+     "guitarra": "029-debil-metal/trecho-auto2-guitarra.wav",
+     "mix": "029-debil-metal/trecho-auto2-mix.wav",
+     "resto": "029-debil-metal/trecho-auto2-resto.wav"
+    },
+    {
+     "chave": "029-debil-metal",
+     "musica": "Mamonas Assassinas - Débil Metal",
+     "versao": "estúdio",
+     "trecho": "auto3",
+     "crest": 12.2,
+     "guitarra": "029-debil-metal/trecho-auto3-guitarra.wav",
+     "mix": "029-debil-metal/trecho-auto3-mix.wav",
+     "resto": "029-debil-metal/trecho-auto3-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 86,
+     "nome": "029C MES_",
+     "letra": "C",
+     "ajuste": "g65-t25",
+     "distancia": 5.24,
+     "crest": 13.47,
+     "arquivo": "_bancada/086-g65-t25.wav"
+    },
+    {
+     "slot": 85,
+     "nome": "029B J900",
+     "letra": "B",
+     "ajuste": "g65-t25",
+     "distancia": 5.6,
+     "crest": 12.49,
+     "arquivo": "_bancada/085-g65-t25.wav"
+    },
+    {
+     "slot": 84,
+     "nome": "029A J900",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 6.94,
+     "crest": 11.72,
+     "arquivo": "_bancada/084-g65-t25.wav"
+    }
+   ],
+   "atual": {
+    "slot": 29,
+    "arquivo": "_bancada/029.wav",
+    "crest": 12.04,
+    "distancia": 7.7
+   }
   },
   {
    "slot": 30,
    "nome": "SNUFF",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 17.3,
+   "referencias": [
+    {
+     "chave": "030-snuff",
+     "musica": "Slipknot - Snuff (Resurrection Fest 2023)",
+     "versao": "ao vivo",
+     "trecho": "auto1",
+     "crest": 17.5,
+     "guitarra": "030-snuff/trecho-auto1-guitarra.wav",
+     "mix": "030-snuff/trecho-auto1-mix.wav",
+     "resto": "030-snuff/trecho-auto1-resto.wav"
+    },
+    {
+     "chave": "030-snuff",
+     "musica": "Slipknot - Snuff (Resurrection Fest 2023)",
+     "versao": "ao vivo",
+     "trecho": "auto2",
+     "crest": 16.3,
+     "guitarra": "030-snuff/trecho-auto2-guitarra.wav",
+     "mix": "030-snuff/trecho-auto2-mix.wav",
+     "resto": "030-snuff/trecho-auto2-resto.wav"
+    },
+    {
+     "chave": "030-snuff",
+     "musica": "Slipknot - Snuff (Resurrection Fest 2023)",
+     "versao": "ao vivo",
+     "trecho": "auto3",
+     "crest": 18.2,
+     "guitarra": "030-snuff/trecho-auto3-guitarra.wav",
+     "mix": "030-snuff/trecho-auto3-mix.wav",
+     "resto": "030-snuff/trecho-auto3-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 87,
+     "nome": "030A OR_C",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 7.73,
+     "crest": 10.21,
+     "arquivo": "_bancada/087-g65-t25.wav"
+    },
+    {
+     "slot": 88,
+     "nome": "030B HIGI",
+     "letra": "B",
+     "ajuste": "g65-t25",
+     "distancia": 7.93,
+     "crest": 11.48,
+     "arquivo": "_bancada/088-g65-t25.wav"
+    },
+    {
+     "slot": 89,
+     "nome": "030C MES_",
+     "letra": "C",
+     "ajuste": "g35-t50",
+     "distancia": 9.62,
+     "crest": 15.09,
+     "arquivo": "_bancada/089-g35-t50.wav"
+    }
+   ],
+   "atual": {
+    "slot": 30,
+    "arquivo": "_bancada/030.wav",
+    "crest": 11.64,
+    "distancia": 7.18
+   }
   },
   {
    "slot": 31,
    "nome": "SIMPLE MAN",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 12.4,
+   "referencias": [
+    {
+     "chave": "031-simple-man",
+     "musica": "Lynyrd Skynyrd - Simple Man (Florida Theatre 2015)",
+     "versao": "ao vivo",
+     "trecho": "auto1",
+     "crest": 13.4,
+     "guitarra": "031-simple-man/trecho-auto1-guitarra.wav",
+     "mix": "031-simple-man/trecho-auto1-mix.wav",
+     "resto": "031-simple-man/trecho-auto1-resto.wav"
+    },
+    {
+     "chave": "031-simple-man",
+     "musica": "Lynyrd Skynyrd - Simple Man (Florida Theatre 2015)",
+     "versao": "ao vivo",
+     "trecho": "auto2",
+     "crest": 12.3,
+     "guitarra": "031-simple-man/trecho-auto2-guitarra.wav",
+     "mix": "031-simple-man/trecho-auto2-mix.wav",
+     "resto": "031-simple-man/trecho-auto2-resto.wav"
+    },
+    {
+     "chave": "031-simple-man",
+     "musica": "Lynyrd Skynyrd - Simple Man (Florida Theatre 2015)",
+     "versao": "ao vivo",
+     "trecho": "auto3",
+     "crest": 11.6,
+     "guitarra": "031-simple-man/trecho-auto3-guitarra.wav",
+     "mix": "031-simple-man/trecho-auto3-mix.wav",
+     "resto": "031-simple-man/trecho-auto3-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 91,
+     "nome": "031B J900",
+     "letra": "B",
+     "ajuste": "g90-t50",
+     "distancia": 4.75,
+     "crest": 15.37,
+     "arquivo": "_bancada/091-g90-t50.wav"
+    },
+    {
+     "slot": 90,
+     "nome": "031A J800",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 5.71,
+     "crest": 15.4,
+     "arquivo": "_bancada/090-g65-t25.wav"
+    },
+    {
+     "slot": 92,
+     "nome": "031C JVMc",
+     "letra": "C",
+     "ajuste": "g65-t25",
+     "distancia": 8.92,
+     "crest": 17.03,
+     "arquivo": "_bancada/092-g65-t25.wav"
+    }
+   ],
+   "atual": {
+    "slot": 31,
+    "arquivo": "_bancada/031.wav",
+    "crest": 18.33,
+    "distancia": 8.12
+   }
   },
   {
    "slot": 32,
    "nome": "ONE STEP",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 14.0,
+   "referencias": [
+    {
+     "chave": "032-one-step-closer",
+     "musica": "Linkin Park - One Step Closer",
+     "versao": "estúdio",
+     "trecho": "auto1",
+     "crest": 13.2,
+     "guitarra": "032-one-step-closer/trecho-auto1-guitarra.wav",
+     "mix": "032-one-step-closer/trecho-auto1-mix.wav",
+     "resto": "032-one-step-closer/trecho-auto1-resto.wav"
+    },
+    {
+     "chave": "032-one-step-closer",
+     "musica": "Linkin Park - One Step Closer",
+     "versao": "estúdio",
+     "trecho": "auto2",
+     "crest": 15.5,
+     "guitarra": "032-one-step-closer/trecho-auto2-guitarra.wav",
+     "mix": "032-one-step-closer/trecho-auto2-mix.wav",
+     "resto": "032-one-step-closer/trecho-auto2-resto.wav"
+    },
+    {
+     "chave": "032-one-step-closer",
+     "musica": "Linkin Park - One Step Closer",
+     "versao": "estúdio",
+     "trecho": "auto3",
+     "crest": 13.2,
+     "guitarra": "032-one-step-closer/trecho-auto3-guitarra.wav",
+     "mix": "032-one-step-closer/trecho-auto3-mix.wav",
+     "resto": "032-one-step-closer/trecho-auto3-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 95,
+     "nome": "032C MES_",
+     "letra": "C",
+     "ajuste": "g65-t25",
+     "distancia": 2.44,
+     "crest": 13.04,
+     "arquivo": "_bancada/095-g65-t25.wav"
+    },
+    {
+     "slot": 94,
+     "nome": "032B MES_",
+     "letra": "B",
+     "ajuste": "g65-t25",
+     "distancia": 3.56,
+     "crest": 12.91,
+     "arquivo": "_bancada/094-g65-t25.wav"
+    },
+    {
+     "slot": 93,
+     "nome": "032A MES_",
+     "letra": "A",
+     "ajuste": "g90-t50",
+     "distancia": 5.29,
+     "crest": 11.95,
+     "arquivo": "_bancada/093-g90-t50.wav"
+    }
+   ],
+   "atual": {
+    "slot": 32,
+    "arquivo": "_bancada/032.wav",
+    "crest": 12.39,
+    "distancia": 3.73
+   }
   },
   {
    "slot": 37,
    "nome": "AD CLEAN",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 18.1,
+   "referencias": [
+    {
+     "chave": "ig-deus-dos-deuses-eula",
+     "musica": "Eula Cris - Deus dos Deuses (IEADCG 2023)",
+     "versao": "ao vivo",
+     "trecho": "limpo1",
+     "crest": 17.8,
+     "guitarra": "ig-deus-dos-deuses-eula/trecho-limpo1-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-eula/trecho-limpo1-mix.wav",
+     "resto": "ig-deus-dos-deuses-eula/trecho-limpo1-resto.wav"
+    },
+    {
+     "chave": "ig-leao-e-cordeiro",
+     "musica": "Cassiane - O Leão e o Cordeiro (Especial de Natal)",
+     "versao": "ao vivo",
+     "trecho": "limpo1",
+     "crest": 18.3,
+     "guitarra": "ig-leao-e-cordeiro/trecho-limpo1-guitarra.wav",
+     "mix": "ig-leao-e-cordeiro/trecho-limpo1-mix.wav",
+     "resto": "ig-leao-e-cordeiro/trecho-limpo1-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 102,
+     "nome": "037A JOHN",
+     "letra": "A",
+     "ajuste": "g65-t50",
+     "distancia": 6.26,
+     "crest": 18.64,
+     "arquivo": "_bancada/102-g65-t50.wav"
+    },
+    {
+     "slot": 104,
+     "nome": "037C XC_C",
+     "letra": "C",
+     "ajuste": "g65-t75",
+     "distancia": 6.96,
+     "crest": 16.09,
+     "arquivo": "_bancada/104-g65-t75.wav"
+    },
+    {
+     "slot": 103,
+     "nome": "037B OR_C",
+     "letra": "B",
+     "ajuste": "g90-t50",
+     "distancia": 7.13,
+     "crest": 19.71,
+     "arquivo": "_bancada/103-g90-t50.wav"
+    }
+   ],
+   "atual": {
+    "slot": 37,
+    "arquivo": "_bancada/037.wav",
+    "crest": 18.45,
+    "distancia": 12.11
+   }
   },
   {
    "slot": 38,
    "nome": "AD BASE",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 15.2,
+   "referencias": [
+    {
+     "chave": "ig-deus-dos-deuses-cover",
+     "musica": "Deus dos Deuses (cover Tiago Guitarra)",
+     "versao": "cover",
+     "trecho": "base1",
+     "crest": 14.8,
+     "guitarra": "ig-deus-dos-deuses-cover/trecho-base1-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-cover/trecho-base1-mix.wav",
+     "resto": "ig-deus-dos-deuses-cover/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-deus-dos-deuses-cover",
+     "musica": "Deus dos Deuses (cover Tiago Guitarra)",
+     "versao": "cover",
+     "trecho": "base2",
+     "crest": 16.5,
+     "guitarra": "ig-deus-dos-deuses-cover/trecho-base2-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-cover/trecho-base2-mix.wav",
+     "resto": "ig-deus-dos-deuses-cover/trecho-base2-resto.wav"
+    },
+    {
+     "chave": "ig-deus-dos-deuses-eula",
+     "musica": "Eula Cris - Deus dos Deuses (IEADCG 2023)",
+     "versao": "ao vivo",
+     "trecho": "base1",
+     "crest": 17.3,
+     "guitarra": "ig-deus-dos-deuses-eula/trecho-base1-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-eula/trecho-base1-mix.wav",
+     "resto": "ig-deus-dos-deuses-eula/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-deus-dos-deuses-eula",
+     "musica": "Eula Cris - Deus dos Deuses (IEADCG 2023)",
+     "versao": "ao vivo",
+     "trecho": "base2",
+     "crest": 14.9,
+     "guitarra": "ig-deus-dos-deuses-eula/trecho-base2-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-eula/trecho-base2-mix.wav",
+     "resto": "ig-deus-dos-deuses-eula/trecho-base2-resto.wav"
+    },
+    {
+     "chave": "ig-igual-nao-ha",
+     "musica": "Eula Cris - Igual Não Há (IEADPE)",
+     "versao": "ao vivo",
+     "trecho": "base1",
+     "crest": 16.0,
+     "guitarra": "ig-igual-nao-ha/trecho-base1-guitarra.wav",
+     "mix": "ig-igual-nao-ha/trecho-base1-mix.wav",
+     "resto": "ig-igual-nao-ha/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-igual-nao-ha",
+     "musica": "Eula Cris - Igual Não Há (IEADPE)",
+     "versao": "ao vivo",
+     "trecho": "base2",
+     "crest": 13.0,
+     "guitarra": "ig-igual-nao-ha/trecho-base2-guitarra.wav",
+     "mix": "ig-igual-nao-ha/trecho-base2-mix.wav",
+     "resto": "ig-igual-nao-ha/trecho-base2-resto.wav"
+    },
+    {
+     "chave": "ig-abra-os-meus-olhos",
+     "musica": "Jozyanne - Abra Os Meus Olhos (DVD Herança)",
+     "versao": "ao vivo",
+     "trecho": "base1",
+     "crest": 16.7,
+     "guitarra": "ig-abra-os-meus-olhos/trecho-base1-guitarra.wav",
+     "mix": "ig-abra-os-meus-olhos/trecho-base1-mix.wav",
+     "resto": "ig-abra-os-meus-olhos/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-redencao",
+     "musica": "Fernanda Brum - Redenção",
+     "versao": "estúdio",
+     "trecho": "base1",
+     "crest": 15.9,
+     "guitarra": "ig-redencao/trecho-base1-guitarra.wav",
+     "mix": "ig-redencao/trecho-base1-mix.wav",
+     "resto": "ig-redencao/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-rei-e-santo",
+     "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+     "versao": "ao vivo",
+     "trecho": "base1",
+     "crest": 13.9,
+     "guitarra": "ig-rei-e-santo/trecho-base1-guitarra.wav",
+     "mix": "ig-rei-e-santo/trecho-base1-mix.wav",
+     "resto": "ig-rei-e-santo/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-rei-e-santo",
+     "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+     "versao": "ao vivo",
+     "trecho": "base2",
+     "crest": 14.3,
+     "guitarra": "ig-rei-e-santo/trecho-base2-guitarra.wav",
+     "mix": "ig-rei-e-santo/trecho-base2-mix.wav",
+     "resto": "ig-rei-e-santo/trecho-base2-resto.wav"
+    },
+    {
+     "chave": "ig-leao-e-cordeiro",
+     "musica": "Cassiane - O Leão e o Cordeiro (Especial de Natal)",
+     "versao": "ao vivo",
+     "trecho": "base1",
+     "crest": 13.9,
+     "guitarra": "ig-leao-e-cordeiro/trecho-base1-guitarra.wav",
+     "mix": "ig-leao-e-cordeiro/trecho-base1-mix.wav",
+     "resto": "ig-leao-e-cordeiro/trecho-base1-resto.wav"
+    },
+    {
+     "chave": "ig-leao-e-cordeiro",
+     "musica": "Cassiane - O Leão e o Cordeiro (Especial de Natal)",
+     "versao": "ao vivo",
+     "trecho": "base2",
+     "crest": 14.7,
+     "guitarra": "ig-leao-e-cordeiro/trecho-base2-guitarra.wav",
+     "mix": "ig-leao-e-cordeiro/trecho-base2-mix.wav",
+     "resto": "ig-leao-e-cordeiro/trecho-base2-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 105,
+     "nome": "038A XC_D",
+     "letra": "A",
+     "ajuste": "g35-t50",
+     "distancia": 3.46,
+     "crest": 15.18,
+     "arquivo": "_bancada/105-g35-t50.wav"
+    },
+    {
+     "slot": 107,
+     "nome": "038C MES_",
+     "letra": "C",
+     "ajuste": "g65-t25",
+     "distancia": 7.68,
+     "crest": 14.06,
+     "arquivo": "_bancada/107-g65-t25.wav"
+    },
+    {
+     "slot": 106,
+     "nome": "038B JVMc",
+     "letra": "B",
+     "ajuste": "g65-t25",
+     "distancia": 8.44,
+     "crest": 20.22,
+     "arquivo": "_bancada/106-g65-t25.wav"
+    }
+   ],
+   "atual": {
+    "slot": 38,
+    "arquivo": "_bancada/038.wav",
+    "crest": 20.07,
+    "distancia": 10.37
+   }
   },
   {
    "slot": 39,
    "nome": "AD PESADO",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 13.2,
+   "referencias": [
+    {
+     "chave": "ig-deus-dos-deuses-cover",
+     "musica": "Deus dos Deuses (cover Tiago Guitarra)",
+     "versao": "cover",
+     "trecho": "pesado1",
+     "crest": 11.4,
+     "guitarra": "ig-deus-dos-deuses-cover/trecho-pesado1-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-cover/trecho-pesado1-mix.wav",
+     "resto": "ig-deus-dos-deuses-cover/trecho-pesado1-resto.wav"
+    },
+    {
+     "chave": "ig-deus-dos-deuses-cover",
+     "musica": "Deus dos Deuses (cover Tiago Guitarra)",
+     "versao": "cover",
+     "trecho": "pesado2",
+     "crest": 12.1,
+     "guitarra": "ig-deus-dos-deuses-cover/trecho-pesado2-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-cover/trecho-pesado2-mix.wav",
+     "resto": "ig-deus-dos-deuses-cover/trecho-pesado2-resto.wav"
+    },
+    {
+     "chave": "ig-deus-dos-deuses-eula",
+     "musica": "Eula Cris - Deus dos Deuses (IEADCG 2023)",
+     "versao": "ao vivo",
+     "trecho": "pesado1",
+     "crest": 13.9,
+     "guitarra": "ig-deus-dos-deuses-eula/trecho-pesado1-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-eula/trecho-pesado1-mix.wav",
+     "resto": "ig-deus-dos-deuses-eula/trecho-pesado1-resto.wav"
+    },
+    {
+     "chave": "ig-deus-dos-deuses-eula",
+     "musica": "Eula Cris - Deus dos Deuses (IEADCG 2023)",
+     "versao": "ao vivo",
+     "trecho": "pesado2",
+     "crest": 16.7,
+     "guitarra": "ig-deus-dos-deuses-eula/trecho-pesado2-guitarra.wav",
+     "mix": "ig-deus-dos-deuses-eula/trecho-pesado2-mix.wav",
+     "resto": "ig-deus-dos-deuses-eula/trecho-pesado2-resto.wav"
+    },
+    {
+     "chave": "ig-igual-nao-ha",
+     "musica": "Eula Cris - Igual Não Há (IEADPE)",
+     "versao": "ao vivo",
+     "trecho": "pesado1",
+     "crest": 13.5,
+     "guitarra": "ig-igual-nao-ha/trecho-pesado1-guitarra.wav",
+     "mix": "ig-igual-nao-ha/trecho-pesado1-mix.wav",
+     "resto": "ig-igual-nao-ha/trecho-pesado1-resto.wav"
+    },
+    {
+     "chave": "ig-igual-nao-ha",
+     "musica": "Eula Cris - Igual Não Há (IEADPE)",
+     "versao": "ao vivo",
+     "trecho": "pesado2",
+     "crest": 13.1,
+     "guitarra": "ig-igual-nao-ha/trecho-pesado2-guitarra.wav",
+     "mix": "ig-igual-nao-ha/trecho-pesado2-mix.wav",
+     "resto": "ig-igual-nao-ha/trecho-pesado2-resto.wav"
+    },
+    {
+     "chave": "ig-redencao",
+     "musica": "Fernanda Brum - Redenção",
+     "versao": "estúdio",
+     "trecho": "pesado1",
+     "crest": 13.1,
+     "guitarra": "ig-redencao/trecho-pesado1-guitarra.wav",
+     "mix": "ig-redencao/trecho-pesado1-mix.wav",
+     "resto": "ig-redencao/trecho-pesado1-resto.wav"
+    },
+    {
+     "chave": "ig-redencao",
+     "musica": "Fernanda Brum - Redenção",
+     "versao": "estúdio",
+     "trecho": "pesado2",
+     "crest": 12.4,
+     "guitarra": "ig-redencao/trecho-pesado2-guitarra.wav",
+     "mix": "ig-redencao/trecho-pesado2-mix.wav",
+     "resto": "ig-redencao/trecho-pesado2-resto.wav"
+    },
+    {
+     "chave": "ig-rei-e-santo",
+     "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+     "versao": "ao vivo",
+     "trecho": "pesado1",
+     "crest": 13.1,
+     "guitarra": "ig-rei-e-santo/trecho-pesado1-guitarra.wav",
+     "mix": "ig-rei-e-santo/trecho-pesado1-mix.wav",
+     "resto": "ig-rei-e-santo/trecho-pesado1-resto.wav"
+    },
+    {
+     "chave": "ig-rei-e-santo",
+     "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+     "versao": "ao vivo",
+     "trecho": "pesado2",
+     "crest": 13.1,
+     "guitarra": "ig-rei-e-santo/trecho-pesado2-guitarra.wav",
+     "mix": "ig-rei-e-santo/trecho-pesado2-mix.wav",
+     "resto": "ig-rei-e-santo/trecho-pesado2-resto.wav"
+    },
+    {
+     "chave": "ig-leao-e-cordeiro",
+     "musica": "Cassiane - O Leão e o Cordeiro (Especial de Natal)",
+     "versao": "ao vivo",
+     "trecho": "pesado1",
+     "crest": 12.6,
+     "guitarra": "ig-leao-e-cordeiro/trecho-pesado1-guitarra.wav",
+     "mix": "ig-leao-e-cordeiro/trecho-pesado1-mix.wav",
+     "resto": "ig-leao-e-cordeiro/trecho-pesado1-resto.wav"
+    },
+    {
+     "chave": "ig-leao-e-cordeiro",
+     "musica": "Cassiane - O Leão e o Cordeiro (Especial de Natal)",
+     "versao": "ao vivo",
+     "trecho": "pesado2",
+     "crest": 13.5,
+     "guitarra": "ig-leao-e-cordeiro/trecho-pesado2-guitarra.wav",
+     "mix": "ig-leao-e-cordeiro/trecho-pesado2-mix.wav",
+     "resto": "ig-leao-e-cordeiro/trecho-pesado2-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 109,
+     "nome": "039B EHV5",
+     "letra": "B",
+     "ajuste": "g65-t75",
+     "distancia": 3.63,
+     "crest": 14.87,
+     "arquivo": "_bancada/109-g65-t75.wav"
+    },
+    {
+     "slot": 108,
+     "nome": "039A MES_",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 4.5,
+     "crest": 10.33,
+     "arquivo": "_bancada/108-g65-t25.wav"
+    },
+    {
+     "slot": 110,
+     "nome": "039C XC_H",
+     "letra": "C",
+     "ajuste": "g65-t25",
+     "distancia": 4.85,
+     "crest": 11.2,
+     "arquivo": "_bancada/110-g65-t25.wav"
+    }
+   ],
+   "atual": {
+    "slot": 39,
+    "arquivo": "_bancada/039.wav",
+    "crest": 12.35,
+    "distancia": 4.7
+   }
   },
   {
    "slot": 40,
    "nome": "AD SOLO",
-   "alvoCrest": 12.6,
+   "alvoCrest": 12.4,
    "referencias": [
     {
      "chave": "042-coracao-valente",
@@ -176,18 +1387,155 @@
      "guitarra": "042-coracao-valente/trecho-solo-guitarra.wav",
      "mix": "042-coracao-valente/trecho-solo-mix.wav",
      "resto": "042-coracao-valente/trecho-solo-resto.wav"
+    },
+    {
+     "chave": "ig-redencao",
+     "musica": "Fernanda Brum - Redenção",
+     "versao": "estúdio",
+     "trecho": "solo1",
+     "crest": 11.9,
+     "guitarra": "ig-redencao/trecho-solo1-guitarra.wav",
+     "mix": "ig-redencao/trecho-solo1-mix.wav",
+     "resto": "ig-redencao/trecho-solo1-resto.wav"
+    },
+    {
+     "chave": "ig-redencao",
+     "musica": "Fernanda Brum - Redenção",
+     "versao": "estúdio",
+     "trecho": "solo2",
+     "crest": 11.2,
+     "guitarra": "ig-redencao/trecho-solo2-guitarra.wav",
+     "mix": "ig-redencao/trecho-solo2-mix.wav",
+     "resto": "ig-redencao/trecho-solo2-resto.wav"
+    },
+    {
+     "chave": "ig-rei-e-santo",
+     "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+     "versao": "ao vivo",
+     "trecho": "solo1",
+     "crest": 13.4,
+     "guitarra": "ig-rei-e-santo/trecho-solo1-guitarra.wav",
+     "mix": "ig-rei-e-santo/trecho-solo1-mix.wav",
+     "resto": "ig-rei-e-santo/trecho-solo1-resto.wav"
+    },
+    {
+     "chave": "ig-rei-e-santo",
+     "musica": "Canção & Louvor - Rei e Santo (UMADEB 2022)",
+     "versao": "ao vivo",
+     "trecho": "solo2",
+     "crest": 12.9,
+     "guitarra": "ig-rei-e-santo/trecho-solo2-guitarra.wav",
+     "mix": "ig-rei-e-santo/trecho-solo2-mix.wav",
+     "resto": "ig-rei-e-santo/trecho-solo2-resto.wav"
     }
    ],
-   "versoes": [],
-   "atual": null
+   "versoes": [
+    {
+     "slot": 113,
+     "nome": "040C MT10",
+     "letra": "C",
+     "ajuste": "g65-t75",
+     "distancia": 5.21,
+     "crest": 11.51,
+     "arquivo": "_bancada/113-g65-t75.wav"
+    },
+    {
+     "slot": 111,
+     "nome": "040A BOG_",
+     "letra": "A",
+     "ajuste": "g35-t50",
+     "distancia": 6.46,
+     "crest": 14.13,
+     "arquivo": "_bancada/111-g35-t50.wav"
+    },
+    {
+     "slot": 112,
+     "nome": "040B MES_",
+     "letra": "B",
+     "ajuste": "g35-t50",
+     "distancia": 9.8,
+     "crest": 17.71,
+     "arquivo": "_bancada/112-g35-t50.wav"
+    }
+   ],
+   "atual": {
+    "slot": 40,
+    "arquivo": "_bancada/040.wav",
+    "crest": 14.22,
+    "distancia": 6.9
+   }
   },
   {
    "slot": 41,
    "nome": "FIEL VIDA",
-   "alvoCrest": null,
-   "referencias": [],
-   "versoes": [],
-   "atual": null
+   "alvoCrest": 9.2,
+   "referencias": [
+    {
+     "chave": "041-jo-alef",
+     "musica": "Jó - Rose Nascimento (cover Alef Sousa)",
+     "versao": "ao vivo",
+     "trecho": "auto1",
+     "crest": 9.3,
+     "guitarra": "041-jo-alef/trecho-auto1-guitarra.wav",
+     "mix": "041-jo-alef/trecho-auto1-mix.wav",
+     "resto": "041-jo-alef/trecho-auto1-resto.wav"
+    },
+    {
+     "chave": "041-jo-alef",
+     "musica": "Jó - Rose Nascimento (cover Alef Sousa)",
+     "versao": "ao vivo",
+     "trecho": "auto2",
+     "crest": 9.6,
+     "guitarra": "041-jo-alef/trecho-auto2-guitarra.wav",
+     "mix": "041-jo-alef/trecho-auto2-mix.wav",
+     "resto": "041-jo-alef/trecho-auto2-resto.wav"
+    },
+    {
+     "chave": "041-jo-alef",
+     "musica": "Jó - Rose Nascimento (cover Alef Sousa)",
+     "versao": "ao vivo",
+     "trecho": "auto3",
+     "crest": 8.8,
+     "guitarra": "041-jo-alef/trecho-auto3-guitarra.wav",
+     "mix": "041-jo-alef/trecho-auto3-mix.wav",
+     "resto": "041-jo-alef/trecho-auto3-resto.wav"
+    }
+   ],
+   "versoes": [
+    {
+     "slot": 96,
+     "nome": "041A MES_",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 5.54,
+     "crest": 9.95,
+     "arquivo": "_bancada/096-g65-t25.wav"
+    },
+    {
+     "slot": 97,
+     "nome": "041B EHV5",
+     "letra": "B",
+     "ajuste": "g65-t25",
+     "distancia": 6.63,
+     "crest": 14.64,
+     "arquivo": "_bancada/097-g65-t25.wav"
+    },
+    {
+     "slot": 98,
+     "nome": "041C XC_H",
+     "letra": "C",
+     "ajuste": "g65-t25",
+     "distancia": 7.53,
+     "crest": 12.15,
+     "arquivo": "_bancada/098-g65-t25.wav"
+    }
+   ],
+   "atual": {
+    "slot": 41,
+    "arquivo": "_bancada/041.wav",
+    "crest": 10.67,
+    "distancia": 4.19
+   }
   },
   {
    "slot": 42,
@@ -205,7 +1553,35 @@
      "resto": "042-coracao-valente/trecho-solo-resto.wav"
     }
    ],
-   "versoes": [],
+   "versoes": [
+    {
+     "slot": 99,
+     "nome": "042A BOG_",
+     "letra": "A",
+     "ajuste": "g65-t25",
+     "distancia": 4.2,
+     "crest": 13.46,
+     "arquivo": "_bancada/099-g65-t25.wav"
+    },
+    {
+     "slot": 100,
+     "nome": "042B HIGI",
+     "letra": "B",
+     "ajuste": "g65-t25",
+     "distancia": 5.11,
+     "crest": 12.5,
+     "arquivo": "_bancada/100-g65-t25.wav"
+    },
+    {
+     "slot": 101,
+     "nome": "042C EHV5",
+     "letra": "C",
+     "ajuste": "g65-t75",
+     "distancia": 6.11,
+     "crest": 14.76,
+     "arquivo": "_bancada/101-g65-t75.wav"
+    }
+   ],
    "atual": null
   }
  ]

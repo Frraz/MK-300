@@ -2,8 +2,9 @@
 // As notas vão para meus-timbres/avaliacoes/AAAA-MM-DD-escuta.json, que o Claude lê para ajustar os presets.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Square, Repeat, EyeOff, Eye, Save, Headphones } from 'lucide-react';
-import { candidatos, type AlvoEscuta, type Avaliacao, type Manifesto } from '../../shared/escuta';
-import { carregarTrecho, Tocador } from '../escuta/tocador';
+import { candidatos, pronto, type AlvoEscuta, type Avaliacao, type Duelo, type Manifesto } from '../../shared/escuta';
+import { carregarTrecho, Tocador, type Saida } from '../escuta/tocador';
+import { Duelos } from '../escuta/Duelos';
 import { pad3 } from '../../shared/formato';
 
 type Nivel = 'pouco' | 'certo' | 'muito';
@@ -11,6 +12,8 @@ const MARCAS = ['parece a música', 'sem ganho', 'ganho demais', 'embolado', 'ab
 const NIVEIS: Nivel[] = ['pouco', 'certo', 'muito'];
 
 interface Rascunho { nota: number | null; ganho: Nivel | null; grave: Nivel | null; medio: Nivel | null; agudo: Nivel | null; marcas: string[]; texto: string }
+const SAIDA_SALVA = 'mk300-escutar-saida';
+const saidaSalva = (): Saida => (localStorage.getItem(SAIDA_SALVA) === 'pedaleira' ? 'pedaleira' : 'pc');
 const vazio = (): Rascunho => ({ nota: null, ganho: null, grave: null, medio: null, agudo: null, marcas: [], texto: '' });
 
 function Escolha({ rotulo, valor, mudar }: { rotulo: string; valor: Nivel | null; mudar: (v: Nivel | null) => void }) {
@@ -31,20 +34,24 @@ export function Escutar() {
   const [cego, setCego] = useState(false);
   const [semente] = useState(() => Math.floor(Math.random() * 1e9));
   const [tocando, setTocando] = useState<string | null>(null);
+  const [saida, setSaida] = useState<Saida>(saidaSalva);
   const [loop, setLoop] = useState(false);
   const [notas, setNotas] = useState<Record<string, Rascunho>>({});
   const [salvo, setSalvo] = useState<Record<string, boolean>>({});
+  const [duelos, setDuelos] = useState<Duelo[]>([]);
+  const [modo, setModo] = useState<'duelos' | 'notas'>('duelos');
   const [msg, setMsg] = useState('');
   const tocador = useRef<Tocador | null>(null);
 
   useEffect(() => {
-    tocador.current = new Tocador();
+    tocador.current = new Tocador(saidaSalva());
     tocador.current.aoParar = () => setTocando(null);
     fetch('/api/escuta/manifesto').then((r) => r.json()).then((m: Manifesto) => {
       setManifesto(m);
-      if (m.alvos.length) setSlot(m.alvos[0].slot);
+      if (m.alvos.length) setSlot((m.alvos.find(pronto) ?? m.alvos[0]).slot);
     }).catch((e) => setErro(String(e)));
-    fetch('/api/escuta/avaliacoes').then((r) => r.json()).then((d: { avaliacoes: Avaliacao[] }) => {
+    fetch('/api/escuta/avaliacoes').then((r) => r.json()).then((d: { avaliacoes: Avaliacao[]; duelos?: Duelo[] }) => {
+      setDuelos(d.duelos ?? []);
       const n: Record<string, Rascunho> = {}, s: Record<string, boolean> = {};
       for (const a of d.avaliacoes ?? []) {
         const k = `${a.alvo}|${a.real}`;
@@ -57,14 +64,17 @@ export function Escutar() {
   }, []);
 
   const alvo: AlvoEscuta | undefined = useMemo(() => manifesto?.alvos.find((a) => a.slot === slot), [manifesto, slot]);
+  // duelos só com as versões que tocam a mesma frase, todas gravadas neste PC
+  const temDuelos = !!alvo && alvo.versoes.length > 1 && alvo.versoes.every((v) => v.frase && v.temAudio !== false) && !!alvo.referencias[0] && alvo.referencias[0].temAudio !== false;
+  const emDuelos = temDuelos && modo === 'duelos';
   const lista = useMemo(() => (alvo ? candidatos(alvo, cego, semente) : []), [alvo, cego, semente]);
 
-  async function tocar(id: string, arquivo: string, extraDb = 0) {
+  async function tocar(id: string, arquivo: string, curto?: { inicio: number; duracao: number }) {
     if (tocando === id) { tocador.current?.parar(); setTocando(null); return; }
     try {
       setMsg('');
       const a = await carregarTrecho(arquivo);
-      await tocador.current!.tocar(a, { loop, extraDb });
+      await tocador.current!.tocar(a, { loop, curto });
       setTocando(id);
     } catch (e) { setMsg((e as Error).message); }
   }
@@ -108,11 +118,14 @@ export function Escutar() {
             <label className="campo">
               <span>Preset</span>
               <select value={slot ?? ''} onChange={(e) => { tocador.current?.parar(); setSlot(+e.target.value); }}>
-                {manifesto.alvos.map((a) => <option key={a.slot} value={a.slot}>{pad3(a.slot)} · {a.nome}</option>)}
+                {manifesto.alvos.map((a) => <option key={a.slot} value={a.slot}>{pad3(a.slot)} · {a.nome}{pronto(a) ? '' : ' (falta gravar neste PC)'}</option>)}
               </select>
             </label>
             <div className="acoes">
-              <button type="button" className={'btn' + (cego ? ' ativo' : '')} aria-pressed={cego} onClick={() => { tocador.current?.parar(); setCego(!cego); }}>
+              {temDuelos && (
+                <button type="button" className={'btn' + (emDuelos ? ' ativo' : '')} aria-pressed={emDuelos} onClick={() => { tocador.current?.parar(); setTocando(null); setModo(emDuelos ? 'notas' : 'duelos'); }}>1 ou 2?</button>
+              )}
+              <button type="button" disabled={emDuelos} className={'btn' + (cego ? ' ativo' : '')} aria-pressed={cego} onClick={() => { tocador.current?.parar(); setCego(!cego); }}>
                 {cego ? <EyeOff size={16} aria-hidden="true" /> : <Eye size={16} aria-hidden="true" />} Às cegas
               </button>
               <button type="button" className={'btn' + (loop ? ' ativo' : '')} aria-pressed={loop} onClick={() => setLoop(!loop)}>
@@ -122,7 +135,17 @@ export function Escutar() {
                 <Square size={16} aria-hidden="true" /> Parar
               </button>
             </div>
-            <p className="muted"><Headphones size={14} aria-hidden="true" /> Saída: {tocador.current?.saida ?? '—'} · medido em {manifesto.gerado}</p>
+            <label className="campo">
+              <span><Headphones size={14} aria-hidden="true" /> Onde está o fone</span>
+              <select value={saida} onChange={(e) => {
+                const s = e.target.value as Saida;
+                localStorage.setItem(SAIDA_SALVA, s);
+                tocador.current?.usarSaida(s); setTocando(null); setSaida(s);
+              }}>
+                <option value="pc">No PC</option>
+                <option value="pedaleira">Na pedaleira</option>
+              </select>
+            </label>
           </div>
           {msg && <p className="callout nota" role="status">{msg}</p>}
 
@@ -138,10 +161,11 @@ export function Escutar() {
                       <li key={id} className="passo-card">
                         <div><strong>{r.musica}</strong> <span className="pilula">{r.versao}</span> <span className="pilula">trecho {r.trecho}</span></div>
                         <div className="acoes">
-                          <button type="button" className="btn" onClick={() => tocar(id + ':g', r.guitarra)}>{tocando === id + ':g' ? <Square size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />} Só a guitarra</button>
-                          <button type="button" className="btn" onClick={() => tocar(id + ':m', r.mix)}>{tocando === id + ':m' ? <Square size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />} A música</button>
-                          <button type="button" className="btn" onClick={() => tocar(id + ':r', r.resto)} title="A banda sem a guitarra: toque junto pelo preset">{tocando === id + ':r' ? <Square size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />} Tocar junto (banda sem guitarra)</button>
+                          <button type="button" className="btn" disabled={r.temAudio === false} onClick={() => tocar(id + ':g', r.guitarra)}>{tocando === id + ':g' ? <Square size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />} Só a guitarra</button>
+                          <button type="button" className="btn" disabled={r.temAudio === false} onClick={() => tocar(id + ':m', r.mix)}>{tocando === id + ':m' ? <Square size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />} A música</button>
+                          <button type="button" className="btn" disabled={r.temAudio === false} onClick={() => tocar(id + ':r', r.resto)} title="A banda sem a guitarra: toque junto pelo preset">{tocando === id + ':r' ? <Square size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />} Tocar junto (banda sem guitarra)</button>
                         </div>
+                        {r.temAudio === false && <p className="muted">Esta música ainda não foi baixada neste PC.</p>}
                       </li>
                     );
                   })}
@@ -149,9 +173,15 @@ export function Escutar() {
                 <p className="muted">A "guitarra" foi separada da música por computador (Demucs). Em vídeo ao vivo ela vem com o som da sala: vale como tendência.</p>
               </section>
 
+              {emDuelos ? (
+                <Duelos key={alvo.slot} alvo={alvo} duelos={duelos} semente={semente} tocando={tocando} tocar={tocar}
+                  parar={() => { tocador.current?.parar(); setTocando(null); }} aoResponder={(d) => setDuelos((l) => [...l, d])} />
+              ) : (
               <section className="medir-secao">
                 <h2>Versões{cego ? ' (às cegas)' : ''}</h2>
-                <p className="muted">Todas tocam o <strong>seu</strong> DI (a gravação seca da aba Medir) passando por cada versão. Escute, compare com a guitarra da música e dê a nota: 10 = igual à música.</p>
+                <p className="muted">{alvo.versoes.some((v) => v.frase)
+                  ? <>Todas tocam a <strong>mesma frase</strong> ({alvo.versoes.find((v) => v.frase)!.frase!.replace('-', ' ')}), de uma gravação profissional seca. Não é o solo da música: compare o <strong>timbre</strong>, não as notas.</>
+                  : <>Todas tocam o <strong>seu</strong> DI (a gravação seca da aba Medir) passando por cada versão.</>} Escute, compare com a guitarra da música e dê a nota: 10 = igual à música.</p>
                 <ul className="escutar-versoes">
                   {lista.map((c) => {
                     const k = `${alvo.slot}|${c.real}`;
@@ -159,9 +189,10 @@ export function Escutar() {
                     return (
                       <li key={c.real} className="passo-card">
                         <div className="escutar-topo">
-                          <button type="button" className="btn primario" onClick={() => tocar(c.real, c.arquivo)}>
+                          <button type="button" className="btn primario" disabled={!c.temAudio} onClick={() => tocar(c.real, c.arquivo)}>
                             {tocando === c.real ? <Square size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />} {c.rotulo}
                           </button>
+                          {!c.temAudio && <span className="muted">Falta gravar neste PC</span>}
                           <label className="campo nota">
                             <span>Nota (0–10)</span>
                             <input type="number" min={0} max={10} step={1} value={r.nota ?? ''} onChange={(e) => mudar(k, (x) => ({ ...x, nota: e.target.value === '' ? null : Math.max(0, Math.min(10, Math.round(+e.target.value))) }))} />
@@ -194,6 +225,7 @@ export function Escutar() {
                   })}
                 </ul>
               </section>
+              )}
             </>
           )}
         </>

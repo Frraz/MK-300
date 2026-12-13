@@ -15,7 +15,7 @@ Ao vivo e cover valem como **tendência** (ganho, grave, médio); o agudo fino d
 | 031 SIMPLE MAN | Lynyrd Skynyrd, "Simple Man" | ao vivo, Florida Theatre 2015 (preferência sua) | https://www.youtube.com/watch?v=Mqfwbf3X8SA | dedilhado e refrão |
 | 032 ONE STEP | Linkin Park, "One Step Closer" | estúdio | (o Claude escolhe) | riff |
 | 041 FIEL VIDA | "Jó", Rose Nascimento, cover de Alef Sousa | ao vivo (confirmado em 12/12) | https://www.youtube.com/watch?v=ax7Mtadt5Zk | |
-| **042 CV SOLO** (novo) | "Coração Valente", Anderson Freire, solo cover de Paulo Vitor | cover — **alvo nº 1 de solo de igreja** | https://www.youtube.com/watch?v=ECfD9nW4ClA | o solo inteiro |
+| **042 CV SOLO** (feito em 13/12) | "Coração Valente", Anderson Freire, solo cover de Paulo Vitor | cover — **alvo nº 1 de solo de igreja** | https://www.youtube.com/watch?v=ECfD9nW4ClA | o solo inteiro |
 
 ## Igreja (banco 10, 037–040, e 021–024 IG)
 Todos agradam; são quase só solo, com pouco clean. O Claude separa a guitarra, marca os trechos (limpo, base, pesado, solo) e

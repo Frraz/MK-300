@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12 01:59",
+ "gerado": "2026-12-13 04:24",
  "alvos": [
   {
    "slot": 17,
@@ -1539,7 +1539,7 @@
   },
   {
    "slot": 42,
-   "nome": "CV SOLO (novo)",
+   "nome": "CV SOLO",
    "alvoCrest": 12.6,
    "referencias": [
     {
@@ -1550,36 +1550,67 @@
      "crest": 12.6,
      "guitarra": "042-coracao-valente/trecho-solo-guitarra.wav",
      "mix": "042-coracao-valente/trecho-solo-mix.wav",
-     "resto": "042-coracao-valente/trecho-solo-resto.wav"
+     "resto": "042-coracao-valente/trecho-solo-resto.wav",
+     "curto": {
+      "inicio": 0.0,
+      "duracao": 12
+     }
     }
    ],
    "versoes": [
     {
-     "slot": 99,
-     "nome": "042A BOG_",
-     "letra": "A",
-     "ajuste": "g65-t25",
-     "distancia": 4.2,
-     "crest": 13.46,
-     "arquivo": "_bancada/099-g65-t25.wav"
+     "slot": 126,
+     "nome": "042D BOG_",
+     "letra": "D",
+     "ajuste": "salvo",
+     "frase": "solo-cantado",
+     "distancia": null,
+     "crest": 12.94,
+     "arquivo": "_bancada/126-solo-cantado-salvo.wav",
+     "diferenca": [
+      -4.5,
+      -0.4,
+      -0.5,
+      2.8,
+      4.1,
+      1.0
+     ]
     },
     {
-     "slot": 100,
-     "nome": "042B HIGI",
-     "letra": "B",
-     "ajuste": "g65-t25",
-     "distancia": 5.11,
-     "crest": 12.5,
-     "arquivo": "_bancada/100-g65-t25.wav"
+     "slot": 126,
+     "nome": "042D BOG_ (treble30)",
+     "letra": "D",
+     "ajuste": "treble30",
+     "frase": "solo-cantado",
+     "distancia": null,
+     "crest": 12.21,
+     "arquivo": "_bancada/126-solo-cantado-treble30.wav",
+     "diferenca": [
+      -3.4,
+      0.8,
+      -0.4,
+      0.1,
+      0.3,
+      -3.2
+     ]
     },
     {
-     "slot": 101,
-     "nome": "042C EHV5",
-     "letra": "C",
-     "ajuste": "g65-t75",
-     "distancia": 6.11,
-     "crest": 14.76,
-     "arquivo": "_bancada/101-g65-t75.wav"
+     "slot": 126,
+     "nome": "042D BOG_ (pres25)",
+     "letra": "D",
+     "ajuste": "pres25",
+     "frase": "solo-cantado",
+     "distancia": null,
+     "crest": 12.4,
+     "arquivo": "_bancada/126-solo-cantado-pres25.wav",
+     "diferenca": [
+      -3.5,
+      0.2,
+      -0.9,
+      1.8,
+      2.5,
+      -1.2
+     ]
     }
    ],
    "atual": null

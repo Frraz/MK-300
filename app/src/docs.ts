@@ -15,7 +15,7 @@ function grupoDe(id: string, pasta: string) {
   if (['README', 'LEIA-ME', 'start'].includes(id) || /^0[0-3]/.test(id)) return 'Começo';
   if (/^0[4-9]|^1[01]/.test(id)) return 'Recursos da pedaleira';
   if (/^1[23]/.test(id)) return 'Firmware e presets';
-  if (/^1[45]|^2[0-3]/.test(id)) return 'Criar e organizar timbres';
+  if (/^1[45]|^2[0-4]/.test(id)) return 'Criar e organizar timbres';
   return 'Referência';
 }
 

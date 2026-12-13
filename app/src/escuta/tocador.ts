@@ -1,7 +1,9 @@
-// Toca os trechos da aba Escutar, de preferência pela saída USB da MK300 (assim você ouve no mesmo fone de sempre).
-import { lerWav, type Audio } from '../../shared/analise-audio';
+// Toca os trechos da aba Escutar no fone que você escolher: ligado no PC (saída padrão) ou na pedaleira (saída USB da MK300).
+import { audio, lerWav, type Audio } from '../../shared/analise-audio';
 import { ganhoIgualado } from '../../shared/escuta';
 import { acharDispositivos } from '../medir/audio';
+
+export type Saida = 'pc' | 'pedaleira';
 
 const cache = new Map<string, Audio>();
 
@@ -21,29 +23,40 @@ export async function carregarTrecho(arquivo: string): Promise<Audio> {
 export class Tocador {
   private ctx: AudioContext | null = null;
   private fonte: AudioBufferSourceNode | null = null;
-  saida = 'padrão do sistema';
   aoParar: (() => void) | null = null;
+
+  constructor(private saida: Saida = 'pc') {}
+
+  /** Troca o fone: o próximo trecho já sai no outro. */
+  usarSaida(saida: Saida) {
+    this.fechar();
+    this.saida = saida;
+  }
 
   private async contexto(): Promise<AudioContext> {
     if (this.ctx) return this.ctx;
-    const ctx = new AudioContext({ sampleRate: 44100 });
-    try {
-      const { saida } = await acharDispositivos();
-      const comSink = ctx as AudioContext & { setSinkId?: (id: string) => Promise<void> };
-      if (saida && comSink.setSinkId) {
-        await comSink.setSinkId(saida.deviceId);
-        this.saida = saida.label || 'MK300';
+    const ctx = new AudioContext({ sampleRate: 44100 }) as AudioContext & { setSinkId?: (id: string) => Promise<void> };
+    if (this.saida === 'pedaleira') {
+      const achada = await acharDispositivos().then((d) => d.saida, () => null);
+      if (!achada || !ctx.setSinkId) {
+        void ctx.close();
+        throw new Error('Não achei a saída da pedaleira. Confira o cabo USB e abra a aba Medir uma vez (o navegador só mostra os aparelhos depois da permissão), ou escolha "Fone no PC".');
       }
-    } catch { /* fica na saída padrão */ }
+      await ctx.setSinkId(achada.deviceId);
+    }
     this.ctx = ctx;
     return ctx;
   }
 
   /** Toca um trecho com o volume igualado (LUFS). Para o anterior. */
-  async tocar(a: Audio, opcoes: { loop?: boolean; extraDb?: number } = {}) {
+  async tocar(a: Audio, opcoes: { loop?: boolean; extraDb?: number; curto?: { inicio: number; duracao: number } } = {}) {
     const ctx = await this.contexto();
     if (ctx.state === 'suspended') await ctx.resume();
     this.parar();
+    if (opcoes.curto) {
+      const de = Math.round(opcoes.curto.inicio * a.sr), ate = de + Math.round(opcoes.curto.duracao * a.sr);
+      a = audio(a.sr, ...a.canais.map((c) => c.slice(de, ate)));
+    }
     const buf = ctx.createBuffer(a.canais.length, a.canais[0].length, a.sr);
     a.canais.forEach((c, i) => buf.copyToChannel(new Float32Array(c), i));
     const g = ctx.createGain();

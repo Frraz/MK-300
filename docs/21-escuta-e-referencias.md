@@ -1,18 +1,18 @@
 # 21 · Escuta e referências: acertar o timbre comparando com a música
 
-> Criado em 12/12/2026. Até então os timbres saíam de receita e de número, sem comparar com a música. O resultado foi presets "50% parecidos" e um 026 SYMPHONY que soava "sem amplificador". Este doc explica o processo novo.
+> Criado em 12/12/2026. Até então os timbres saíam de receita e de número, sem comparar com a música. O resultado foi presets "50% parecidos" e um 026 SYMPHONY que soava "sem amplificador". Este doc explica as ferramentas. **O passo a passo para uma música nova está no [24](24-da-musica-ao-preset.md).**
 
 ## A ideia, em uma linha
-**A guitarra da música** (separada por computador) **× várias versões do preset** (medidas sozinhas pela USB) **× a sua escuta às cegas com nota**. O preset final sai da versão que você aprovou de ouvido.
+**A guitarra da música** (separada por computador) **× várias versões do preset** (gravadas sozinhas pela USB) **× a sua escolha em "1 ou 2?", sem ver os nomes**. O preset final sai da versão que venceu de ouvido.
 
 ```
 música de referência ──► guitarra separada (Demucs) ──► medida: espectro + saturação
                                                               │
-bancada (versões A/B/C) ──► re-amp automático pela USB ──► medida ──► comparação ──► melhores versões
+frase seca pronta ──► bancada (versões A/B/C) pela USB ──► medida ──► previsão do computador (guardada)
                                                                                           │
-                                         você escuta no KZ, às cegas, e dá nota (aba Escutar)
+                                         você escolhe "1 ou 2?" no KZ, sem nomes (aba Escutar)
                                                                                           │
-                                         o Claude refina a melhor ──► slot de verdade ──► Import all
+                                         o Claude corrige a melhor ──► novos duelos ──► sua aprovação ──► Import all
 ```
 
 ## 1. As referências
@@ -26,44 +26,85 @@ bancada (versões A/B/C) ──► re-amp automático pela USB ──► medida 
   Nos vídeos de igreja, ele separa os melhores trechos de cada tipo. Depois corta os trechos para a aba Escutar.
 - **Ao vivo e cover valem como tendência.** A guitarra separada vem com o som da sala e a mix comprime tudo. Grave, médio e ganho dá para confiar; o agudo fino decide a sua escuta.
 
-O ambiente dessas ferramentas fica em `/opt/mk300-audio` (o `/home` está quase cheio). O áudio também fica lá: `referencias/audio` é só um atalho para `/opt/mk300-audio/referencias`, fora do git e só para uso pessoal.
+O ambiente dessas ferramentas fica fora do projeto: `/opt/mk300-audio` no Ubuntu (o `/home` está quase cheio) e `C:\mk300-audio` no Windows. O áudio também fica lá: `referencias/audio` é só um atalho para a pasta `referencias` do ambiente, fora do git e só para uso pessoal.
 
-## 2. A bancada (slots 61–125)
+**Instalar (uma vez em cada sistema, na pasta do projeto; precisa do [uv](https://docs.astral.sh/uv/)):**
+```bash
+# Ubuntu (a pasta /opt/mk300-audio já tem que existir e ser sua)
+uv venv --python 3.12 /opt/mk300-audio/venv
+uv pip install --python /opt/mk300-audio/venv/bin/python -r referencias/requisitos.txt
+mkdir -p /opt/mk300-audio/referencias && ln -s /opt/mk300-audio/referencias referencias/audio
+```
+```powershell
+# Windows (PowerShell)
+uv venv --python 3.12 C:\mk300-audio\venv
+uv pip install --python C:\mk300-audio\venv\Scripts\python.exe -r referencias\requisitos.txt
+New-Item -ItemType Directory -Force C:\mk300-audio\referencias
+New-Item -ItemType Junction -Path referencias\audio -Target C:\mk300-audio\referencias
+```
+Para conferir se a pedaleira aparece, sem tocar nada: `<python do ambiente> -I referencias/plataforma.py`.
+
+## 2. A bancada (slots 61–128)
 - `referencias/bancada.py` monta tudo pela API do app, que valida e anota no diário:
   - **3 versões de cada preset** de música e de igreja, incluindo o **042 CV SOLO** novo (solo de "Coração Valente");
   - em cada versão, outro amp, outra caixa e outro boost, escolhidos pela pesquisa de equipamento de cada música (fichas em [`meus-timbres/referencias/`](../meus-timbres/referencias/));
   - o banco é **Bancada** (16–32), categoria "bancada" e LED ciano.
-- Em todas as versões, **KNOB1 = ganho do amp** e **KNOB2 = agudo do amp**. O Claude varre os dois pelo MIDI (CC 46 e 47) sem precisar de outro Import all. ❓ Que o CC dos knobs mexe no parâmetro, o `varrer.py testar` prova antes.
+- Nas versões 69–125, **KNOB1 = ganho do amp** e **KNOB2 = agudo do amp**. O Claude varre os dois pelo MIDI (CC 46 e 47) sem precisar de outro Import all. Provado: KNOB1 em 12/12 e os três (CC 46, 47 e 48) em 13/12, nas versões 126–128.
 - As capturas ficam no neutro "como gravadas" (Reso 0, Pres 50, Bright 85–100). O agudo é controlado no High Cut do CAB, e não no Bright (veja a revisão da regra anti-chiado no [15](15-guia-criacao-de-timbres.md#calibrado-no-meu-equipamento)).
+- **126–128 são a rodada 2 do 042** (13/12/2026): D, E e F, corrigidas pelo que você ouviu ([análise](../meus-timbres/avaliacoes/2026-12-13-analise.md)). Nelas os knobs são outros: KNOB1 = Pres, KNOB2 = Treble, KNOB3 = Bright. Para gravar só alguns slots no app: `bancada.py --gravar 126 127 128`.
 - **61–68 são a régua de volume:** cópias do 013 com Preset Vol 20/40/60/80 e AMP Level 40/60/80/100. Elas substituem a medição à mão de 11/12, que saiu sem lógica.
-- **Você:** Share all → app → Pedaleira → lote → Import all, **uma vez**.
+- **Você:** Share all → app → Pedaleira → lote só com os slots novos → Import all.
 
 ## 3. A medição sozinha (`referencias/varrer.py`)
 Pelo terminal, sem o navegador e sem você clicar em nada:
-- **MIDI pelo `amidi`** (direto na porta da pedaleira, `hw:1,0,0`). Testado em 12/12/2026: o `aseqsend` não chega na pedaleira (o modo USB Audio não mudava); o `amidi` chega, e o KNOB1 (CC46) mexe no AMP Gain de verdade:
+- **MIDI:** pelo `python-rtmidi` no Windows e pelo `amidi` no Ubuntu (lá o `aseqsend` não chega na pedaleira). O `plataforma.py` escolhe sozinho. O programa manda:
   - USB Audio em Resample (CC59 = 90);
   - Rec Vol da calibração;
   - Program Change para o slot;
   - os knobs.
-- **Áudio:** toca o seu DI (o mesmo da aba Medir, com o ganho do perfil) pela USB e grava a volta.
-- **Grade de cada versão:** ganho 35/65/90 com agudo no meio, e agudo 25/75 com ganho 65. A régua e os seus presets atuais são medidos como estão salvos.
+- **Áudio:** toca uma gravação seca pela USB e grava a volta. No `medir`, é o seu DI (o mesmo da aba Medir); no `frase`, uma frase pronta de `frases.py`.
+- **Grade do `medir`:** ganho 35/65/90 com agudo no meio, e agudo 25/75 com ganho 65. A régua e os seus presets atuais são medidos como estão salvos.
 - **Ao terminar:** volta o USB Audio para Nor.
 - **Atenção:** o som também sai no fone ou no amp ligado na pedaleira. **Tire o fone** enquanto ele mede.
 
 ```
-/opt/mk300-audio/venv/bin/python -I referencias/varrer.py testar     # prova MIDI + knobs no 026 (2 medidas)
-/opt/mk300-audio/venv/bin/python -I referencias/varrer.py medir      # a bancada inteira + os presets atuais
-/opt/mk300-audio/venv/bin/python -I referencias/varrer.py comparar   # ranking e o manifesto da aba Escutar
+<python> -I referencias/varrer.py testar             # prova MIDI + knobs no 026 (2 medidas)
+<python> -I referencias/varrer.py medir [slots]      # a bancada inteira + os presets atuais, com o seu DI
+<python> -I referencias/varrer.py comparar           # ranking antigo e a lista de alvos da aba Escutar
+<python> -I referencias/varrer.py frase 42 solo-cantado 99 126 127 128           # grava com uma frase pronta
+<python> -I referencias/varrer.py escutar 42 solo-cantado 126:salvo 126:pres25   # duelo entre gravações prontas
+<python> -I referencias/varrer.py prever 42          # refaz a previsão, sem tocar nada
+<python> -I referencias/varrer.py calibra            # com a pedaleira no 160: o volume da USB mudou?
 ```
+`<python>` é `C:\mk300-audio\venv\Scripts\python.exe` no Windows e `/opt/mk300-audio/venv/bin/python` no Ubuntu. O `comparar` não mexe nas versões já gravadas com frase.
 
-**A comparação:**
+**O `frase`:**
+- toca antes um trecho 20 dB mais baixo e **para** se o som não voltar;
+- grava cada versão **como está salva** (a que vai para os duelos) e com os knobs em outras posições, para saber o efeito de cada um;
+- não apaga a gravação anterior: ela ganha a data no nome;
+- anota a previsão em `referencias/medidas/previsoes.json` **antes** da sua escuta.
+
+**Os arquivos de medida:**
+
+| Arquivo em `referencias/medidas/` | O que tem |
+|---|---|
+| `<chave da música>.json` | a guitarra separada de cada música |
+| `bancada.json` | a bancada e os seus presets com o seu DI (Ubuntu, 12/12) |
+| `bancada-frases.json` | as versões com frase pronta: frase → slot → ajuste |
+| `previsoes.json` | a ordem que cada medida previu, com data; só cresce |
+| `escuta.json` | o que a aba Escutar mostra |
+
+**A medida antiga (`comparar`):**
 - olha só a **forma** do espectro entre 100 Hz e 6,3 kHz (o volume não conta);
 - soma a diferença de saturação (crest), com peso menor, porque a mix comprime a guitarra da referência;
 - para cada versão, escolhe o melhor ponto da grade.
 
+**A medida nova (`medida_notas.py`, em prova):** compara só pedaços com uma nota clara entre o Dó 4 e o Ré 5, em 6 faixas (corpo, médio-grave, médio, médio-agudo, agudo e chiado). O resultado é **versão menos música**, em dB. Só serve para **solo**, e ainda não escolhe nada ([22](22-plano-timbre-automatico.md), etapa B2).
+
 ## 4. A aba Escutar
+- **"1 ou 2?" (duelos, desde 13/12/2026):** aparece quando as versões tocam a mesma frase. Você ouve a guitarra da música e dois sons sem nome e escolhe o mais parecido, ou "Não sei". No fim vem o placar e o que falta ou sobra em cada um. O botão **1 ou 2?** troca para as notas de 0 a 10.
 - **A música:** só a guitarra, a música inteira, ou **"Tocar junto"**, que é a banda sem a guitarra para você tocar pelo preset.
-- **As versões:** o seu DI passando por cada versão, incluindo o seu preset atual.
+- **As versões:** uma frase pronta, ou o seu DI, passando por cada versão.
   - Tudo no **mesmo volume** (−20 LUFS, sem passar de −1 dBFS de pico), para o mais alto não ganhar só por ser mais alto.
   - **Às cegas:** os nomes viram X1, X2… numa ordem sorteada.
 - **A nota de cada versão:**
@@ -72,13 +113,13 @@ Pelo terminal, sem o navegador e sem você clicar em nada:
   - marcas: embolado, abafado, estridente, chiado…;
   - um comentário.
 
-  Tudo vai para `meus-timbres/avaliacoes/AAAA-MM-DD-escuta.json`, e o Claude lê direto.
-- O som sai pela USB da MK-300, de preferência no mesmo fone de sempre. Se o navegador não deixar escolher a saída, ele usa a saída padrão do sistema.
+  Notas e duelos vão para `meus-timbres/avaliacoes/AAAA-MM-DD-escuta.json` (campos `avaliacoes` e `duelos`), e o Claude lê direto.
+- **Onde está o fone:** escolha no alto da página, **no PC** ou **na pedaleira**. O que não tem áudio neste PC aparece desligado.
 
 ## 5. Escolher, refinar, promover
-1. O Claude junta a sua nota e a medida e refina a melhor versão, ou combina duas.
+1. O Claude junta a sua escolha e a medida e corrige a melhor versão. O detalhe está no [24](24-da-musica-ao-preset.md#7-corrigir-e-repetir).
 2. Só o que você aprovou de ouvido passa para o slot de verdade. O volume sai da mediana dos seus presets, com os freios do [20](20-medicao-dos-presets.md).
-3. **Você:** Import all → escuta de confirmação às cegas. **Meta: nota ≥ 8 em cada um.** O que não chegar ganha outra rodada só para ele.
+3. **Você:** Import all → tocar com a sua guitarra. O que não convencer ganha outra rodada só para ele.
 
 ## Primeira rodada (12/12/2026)
 - **83 slots medidos:** a régua 61–68, as 57 versões em 5 pontos de ganho e agudo, e os seus presets atuais. Mais as 18 referências separadas.
@@ -91,10 +132,14 @@ Pelo terminal, sem o navegador e sem você clicar em nada:
 - **Agudo:** a melhor posição foi muitas vezes a de agudo baixo (KNOB2 em 25). ❓ O Demucs tende a tirar um pouco do topo da guitarra separada, então o agudo fino quem decide é a escuta, não esse número.
 - **Distância** (o número do `comparar`): o formato do espectro, mais 0,4 × a diferença de crest. Serve só de registro até a medida nova ser provada.
 
+## Segunda rodada (13/12/2026): o 042
+Seis versões gravadas com a frase `solo-cantado` e duas rodadas de duelos depois, a versão **D** (126) venceu e virou o **042 CV SOLO** ([análise](../meus-timbres/avaliacoes/2026-12-13-analise.md)). Foi o primeiro preset feito pela receita inteira do [24](24-da-musica-ao-preset.md).
+
 ## Limites (o que ainda não está resolvido)
-- **O DI é genérico.** As versões tocam acordes e riffs da sua gravação seca, e não o riff de cada música. Para o solo de Coração Valente, por exemplo, um DI com frase solada seria melhor. **É o problema principal**, confirmado na escuta de 12/12. O plano para resolver está no [22](22-plano-timbre-automatico.md#b1-a-frase-certa-para-cada-referência).
+- **A frase não é a da música.** Desde 13/12 se compara solo com solo, com frases prontas, e isso já deu certo no 042. Tocar as mesmas notas da música ainda é um plano ([22](22-plano-timbre-automatico.md#b1-a-frase-certa-para-cada-referência)). As versões dos outros presets só foram gravadas com o seu DI de acordes.
 - **Capturas NAM e IRs de terceiros** (o maior salto de qualidade possível) só entram pelo editor de Windows. O Wine não serve (veja [07](07-amps-cabs-ir-nam.md#m-efcs-no-linux-wine-não-funciona-com-a-pedaleira-testado-em-12122026)). O roteiro da sessão no Windows está no [23](23-sessao-windows-nam.md).
 - O palpite de tipo de som (limpo/base/pesado/solo) é automático e erra às vezes. Um solo bem saturado pode sair como "pesado".
-- **Só no Ubuntu.** Os scripts de `referencias/` usam `/opt/mk300-audio`, `pw-play`/`pw-record` e `amidi`, e o áudio não vai para o git. No Windows a aba Escutar abre, mas não tem o que tocar. No Windows a utilidade é outra: o M-EFCS, para capturas NAM e IRs.
+- **Windows e Ubuntu (desde 13/12/2026).** Os scripts de `referencias/` são os mesmos nos dois; o que muda (MIDI, som e pastas) fica só em `referencias/plataforma.py`. No Windows, use `C:\mk300-audio\venv\Scripts\python.exe` no lugar do Python dos exemplos. Provado com a pedaleira no Windows em 13/12. ❓ Falta repetir o `testar` no Ubuntu.
+- **O áudio não vai para o git:** cada sistema baixa e separa o seu, ou você copia a pasta por pendrive. Sem ele, a aba Escutar abre, mas não tem o que tocar.
 
 Fontes: Demucs (Meta AI, `htdemucs_6s`); pesquisa de equipamento em `meus-timbres/referencias/`; medições em `referencias/medidas/`.

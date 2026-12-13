@@ -1,6 +1,6 @@
 # 23 · Sessão no Windows 11: M-EFCS e capturas NAM
 
-> Criado em 12/12/2026. **Situação: a fazer.** Objetivo: descobrir o que o M-EFCS oferece, provar **uma** importação com segurança e juntar capturas candidatas. Melhorar os presets vem depois, no [22](22-plano-timbre-automatico.md).
+> Criado em 12/12/2026. **Situação em 13/12/2026: preparo e backup feitos; inventário começado; a captura de prova ainda não foi feita.** Objetivo: descobrir o que o M-EFCS oferece, provar **uma** importação com segurança e juntar capturas candidatas. Melhorar os presets vem depois, no [22](22-plano-timbre-automatico.md).
 
 ## Para começar, cole isto no Claude do Windows
 > Leia o CLAUDE.md, o ESTADO-DO-PROJETO.md e o docs/23-sessao-windows-nam.md. Estamos no Windows 11, com a MK-300 e o M-EFCS. Me guie passo a passo pela sessão do doc 23, sem importar nada antes do Share all.
@@ -17,25 +17,25 @@
 - O ranking automático (`varrer.py comparar`) **contrariou o ouvido**. Não use para escolher nada.
 - Ele é iniciante: um passo por vez, dizendo o que deve aparecer na tela.
 
-**Sobre a pedaleira agora:** os slots 9–41 têm os presets dele e os **61–125 têm a bancada de teste**. O backup do projeto (`dzh/backup/`, 11/12 às 02h17) é **anterior** a isso. Por isso o passo 2 é obrigatório.
+**Sobre a pedaleira agora:** os slots 9–42 têm os presets dele e os **61–128 têm a bancada de teste**. O backup de 13/12 às 04h33 (`dzh/backup/`) já inclui tudo isso. Os slots **43–60 são livres no projeto, mas ainda têm presets de fábrica** (conferido no backup de 13/12); os **129–159** estão vazios (`USER PRESET`) e servem para teste.
 
 ## 1. Preparar
-- [ ] No Ubuntu: `git push` (você).
-- [ ] No Windows: `git clone` do repositório. Se a pasta já existir, veja o `git status` antes do `git pull`.
-- [ ] Node.js instalado e `start.cmd` abrindo o app ([start.md](../start.md#windows-11)).
-- [ ] M-EFCS aberto e conectado pela USB. **A pasta `Downloads/` não vai no git:** use o que já está no Windows ou baixe em [m-vave.com](https://www.m-vave.com/download.html). Anote a versão (a última conferida é a de 04/12/2026).
+- [x] No Ubuntu: `git push` (você).
+- [x] No Windows: `git clone` do repositório. Se a pasta já existir, veja o `git status` antes do `git pull`.
+- [x] Node.js instalado e `start.cmd` abrindo o app ([start.md](../start.md#windows-11)).
+- [x] M-EFCS aberto e conectado pela USB. **A pasta `Downloads/` não vai no git:** use o que já está no Windows ou baixe em [m-vave.com](https://www.m-vave.com/download.html). Anote a versão (a última conferida é a de 04/12/2026).
 - [ ] **Não conectou?** A atualização KB5077181 do Windows 11 quebrou o USB MIDI de alguns usuários ([12](12-firmware-historico.md)). Feche também outros programas que usem MIDI.
 
-**Não vão no git:** os áudios das músicas, as gravações da bancada e as suas gravações secas. A aba **Escutar** fica sem som no Windows; isso é esperado. Os scripts de `referencias/` só rodam no Ubuntu.
+**Não vão no git:** os áudios das músicas, as gravações da bancada e as suas gravações secas. A aba **Escutar** fica sem som até as músicas serem baixadas aqui. Desde 13/12/2026 os scripts de `referencias/` são feitos para os dois sistemas ([21](21-escuta-e-referencias.md)).
 
 ## 2. Backup (antes de qualquer importação)
-- [ ] M-EFCS → **Share all presets**, com data e hora no nome.
-- [ ] App → **Pedaleira** → **Guardar como backup atual**.
+- [x] M-EFCS → **Share all presets**, com data e hora no nome.
+- [x] App → **Pedaleira** → **Guardar como backup atual** (13/12, 03h03; refeito às 04h07 e às 04h33, depois de cada importação).
 
 > O Share all guarda os **presets**. Não temos prova de que ele guarde as **capturas** ❓. O caminho de volta de um amp trocado é o **Factory Restore**, que restaura o conjunto inteiro de amps e caixas.
 
 ## 3. Inventário: só olhar, sem salvar nada
-- [ ] Versão do M-EFCS e do firmware.
+- [x] Versão do M-EFCS e do firmware (13/12: V076). Menu da esquerda: Param, TONE3000, Community, **Import**, AI Tone e Audio separation. O Import fica nesse menu, e não dentro do bloco AMP.
 - [ ] Qual conjunto de amps está carregado. O nosso é o **AM4**: o AMP 21 aparece como `21J800_CL_196`.
 - [ ] As opções do **Import** em AMP, DS e CAB, e os formatos que cada uma aceita.
 - [ ] A aba **TONE3000**: pede login? Dá para filtrar por A2? O arquivo fica salvo no PC? Em qual pasta?
@@ -67,7 +67,7 @@ De 3 a 5 capturas A2 por timbre, sem importar. Os amps vêm da pesquisa já feit
 
 | Prioridade | Timbre | Procurar no TONE3000 |
 |---|---|---|
-| 1 | 042 Coração Valente | Bogner Shiva (lead), Mesa JP-2C (lead), EVH 5150 |
+| 1 | 042 Coração Valente | Bogner Shiva (lead): o amp que venceu os duelos de 13/12. Mesa JP-2C e EVH 5150 perderam |
 | 2 | 017 Rebirth | Bogner Shiva (lead), Mesa JP-2C, PRS Tremonti MT |
 | 3 | Igreja: base, pesado e solo | Marshall JVM, Bogner Ecstasy, Mesa Rectifier |
 | 4 | Igreja: limpo | Fender limpo. Foi o que você mais gostou na escuta (021A) |
@@ -85,14 +85,14 @@ Pelo MIDI conhecido só dá para mexer em 3 knobs. O editor mexe em tudo. Se sou
 - [ ] Preencher "Resultados" abaixo e atualizar o `ESTADO-DO-PROJETO.md`.
 - [ ] Novo **Share all** se algum preset mudou.
 - [ ] `git status` sem nenhum `.nam` na lista, commit e push.
-- [ ] No Ubuntu: `git pull`, copiar as capturas do pendrive e começar pela etapa B1 do [22](22-plano-timbre-automatico.md).
+- [ ] No Ubuntu: `git pull`, copiar as capturas do pendrive e continuar pela lista do [22](22-plano-timbre-automatico.md).
 
 ## Resultados
 *(preencher na sessão)*
 
 | Pergunta | Resposta |
 |---|---|
-| Versão do M-EFCS / firmware | |
+| Versão do M-EFCS / firmware | Programa 3.12.0415 (o do site, de 04/12/2026) / firmware **V076** (o editor mostra "v76") |
 | Formatos aceitos em AMP / DS / CAB | |
 | Onde o TONE3000 salva os arquivos | |
 | Dá para exportar ou restaurar um amp só? | |

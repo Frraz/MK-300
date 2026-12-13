@@ -1,5 +1,6 @@
 // MIDI para a MK300 (USB-MIDI). A pedaleira só recebe. Tabela oficial: docs/10 § MIDI.
 // Toda mensagem enviada vai para o diário de diagnóstico (registro.ts), com o significado.
+import { acharMidi } from '../../shared/aparelho';
 import { pcDoSlot } from '../../shared/medicao';
 import { NOME_MODO, valorCC, valorModoUsb, type EscalaCC, type ModoUsb } from '../../shared/midi-mapa';
 import { espera } from './audio';
@@ -33,7 +34,7 @@ export class Midi {
     catch { throw new Error('O navegador bloqueou o MIDI. No Brave: clique no ícone do cadeado ao lado do endereço → Dispositivos MIDI → Permitir, e recarregue.'); }
     const saidas = [...acesso.outputs.values()];
     registro.evento('midi', 'Portas MIDI de saída: ' + (saidas.map((o) => o.name).join(', ') || 'nenhuma'));
-    const saida = saidas.find((o) => /mk[\s-]?300/i.test(o.name ?? ''));
+    const saida = acharMidi(saidas, (o) => o.name ?? '');
     if (!saida) throw new Error('A porta MIDI da MK300 não apareceu. Confira o cabo USB e recarregue a página.');
     await saida.open();
     registro.evento('midi', `Porta aberta: ${saida.name} (estado ${saida.state}, conexão ${saida.connection})`);

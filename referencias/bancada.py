@@ -2,10 +2,13 @@
 
     python3 referencias/bancada.py            # mostra o que faria
     python3 referencias/bancada.py --gravar   # grava (app aberto em 127.0.0.1:5300)
+    python3 referencias/bancada.py --gravar 126 127 128   # só esses slots
 
 61–64 régua do Preset Vol (cópias do 013 com Preset Vol 20/40/60/80)
 65–68 régua do AMP Level (cópias do 013 com AMP Level 40/60/80/100)
 69–125 três versões (A/B/C) de cada preset de música e de igreja.
+126–128 rodada 2 do 042 (13/12/2026): D, E e F, corrigidas pelo que o usuário ouviu. Nelas KNOB1 = Pres,
+        KNOB2 = Treble e KNOB3 = Bright, do AMP.
 
 Toda versão: KNOB1 = AMP · Gain e KNOB2 = AMP · Treble (0 → 100), para o Claude varrer pelo MIDI
 (CC 46 e 47) sem precisar de outro Import all. Capturas no neutro "como gravadas" (Reso 0, Pres 50,
@@ -200,6 +203,34 @@ def versao(slot, alvo, nome, papel, bpm, ref, letra, amp, cabm, extra):
     }
 
 
+# ------------------------------------------------------------------ rodada 2 (meus-timbres/avaliacoes/2026-12-13-analise.md)
+KNOBS_AGUDO = {"KNOB1": "AMP · Pres 0 → 100", "KNOB2": "AMP · Treble 0 → 100", "KNOB3": "AMP · Bright 0 → 100",
+               "CtrlA": "DS liga/desliga", "CtrlB": "DLY liga/desliga"}
+RODADA2 = [
+    (126, "D", "88BOG_SOLO", "5BOG_57", "a versão A com menos agudo e mais corpo, pelo EQ e pelo High Cut", {
+        "CAB": {"High Cut": "5.5K"}, "EQ": {"200Hz": 6, "400Hz": 4, "800Hz": 2, "1.6kHz": 2, "3.2kHz": -6}}),
+    (127, "E", "88BOG_SOLO", "5BOG_57", "a versão A com menos agudo e mais corpo, direto no amp e no drive", {
+        "CAB": {"High Cut": "6.5K"}, "AMP": {"Bright": 55, "Pres": 40, "Bass": 60}, "DS": {"Bass": 45}}),
+    (128, "F", "67EHV5150_DS", "5BOG_57", "o amp da versão C com a caixa da A, para tirar o abafado", {
+        "CAB": {"High Cut": "6.5K"}, "EQ": {"200Hz": 3}}),
+]
+
+
+def rodada2():
+    out = []
+    for slot, letra, amp, cabm, ideia, mudancas in RODADA2:
+        p = versao(slot, 42, "CV SOLO", "solo", 70, "Coração Valente, solo (cover Paulo Vitor)", letra, amp, cabm, {})
+        for mod, vals in mudancas.items():
+            p["modulos"][mod]["p"].update(vals)
+        p["controles"] = dict(KNOBS_AGUDO)
+        p["tags"].append("rodada 2")
+        p["resumo"] = f"Bancada {letra} do 042 CV SOLO (rodada 2): {ideia}."
+        p["porque"] = ["Rodada 2 (13/12/2026), feita a partir das suas notas: a A (nota 8) estava aguda e fina; a C (nota 6), abafada.",
+                       "Não é preset final: a melhor versão (ajustada) vai para o slot de verdade."]
+        out.append(p)
+    return out
+
+
 def regua(arq):
     p13 = next(p for p in arq["presets"] if p["slot"] == 13)
     out = []
@@ -230,15 +261,18 @@ def montar():
         for letra, amp, cabm, extra in vs:
             lista.append(versao(slot, alvo, nome, papel, bpm, ref, letra, amp, cabm, extra))
             slot += 1
-    assert slot - 1 <= 128, slot
-    return lista
+    assert slot == 126, slot
+    return lista + rodada2()
 
 
 def main():
     lista = montar()
     gravar = "--gravar" in sys.argv
+    so = {int(a) for a in sys.argv[1:] if a.isdigit()}
     erros = 0
     for p in lista:
+        if so and p["slot"] not in so:
+            continue
         if not gravar:
             print(p["slot"], p["nome"], "|", p["resumo"][:90])
             continue
@@ -252,9 +286,11 @@ def main():
         except urllib.error.HTTPError as e:
             erros += 1
             print(p["slot"], p["nome"], "ERRO", e.read().decode()[:400])
+    if not gravar:
+        return
     mapa = {p["slot"]: {"nome": p["nome"], "referencia": p.get("referencia"), "tags": p["tags"]} for p in lista}
-    (RAIZ / "referencias/bancada-mapa.json").write_text(json.dumps(mapa, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{len(lista)} presets, {erros} erros")
+    (RAIZ / "referencias/bancada-mapa.json").write_text(json.dumps(mapa, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+    print(f"{len(so) or len(lista)} presets, {erros} erros")
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 # Fichas de referência (uma por música)
 
 O que a pesquisa achou do equipamento de cada música, como a guitarra separada mede, e como isso vira versões na bancada da MK-300.
-O processo está no [doc 21](../../docs/21-escuta-e-referencias.md). O que não tem prova firme leva ❓.
+O passo a passo está no [doc 24](../../docs/24-da-musica-ao-preset.md) e as ferramentas no [doc 21](../../docs/21-escuta-e-referencias.md). O que não tem prova firme leva ❓.
 
 | Preset | Ficha |
 |---|---|

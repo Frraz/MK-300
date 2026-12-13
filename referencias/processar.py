@@ -1,7 +1,8 @@
 """Baixa as referências de referencias.json e separa a guitarra (Demucs htdemucs_6s).
 
-Rodar (ambiente em /opt/mk300-audio, porque o /home está cheio):
-    /opt/mk300-audio/venv/bin/python -I referencias/processar.py [chave ...]
+Rodar com o Python do ambiente de áudio (docs/21; a pasta de cada sistema está em plataforma.py):
+    /opt/mk300-audio/venv/bin/python -I referencias/processar.py [chave ...]          # Ubuntu
+    C:/mk300-audio/venv/Scripts/python.exe -I referencias/processar.py [chave ...]    # Windows
 
 Saída em referencias/audio/<chave>/ (fora do git, só para uso pessoal):
     mix.wav      a música inteira, 44,1 kHz estéreo
@@ -9,7 +10,6 @@ Saída em referencias/audio/<chave>/ (fora do git, só para uso pessoal):
     resto.wav    todo o resto (bateria, baixo, voz...)
 """
 import json
-import os
 import shutil
 import subprocess
 import sys
@@ -18,10 +18,11 @@ from pathlib import Path
 import imageio_ffmpeg
 
 RAIZ = Path(__file__).resolve().parent
+sys.path.insert(0, str(RAIZ))
+from plataforma import ENV, binario  # noqa: E402
+
 AUDIO = RAIZ / "audio"
-VENV = Path("/opt/mk300-audio/venv/bin")
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
-ENV = dict(os.environ, TORCH_HOME="/opt/mk300-audio/torch", XDG_CACHE_HOME="/opt/mk300-audio/cache")
 
 
 def rodar(cmd):
@@ -35,7 +36,7 @@ def baixar(ref, pasta):
         return mix
     bruto = pasta / "bruto"
     bruto.mkdir(parents=True, exist_ok=True)
-    rodar([VENV / "yt-dlp", "--no-warnings", "--no-playlist", "-f", "bestaudio",
+    rodar([binario("yt-dlp"), "--no-warnings", "--no-playlist", "-f", "bestaudio",
            "-o", str(bruto / "original.%(ext)s"), "https://www.youtube.com/watch?v=" + ref["id"]])
     original = next(bruto.iterdir())
     rodar([FFMPEG, "-hide_banner", "-loglevel", "error", "-y", "-i", original,
@@ -49,7 +50,7 @@ def separar(mix, pasta):
     if guitarra.exists():
         return
     saida = pasta / "demucs"
-    rodar([VENV / "python", "-I", "-m", "demucs", "-n", "htdemucs_6s", "--two-stems", "guitar",
+    rodar([binario("python"), "-I", "-m", "demucs", "-n", "htdemucs_6s", "--two-stems", "guitar",
            "-j", "2", "-o", saida, mix])
     feito = saida / "htdemucs_6s" / "mix"
     shutil.move(feito / "guitar.wav", guitarra)

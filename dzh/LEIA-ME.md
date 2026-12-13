@@ -17,7 +17,7 @@ Não existe "importar só alguns". O "vários de uma vez" do app é um **Import 
 > **Regra:** faça o Share all **logo antes** de montar o arquivo completo.
 
 ## O que cada pasta guarda
-O app guarda **só o necessário** (desde 11/12/2026): a fábrica, o estado atual da pedaleira e o último arquivo montado. Versões antigas vão para a **Lixeira** do Ubuntu e continuam no histórico do git.
+O app guarda **só o necessário** (desde 11/12/2026): a fábrica, o estado atual da pedaleira e o último arquivo montado. Versões antigas vão para a **Lixeira** (no Windows, a pasta `dzh/.lixeira/`, fora do git) e continuam no histórico do git.
 
 | Pasta | O que é |
 |---|---|
@@ -41,4 +41,5 @@ O app guarda **só o necessário** (desde 11/12/2026): a fábrica, o estado atua
 
 ## Histórico
 - **08/12/2026:** o lote foi provado. O Share all feito depois do Import all tinha os slots 9, 13, 15 e 17 **idênticos, byte a byte,** ao que o app gerou (os dois arquivos estão em `referencia/prova-lote/`). Os Testes A, B e C (`amostras/40–42`) destravaram Pan, LED roxo, drives MW, Dtype/Duck/Analog Stereo, Shimmer, Plate, as notas de Time, CtrlA/CtrlB e Pedal 1 B. A V076 **não tem 1/4D**.
+- **13/12/2026:** primeiros lotes pelo Windows: 126–128 (04h07) e 042 (04h33). Nos dois, o Share all seguinte voltou **idêntico, byte a byte,** ao arquivo do app.
 - **11/12/2026:** a pasta passou a guardar só o atual. Os backups antigos e os arquivos gerados saíram (Lixeira e git).

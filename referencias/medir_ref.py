@@ -1,6 +1,6 @@
 """Mede a guitarra separada de cada referência (referencias/audio/<chave>/guitarra.wav).
 
-    /opt/mk300-audio/venv/bin/python -I referencias/medir_ref.py [chave ...]
+    <python do ambiente, ver plataforma.py> -I referencias/medir_ref.py [chave ...]
 
 1. Linha do tempo em janelas de 3 s: nível da guitarra, quanto ela domina a mix,
    crest (pico/RMS: distorção comprime, limpo tem crest alto), centróide, grave
@@ -19,7 +19,9 @@ import numpy as np
 
 RAIZ = Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ.parent / "medicao"))
+sys.path.insert(0, str(RAIZ))
 from medir import FAIXAS, TERCOS, ler_wav, lufs  # noqa: E402
+import plataforma  # noqa: E402,F401  (acentos no terminal do Windows)
 
 JANELA, PASSO = 3.0, 1.5
 
@@ -175,7 +177,7 @@ def main():
             tipos[o["tipo"]] = tipos.get(o["tipo"], 0) + 1
         saida = {"chave": ref["chave"], "musica": ref["musica"], "versao": ref["versao"],
                  "trechos_automaticos": auto, "trechos": medidas, "tipos": tipos, "linha_do_tempo": tl}
-        (destino / f"{ref['chave']}.json").write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")
+        (destino / f"{ref['chave']}.json").write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
         print(f"== {ref['chave']} ({ref['versao']}) tipos: {tipos}")
         for k, m in medidas.items():
             if m:

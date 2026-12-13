@@ -1,8 +1,12 @@
 # M-VAVE MK-300: guia completo e estúdio de presets
 
-Projeto pessoal para **usar a MK-300 e criar timbres** para igreja/ao vivo, estudo e gravação. Tem duas partes:
+Projeto pessoal para **usar a MK-300 e criar timbres** para igreja/ao vivo, estudo e gravação.
+
+**Objetivo:** receber uma música e criar o preset dela sozinho. O que já funciona e o que falta está no [24](docs/24-da-musica-ao-preset.md).
+
+Tem duas partes:
 - um **guia** em Markdown, nesta pasta;
-- um **app** local, que edita, gera, mede e compara os presets.
+- um **app** local, que edita, gera, mede e compara os presets, com scripts de áudio em `referencias/`.
 
 Firmware de referência: **V076 (23/11/2026)**. Editor: **M-EFCS de 04/12/2026** (em `Downloads/`).
 
@@ -20,7 +24,7 @@ O app abre em http://127.0.0.1:5300 e tem estas abas:
 | **Comparar** | Dois presets lado a lado |
 | **Pedaleira** | Gera os arquivos para o **Import all** do M-EFCS e lê o que está na pedaleira para comparar com as fichas ([19](docs/19-formato-dzh.md)) |
 | **Medir** | Grava a guitarra e mede o volume e o equilíbrio tonal de cada preset pela USB; o app comanda a pedaleira por MIDI ([20](docs/20-medicao-dos-presets.md)) |
-| **Escutar** | Toca a guitarra da música de referência e as versões da bancada no mesmo volume, às cegas se quiser, e guarda as suas notas ([21](docs/21-escuta-e-referencias.md)) |
+| **Escutar** | Toca a guitarra da música de referência e as versões da bancada no mesmo volume, às cegas se quiser, pergunta "1 ou 2?" e guarda as suas respostas ([21](docs/21-escuta-e-referencias.md)) |
 | **Base V076** | Todos os modelos e parâmetros do firmware, com o grau de certeza |
 | **Ajustes** | O que cada opção do GLOB e do preset faz |
 | **Guia** | Estes documentos, com busca (**Ctrl+K**) |
@@ -68,8 +72,9 @@ O app abre em http://127.0.0.1:5300 e tem estas abas:
 | [15 · Guia de criação de timbres](docs/15-guia-criacao-de-timbres.md) | Método passo a passo e receitas (clean, worship, pentecostal, drive, solo…) |
 | [20 · Medição dos presets](docs/20-medicao-dos-presets.md) | A aba Medir: volume e equilíbrio tonal medidos pela USB |
 | [21 · Escuta e referências](docs/21-escuta-e-referencias.md) | Guitarra separada das músicas, bancada de versões medida sozinha e a aba Escutar |
-| [22 · Plano do timbre automático](docs/22-plano-timbre-automatico.md) | Próximos passos: frase igual à da música, medida provada e busca automática |
+| [22 · Plano do timbre automático](docs/22-plano-timbre-automatico.md) | O que falta construir: medida provada e busca automática |
 | [23 · Sessão no Windows](docs/23-sessao-windows-nam.md) | Roteiro do M-EFCS: backup, slots livres, capturas NAM e o que anotar |
+| [24 · Da música ao preset](docs/24-da-musica-ao-preset.md) | **A receita completa**: do link da música ao preset na pedaleira, o que já se sabe e o que falta automatizar |
 
 ### Referência
 | Doc | Conteúdo |
@@ -107,7 +112,7 @@ MK-300/
 │  └─ referencia/            ←   presets de fábrica, molde-base e prova-lote/
 ├─ medicao/                  ← gravações e resultados da aba Medir (os .wav ficam fora do git)
 ├─ referencias/              ← músicas de referência: links, scripts (baixar, separar a guitarra, medir a bancada) e medidas;
-│                               o áudio fica em referencias/audio → /opt/mk300-audio (fora do git)
+│                               o áudio fica em referencias/audio → pasta do ambiente, no docs/21 (fora do git)
 ├─ global-eq/                ← um Global EQ por lugar (fone, igreja, amp)
 ├─ docs/                     ← o guia; docs/base-de-dados/ = banco V076 (fonte: definicoes.js)
 ├─ templates/                ← fichas para copiar e preencher

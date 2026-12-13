@@ -39,7 +39,7 @@ describe('API local', () => {
   it('GET /api/dados devolve presets e estado vazio', async () => {
     const r = await chamar('GET', '/api/dados');
     expect(r.status).toBe(200);
-    expect(r.json.presets.presets.filter((p: { categoria: string }) => p.categoria !== 'bancada').length).toBe(42);
+    expect(r.json.presets.presets.filter((p: { categoria: string }) => p.categoria !== 'bancada').length).toBe(43);
     expect(r.json.estado.notas).toEqual({});
   });
 

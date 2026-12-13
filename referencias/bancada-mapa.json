@@ -575,5 +575,35 @@
    "alvo 024",
    "limpo"
   ]
+ },
+ "126": {
+  "nome": "042D BOG_",
+  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "tags": [
+   "bancada",
+   "alvo 042",
+   "solo",
+   "rodada 2"
+  ]
+ },
+ "127": {
+  "nome": "042E BOG_",
+  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "tags": [
+   "bancada",
+   "alvo 042",
+   "solo",
+   "rodada 2"
+  ]
+ },
+ "128": {
+  "nome": "042F EHV5",
+  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "tags": [
+   "bancada",
+   "alvo 042",
+   "solo",
+   "rodada 2"
+  ]
  }
 }

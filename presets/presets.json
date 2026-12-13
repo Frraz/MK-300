@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-12-12T03:18:07.062Z",
+  "atualizado": "2026-12-13T07:29:59.873Z",
   "categorias": {
     "fabrica": {
       "nome": "Fábrica",
@@ -5290,6 +5290,146 @@
         }
       ],
       "afinacao": "❓ Hipótese da análise: as notas graves mais tocadas são D#/Eb e a afinação está ~11 cents abaixo do A=440. Se a música estiver em Eb standard (meio tom abaixo), afine a guitarra meio tom abaixo para tocar as mesmas formas do vídeo"
+    },
+    {
+      "slot": 42,
+      "nome": "CV SOLO",
+      "led": "vermelho",
+      "categoria": "igreja",
+      "tags": [
+        "igreja",
+        "solo",
+        "Coração Valente",
+        "Bogner"
+      ],
+      "resumo": "Solo de \"Coração Valente\": cantado, encorpado e sem agudo ardido. Escolhido por você às cegas, entre quatro versões.",
+      "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+      "vol": 26,
+      "pan": "C",
+      "bpm": 70,
+      "modulos": {
+        "FX": {
+          "on": false
+        },
+        "MOD": {
+          "on": false
+        },
+        "DLY": {
+          "on": true,
+          "modelo": "Analog Stereo",
+          "p": {
+            "Time": "1/4",
+            "Fb": 28,
+            "Mix": 20,
+            "Sync": "On"
+          }
+        },
+        "WAH": {
+          "on": false,
+          "modelo": "Cry-Wah",
+          "p": {
+            "Gain": 60,
+            "Level": 60
+          }
+        },
+        "EQ": {
+          "on": true,
+          "modelo": "Guitar EQ 6",
+          "p": {
+            "100Hz": 0,
+            "200Hz": 6,
+            "400Hz": 4,
+            "800Hz": 2,
+            "1.6kHz": 2,
+            "3.2kHz": -6
+          }
+        },
+        "VOL": {
+          "on": true,
+          "modelo": "VOL",
+          "p": {
+            "VOL": 100
+          }
+        },
+        "GATE": {
+          "on": true,
+          "modelo": "AI Gate",
+          "p": {
+            "Gate": 25,
+            "Bias": 0,
+            "Detect": "Input"
+          }
+        },
+        "DS": {
+          "on": true,
+          "modelo": "2TS8",
+          "p": {
+            "Gain": 15,
+            "Level": 90,
+            "Bass": 35,
+            "Middle": 65,
+            "Treble": 50,
+            "Reso": 0,
+            "Pres": 50,
+            "Bright": 100
+          }
+        },
+        "REV": {
+          "on": true,
+          "modelo": "Hall",
+          "p": {
+            "Decay": 45,
+            "Mix": 15
+          }
+        },
+        "AMP": {
+          "on": true,
+          "modelo": "88BOG_SOLO",
+          "p": {
+            "Gain": 70,
+            "Level": 50,
+            "Bass": 50,
+            "Middle": 62,
+            "Treble": 55,
+            "Reso": 0,
+            "Pres": 50,
+            "Bright": 85
+          }
+        },
+        "CAB": {
+          "on": true,
+          "modelo": "5BOG_57",
+          "p": {
+            "Level": 80,
+            "Low Cut": 100,
+            "High Cut": "5.5K"
+          }
+        }
+      },
+      "porque": [
+        "Bogner Shiva lead com TS8 (Gain 15, médio 65): foi o amp que você achou mais parecido com a música.",
+        "Na primeira versão faltava corpo e sobrava agudo. O High Cut 5.5K na caixa e o EQ (200 Hz +6, 3.2 kHz −6) corrigiram isso.",
+        "Venceu os 5 duelos de 13/12/2026 sem você ver os nomes, inclusive contra versões com ainda menos agudo.",
+        "Preset Vol 26: estimado para soar no volume do 040 AD SOLO. Confira de ouvido."
+      ],
+      "ajustes": [
+        [
+          "Ainda ardido no seu fone",
+          "AMP Treble 55 → 45"
+        ],
+        [
+          "Fino",
+          "EQ 100Hz +2"
+        ],
+        [
+          "Solo some na banda",
+          "Preset Vol 31 ou EQ 800Hz +4"
+        ],
+        [
+          "Muito ambiente",
+          "KNOB2 (REV Mix) 10 e KNOB3 (DLY Mix) 12"
+        ]
+      ]
     },
     {
       "slot": 61,
@@ -13002,6 +13142,387 @@
       },
       "porque": [
         "Versão de teste da bancada (12/12/2026): o Claude mede pelo re-amp (varrendo KNOB1 = ganho e KNOB2 = agudo) e compara com a guitarra separada da referência. Depois você escuta e dá nota na aba Escutar.",
+        "Não é preset final: a melhor versão (ajustada) vai para o slot de verdade."
+      ]
+    },
+    {
+      "slot": 126,
+      "nome": "042D BOG_",
+      "led": "ciano",
+      "categoria": "bancada",
+      "tags": [
+        "bancada",
+        "alvo 042",
+        "solo",
+        "rodada 2"
+      ],
+      "resumo": "Bancada D do 042 CV SOLO (rodada 2): a versão A com menos agudo e mais corpo, pelo EQ e pelo High Cut.",
+      "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+      "vol": 30,
+      "pan": "C",
+      "bpm": 70,
+      "modulos": {
+        "FX": {
+          "on": false
+        },
+        "MOD": {
+          "on": false
+        },
+        "DLY": {
+          "on": true,
+          "modelo": "Analog Stereo",
+          "p": {
+            "Time": "1/4",
+            "Fb": 28,
+            "Mix": 20,
+            "Sync": "On"
+          }
+        },
+        "WAH": {
+          "on": false,
+          "modelo": "Cry-Wah",
+          "p": {
+            "Gain": 60,
+            "Level": 60
+          }
+        },
+        "EQ": {
+          "on": true,
+          "modelo": "Guitar EQ 6",
+          "p": {
+            "100Hz": 0,
+            "200Hz": 6,
+            "400Hz": 4,
+            "800Hz": 2,
+            "1.6kHz": 2,
+            "3.2kHz": -6
+          }
+        },
+        "VOL": {
+          "on": true,
+          "modelo": "VOL",
+          "p": {
+            "VOL": 100
+          }
+        },
+        "GATE": {
+          "on": true,
+          "modelo": "AI Gate",
+          "p": {
+            "Gate": 25,
+            "Bias": 0,
+            "Detect": "Input"
+          }
+        },
+        "DS": {
+          "on": true,
+          "modelo": "2TS8",
+          "p": {
+            "Gain": 15,
+            "Level": 90,
+            "Bass": 35,
+            "Middle": 65,
+            "Treble": 50,
+            "Reso": 0,
+            "Pres": 50,
+            "Bright": 100
+          }
+        },
+        "REV": {
+          "on": true,
+          "modelo": "Hall",
+          "p": {
+            "Decay": 45,
+            "Mix": 15
+          }
+        },
+        "AMP": {
+          "on": true,
+          "modelo": "88BOG_SOLO",
+          "p": {
+            "Gain": 70,
+            "Level": 50,
+            "Bass": 50,
+            "Middle": 62,
+            "Treble": 55,
+            "Reso": 0,
+            "Pres": 50,
+            "Bright": 85
+          }
+        },
+        "CAB": {
+          "on": true,
+          "modelo": "5BOG_57",
+          "p": {
+            "Level": 80,
+            "Low Cut": 100,
+            "High Cut": "5.5K"
+          }
+        }
+      },
+      "controles": {
+        "KNOB1": "AMP · Pres 0 → 100",
+        "KNOB2": "AMP · Treble 0 → 100",
+        "KNOB3": "AMP · Bright 0 → 100",
+        "CtrlA": "DS liga/desliga",
+        "CtrlB": "DLY liga/desliga"
+      },
+      "porque": [
+        "Rodada 2 (13/12/2026), feita a partir das suas notas: a A (nota 8) estava aguda e fina; a C (nota 6), abafada.",
+        "Não é preset final: a melhor versão (ajustada) vai para o slot de verdade."
+      ]
+    },
+    {
+      "slot": 127,
+      "nome": "042E BOG_",
+      "led": "ciano",
+      "categoria": "bancada",
+      "tags": [
+        "bancada",
+        "alvo 042",
+        "solo",
+        "rodada 2"
+      ],
+      "resumo": "Bancada E do 042 CV SOLO (rodada 2): a versão A com menos agudo e mais corpo, direto no amp e no drive.",
+      "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+      "vol": 30,
+      "pan": "C",
+      "bpm": 70,
+      "modulos": {
+        "FX": {
+          "on": false
+        },
+        "MOD": {
+          "on": false
+        },
+        "DLY": {
+          "on": true,
+          "modelo": "Analog Stereo",
+          "p": {
+            "Time": "1/4",
+            "Fb": 28,
+            "Mix": 20,
+            "Sync": "On"
+          }
+        },
+        "WAH": {
+          "on": false,
+          "modelo": "Cry-Wah",
+          "p": {
+            "Gain": 60,
+            "Level": 60
+          }
+        },
+        "EQ": {
+          "on": true,
+          "modelo": "Guitar EQ 6",
+          "p": {
+            "100Hz": 0,
+            "200Hz": 0,
+            "400Hz": 0,
+            "800Hz": 0,
+            "1.6kHz": 0,
+            "3.2kHz": 0
+          }
+        },
+        "VOL": {
+          "on": true,
+          "modelo": "VOL",
+          "p": {
+            "VOL": 100
+          }
+        },
+        "GATE": {
+          "on": true,
+          "modelo": "AI Gate",
+          "p": {
+            "Gate": 25,
+            "Bias": 0,
+            "Detect": "Input"
+          }
+        },
+        "DS": {
+          "on": true,
+          "modelo": "2TS8",
+          "p": {
+            "Gain": 15,
+            "Level": 90,
+            "Bass": 45,
+            "Middle": 65,
+            "Treble": 50,
+            "Reso": 0,
+            "Pres": 50,
+            "Bright": 100
+          }
+        },
+        "REV": {
+          "on": true,
+          "modelo": "Hall",
+          "p": {
+            "Decay": 45,
+            "Mix": 15
+          }
+        },
+        "AMP": {
+          "on": true,
+          "modelo": "88BOG_SOLO",
+          "p": {
+            "Gain": 70,
+            "Level": 50,
+            "Bass": 60,
+            "Middle": 62,
+            "Treble": 55,
+            "Reso": 0,
+            "Pres": 40,
+            "Bright": 55
+          }
+        },
+        "CAB": {
+          "on": true,
+          "modelo": "5BOG_57",
+          "p": {
+            "Level": 80,
+            "Low Cut": 100,
+            "High Cut": "6.5K"
+          }
+        }
+      },
+      "controles": {
+        "KNOB1": "AMP · Pres 0 → 100",
+        "KNOB2": "AMP · Treble 0 → 100",
+        "KNOB3": "AMP · Bright 0 → 100",
+        "CtrlA": "DS liga/desliga",
+        "CtrlB": "DLY liga/desliga"
+      },
+      "porque": [
+        "Rodada 2 (13/12/2026), feita a partir das suas notas: a A (nota 8) estava aguda e fina; a C (nota 6), abafada.",
+        "Não é preset final: a melhor versão (ajustada) vai para o slot de verdade."
+      ]
+    },
+    {
+      "slot": 128,
+      "nome": "042F EHV5",
+      "led": "ciano",
+      "categoria": "bancada",
+      "tags": [
+        "bancada",
+        "alvo 042",
+        "solo",
+        "rodada 2"
+      ],
+      "resumo": "Bancada F do 042 CV SOLO (rodada 2): o amp da versão C com a caixa da A, para tirar o abafado.",
+      "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+      "vol": 30,
+      "pan": "C",
+      "bpm": 70,
+      "modulos": {
+        "FX": {
+          "on": false
+        },
+        "MOD": {
+          "on": false
+        },
+        "DLY": {
+          "on": true,
+          "modelo": "Analog Stereo",
+          "p": {
+            "Time": "1/4",
+            "Fb": 28,
+            "Mix": 20,
+            "Sync": "On"
+          }
+        },
+        "WAH": {
+          "on": false,
+          "modelo": "Cry-Wah",
+          "p": {
+            "Gain": 60,
+            "Level": 60
+          }
+        },
+        "EQ": {
+          "on": true,
+          "modelo": "Guitar EQ 6",
+          "p": {
+            "100Hz": 0,
+            "200Hz": 3,
+            "400Hz": 0,
+            "800Hz": 0,
+            "1.6kHz": 0,
+            "3.2kHz": 0
+          }
+        },
+        "VOL": {
+          "on": true,
+          "modelo": "VOL",
+          "p": {
+            "VOL": 100
+          }
+        },
+        "GATE": {
+          "on": true,
+          "modelo": "AI Gate",
+          "p": {
+            "Gate": 25,
+            "Bias": 0,
+            "Detect": "Input"
+          }
+        },
+        "DS": {
+          "on": true,
+          "modelo": "2TS8",
+          "p": {
+            "Gain": 15,
+            "Level": 90,
+            "Bass": 35,
+            "Middle": 65,
+            "Treble": 50,
+            "Reso": 0,
+            "Pres": 50,
+            "Bright": 100
+          }
+        },
+        "REV": {
+          "on": true,
+          "modelo": "Hall",
+          "p": {
+            "Decay": 45,
+            "Mix": 15
+          }
+        },
+        "AMP": {
+          "on": true,
+          "modelo": "67EHV5150_DS",
+          "p": {
+            "Gain": 70,
+            "Level": 50,
+            "Bass": 50,
+            "Middle": 62,
+            "Treble": 55,
+            "Reso": 0,
+            "Pres": 50,
+            "Bright": 85
+          }
+        },
+        "CAB": {
+          "on": true,
+          "modelo": "5BOG_57",
+          "p": {
+            "Level": 80,
+            "Low Cut": 100,
+            "High Cut": "6.5K"
+          }
+        }
+      },
+      "controles": {
+        "KNOB1": "AMP · Pres 0 → 100",
+        "KNOB2": "AMP · Treble 0 → 100",
+        "KNOB3": "AMP · Bright 0 → 100",
+        "CtrlA": "DS liga/desliga",
+        "CtrlB": "DLY liga/desliga"
+      },
+      "porque": [
+        "Rodada 2 (13/12/2026), feita a partir das suas notas: a A (nota 8) estava aguda e fina; a C (nota 6), abafada.",
         "Não é preset final: a melhor versão (ajustada) vai para o slot de verdade."
       ]
     },

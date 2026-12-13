@@ -1,4 +1,4 @@
-# 042 CV SOLO (novo) · "Coração Valente" (Anderson Freire), solo cover de Paulo Vitor
+# 042 CV SOLO · "Coração Valente" (Anderson Freire), solo cover de Paulo Vitor
 
 **Referência:** `ECfD9nW4ClA`, o seu **alvo nº 1 de solo de igreja** ("incrivelmente bonito, esse tom de guitarra"). O vídeo inteiro (69 s) é o solo. A descrição não fala do equipamento.
 
@@ -19,3 +19,5 @@
 
 Todas com TS8 (Gain 15, Middle 65), Low Cut 100, High Cut 8.0K, delay Analog Stereo 1/4 (Mix 20) e Hall (Mix 15).
 O 040 AD SOLO e o 023 IG LEAD também miram esse som.
+
+**Escolhida (13/12/2026):** a versão **D** (slot 126), a A com High Cut 5.5K e EQ com mais corpo e menos agudo. Virou o preset **042 CV SOLO**. Veja a [análise](../avaliacoes/2026-12-13-analise.md).

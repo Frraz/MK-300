@@ -1,10 +1,10 @@
 // Motor de áudio da aba Medir: grava a entrada USB da MK300 e toca na saída USB dela, no mesmo relógio.
 // Nada da guitarra vai para a saída (em Resample isso viraria realimentação).
+import { acharSom } from '../../shared/aparelho';
 import type { Audio } from '../../shared/analise-audio';
 import { registro, resumoAudio } from './registro';
 
 const SR = 44100;
-const NOME_MK300 = /mk[\s-]?300|jieli/i;
 
 // AudioWorklet que entrega as amostras em blocos de 2048 e o pico/RMS para o medidor.
 const WORKLET = `
@@ -37,13 +37,16 @@ export interface Diagnostico { taxa: number; canais: number; ec: boolean; ns: bo
 
 export const espera = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+// 'default' e 'communications' são atalhos do navegador para outro aparelho da lista
+const daMk300 = (l: MediaDeviceInfo[]) => acharSom(l.filter((d) => d.deviceId !== 'default' && d.deviceId !== 'communications'), (d) => d.label);
+
 export async function acharDispositivos(): Promise<Dispositivos> {
   const l = await navigator.mediaDevices.enumerateDevices();
   const entradas = l.filter((d) => d.kind === 'audioinput'), saidas = l.filter((d) => d.kind === 'audiooutput');
   return {
     entradas, saidas,
-    entrada: entradas.find((d) => NOME_MK300.test(d.label) && d.deviceId !== 'default') ?? null,
-    saida: saidas.find((d) => NOME_MK300.test(d.label) && d.deviceId !== 'default') ?? null,
+    entrada: daMk300(entradas),
+    saida: daMk300(saidas),
   };
 }
 

@@ -1,5 +1,7 @@
 # 15 · Guia de criação de timbres
 
+> **Quer imitar uma música?** Siga a receita do [24](24-da-musica-ao-preset.md), que compara com a guitarra da gravação. Este doc serve para timbres de uso geral e para o ponto de partida.
+
 > As receitas são **pontos de partida**. Valores de 0 a 100, salvo indicação. Ajuste ao ouvido, à guitarra e ao lugar.
 > **Regra desde 07/12/2026: todo preset é conferido contra a [base de dados V076 (doc 18)](18-base-de-dados-mk300.md)** antes de ir para a pedaleira. Só usar modelos e nomes de parâmetro que aparecem lá, escritos como na tela; itens marcados ❓ precisam de confirmação na tela. As fichas em `meus-timbres/` passam pelo validador:
 > Os presets dos bancos ficam em `presets/presets.json` e são editados no **app** ([start.md](../start.md)): o editor valida cada um ao vivo contra a base V076 (modelo, nome e formato de cada parâmetro) e **não deixa salvar com erro**. Fichas feitas à mão: `docs/base-de-dados/validar.js` → precisa dar **0 erro(s)**.
@@ -88,6 +90,17 @@ O som de congresso e de DVD ao vivo: guitarra **presente e forte**, médio na fr
 - **Ambiente:** Plate curto na base (Mix 10–12). No solo, delay de **1/4** audível (Fb 30, Mix 20) e Hall médio.
 - **Clean "com um fio de drive":** Twin hot (`18FD_CH1_HOT`, Gain 35) com TS-9 de Gain 0 sempre ligado.
 - **Prontos:** banco 10 (037 AD CLEAN · 038 AD BASE · 039 AD PESADO · 040 AD SOLO).
+
+### 8. Solo cantado de louvor ("Coração Valente")
+É o som que você escolheu sem ver os nomes, em 13/12/2026 ([análise](../meus-timbres/avaliacoes/2026-12-13-analise.md)).
+- **DS:** `2TS8` · Gain 15 · Level 90 · Bass 35 · Middle 65 · Treble 50 · Reso 0 · Pres 50 · Bright 100.
+- **AMP:** `88BOG_SOLO` · Gain 70 · Level 50 · Bass 50 · Middle 62 · Treble 55 · Reso 0 · Pres 50 · Bright 85.
+- **CAB:** `5BOG_57` · Level 80 · Low Cut 100 · **High Cut 5.5K**.
+- **EQ:** 200 Hz +6 · 400 Hz +4 · 800 Hz +2 · 1.6 kHz +2 · **3.2 kHz −6**. Dá corpo e tira o ardido.
+- **GATE:** AI Gate 25.
+- **Ambiente:** delay Analog Stereo de 1/4 (Fb 28, Mix 20) e Hall (Decay 45, Mix 15).
+- **Pronto:** 042 CV SOLO, com Preset Vol 26.
+
 ## Calibrado no meu equipamento
 
 > Lições da revisão de ouvido de 08/12/2026: presets 9–36 tocados na superstrat (humbucker na ponte, mini humbuckers no meio e no braço), ouvidos no fone. Notas por preset no app; transcrição em `meus-timbres/avaliacoes/`. **Valem mais que as receitas genéricas acima.** No PA, confira os volumes de novo.
@@ -100,7 +113,7 @@ O som de congresso e de DVD ao vivo: guitarra **presente e forte**, médio na fr
 | Clean com pad/ambiente | 70 | 024 = 70 |
 | Crunch (igreja / base) | 40–50 | 013 = 40, 022 = 50 |
 | Drive e alto ganho (base, riff) | 20–30 | 014 = 30, 015 = 20, 027 = 25, 029 = 20, 030 = 25 |
-| Lead com drive | 25–40 | 017 = 40, 018 = 40, 025 = 20, 028 = 25 |
+| Lead com drive | 20–40 | 017 = 40, 018 = 40, 025 = 20, 028 = 25 (o 042 entrou com 26, estimado) |
 | Violão (aço) | 30 | 033 = 30, 035 = 30 |
 
 **Chiado no alto ganho.** Os mini humbuckers e o ambiente geram muito ruído com o ganho alto; o 015 chiava até parado.
@@ -115,7 +128,7 @@ O som de congresso e de DVD ao vivo: guitarra **presente e forte**, médio na fr
 > **Nos presets de música e de igreja:**
 > - O ganho é o que a música pede. Ele é conferido contra a guitarra separada da referência: saturação (crest) e espectro (veja [21](21-escuta-e-referencias.md)).
 > - O chiado se resolve com o gate ajustado (AI Gate 25–40), a mão abafando as cordas e o Low Cut do CAB. Não se resolve tirando a distorção.
-> - Nas capturas, Bright alto (85–100, o "como gravada" do doc 07) e o agudo controlado no **High Cut do CAB** (8–9 kHz). Pres/Bright em 40 junto com High Cut 6.5K abafa demais.
+> - Nas capturas, Bright alto (85–100, o "como gravada" do doc 07) e o agudo controlado no **High Cut do CAB** (8–9 kHz). No solo do 042 foi preciso fechar mais, em 5.5K, com o EQ devolvendo o corpo. Pres/Bright em 40 junto com High Cut 6.5K abafa demais.
 >
 > A regra antiga continua para estudo (009–020), onde o silêncio importa mais que a fidelidade.
 

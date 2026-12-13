@@ -48,3 +48,40 @@ Heavy de igreja: power chords pesados e definidos, médio-grave cheio e agudo co
 
 **Fontes:** [Vídeo de referência: "Jó - Rose Nascimento (Cover)", Alef Sousa](https://www.youtube.com/watch?v=ax7Mtadt5Zk) · [Análise espectral do áudio do vídeo (11/12/2026, feita pelo Claude com yt-dlp + numpy)](https://www.youtube.com/watch?v=ax7Mtadt5Zk) · [Fiel Toda Vida (Ao Vivo), Rose Nascimento: Amazon Music](https://music.amazon.com/tracks/B073QSLVMG)
 
+## 042 · CV SOLO (B · LED vermelho)
+
+Solo de "Coração Valente": cantado, encorpado e sem agudo ardido. Escolhido por você às cegas, entre quatro versões.
+
+**Referência:** Coração Valente, solo (cover Paulo Vitor)
+
+**Preset Vol** 26 · **Pan** C · **BPM** 70
+
+| # | Módulo | Ligado? | Modelo (como na tela) | Valores |
+|---|---|---|---|---|
+| 1 | WAH | off | `Cry-Wah` | Gain 60 · Level 60 |
+| 2 | FX | off |  |  |
+| 3 | GATE | **ON** | `AI Gate` | Gate 25 · Bias 0 · Detect Input |
+| 4 | DS | **ON** | `2TS8` | Gain 15 · Level 90 · Bass 35 · Middle 65 · Treble 50 · Reso 0 · Pres 50 · Bright 100 |
+| 5 | AMP | **ON** | `88BOG_SOLO` | Gain 70 · Level 50 · Bass 50 · Middle 62 · Treble 55 · Reso 0 · Pres 50 · Bright 85 |
+| 6 | CAB | **ON** | `5BOG_57` | Level 80 · Low Cut 100 Hz · High Cut 5.5K |
+| 7 | EQ | **ON** | `Guitar EQ 6` | 100Hz 0.0 dB · 200Hz +6.0 dB · 400Hz +4.0 dB · 800Hz +2.0 dB · 1.6kHz +2.0 dB · 3.2kHz -6.0 dB |
+| 8 | MOD | off |  |  |
+| 9 | REV | **ON** | `Hall` | Decay 45 · Mix 15 |
+| 10 | DLY | **ON** | `Analog Stereo` | Time 1/4 · Fb 28 · Mix 20 · Sync On |
+| 11 | VOL | **ON** | `VOL` | VOL 100 |
+
+**Controles:** Pedal 1 A = VOL · 0 → 100 · Pedal 1 B = WAH · Cry-Wah · Value 0 → 100 (pise na ponta para trocar) · KNOB1 = AMP · Gain · KNOB2 = REV · Mix · KNOB3 = DLY · Mix · CtrlA = DS liga/desliga · CtrlB = DLY liga/desliga
+
+**Por que assim**
+- Bogner Shiva lead com TS8 (Gain 15, médio 65): foi o amp que você achou mais parecido com a música.
+- Na primeira versão faltava corpo e sobrava agudo. O High Cut 5.5K na caixa e o EQ (200 Hz +6, 3.2 kHz −6) corrigiram isso.
+- Venceu os 5 duelos de 13/12/2026 sem você ver os nomes, inclusive contra versões com ainda menos agudo.
+- Preset Vol 26: estimado para soar no volume do 040 AD SOLO. Confira de ouvido.
+
+| Se… | Faça |
+|---|---|
+| Ainda ardido no seu fone | AMP Treble 55 → 45 |
+| Fino | EQ 100Hz +2 |
+| Solo some na banda | Preset Vol 31 ou EQ 800Hz +4 |
+| Muito ambiente | KNOB2 (REV Mix) 10 e KNOB3 (DLY Mix) 12 |
+

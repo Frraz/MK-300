@@ -5,8 +5,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { Readable } from 'node:stream';
 import { audio, lufs, pico } from '../shared/analise-audio.ts';
-import { candidatos, embaralhar, ganhoIgualado, LUFS_ESCUTA, type AlvoEscuta } from '../shared/escuta.ts';
-import { criarEscuta, limparAvaliacao } from '../server/escuta-api.ts';
+import { candidatos, embaralhar, emPalavras, faltam, ganhoIgualado, montarDuelos, placar, respondidos, LUFS_ESCUTA, pronto, type AlvoEscuta, type Duelo } from '../shared/escuta.ts';
+import { criarEscuta, limparAvaliacao, limparDuelo } from '../server/escuta-api.ts';
 
 const seno = (amp: number, seg = 3, sr = 44100) => {
   const x = new Float32Array(seg * sr);
@@ -56,6 +56,57 @@ describe('modo às cegas', () => {
   });
 });
 
+describe('frase e ajuste', () => {
+  const comFrase: AlvoEscuta = { ...ALVO, atual: null, versoes: [{ ...ALVO.versoes[0], slot: 99, ajuste: 'g65-t50', frase: 'solo-cantado' }] };
+  it('a nota guarda a versão, a frase e o ajuste ouvidos', () => {
+    const [c] = candidatos(comFrase, false, 1);
+    expect(c.real).toBe('slot:99/solo-cantado/g65-t50');
+    expect(typeof limparAvaliacao({ alvo: 42, real: c.real, nota: 8 })).toBe('object');
+    expect(limparAvaliacao({ alvo: 42, real: 'slot:99/../x', nota: 8 })).toMatch(/inválida/);
+  });
+  it('só está pronto com a música e uma versão neste PC', () => {
+    const ref = { chave: 'x', musica: '', versao: '', trecho: 'solo', crest: 1, guitarra: 'x/g.wav', mix: '', resto: '' };
+    expect(pronto({ ...comFrase, referencias: [{ ...ref, temAudio: true }] })).toBe(true);
+    expect(pronto({ ...comFrase, referencias: [{ ...ref, temAudio: false }] })).toBe(false);
+  });
+});
+
+describe('duelos', () => {
+  const reais = ['slot:99', 'slot:126', 'slot:127', 'slot:128'];
+  it('4 versões dão 6 pares, sem repetir, e os lados variam', () => {
+    for (const semente of [1, 42, 987654321]) {
+      const pares = montarDuelos(reais, semente);
+      expect(new Set(pares.map((p) => [p.lado1, p.lado2].sort().join('|'))).size).toBe(6);
+      expect(pares.every((p) => p.lado1 !== p.lado2)).toBe(true);
+    }
+    const primeiros = new Set(Array.from({ length: 30 }, (_, i) => montarDuelos(reais, i * 7777 + 1)[0].lado1));
+    expect(primeiros.size).toBe(4);
+  });
+  it('continua de onde parou e soma os pontos', () => {
+    const pares = montarDuelos(reais, 5);
+    const feitos: Duelo[] = [
+      { alvo: 42, lado1: 'slot:99', lado2: 'slot:126', escolha: '2' },
+      { alvo: 42, lado1: 'slot:127', lado2: 'slot:126', escolha: 'nao-sei' },
+      { alvo: 17, lado1: 'slot:99', lado2: 'slot:128', escolha: '1' },
+    ];
+    const meus = respondidos(feitos, 42, reais);
+    expect(meus).toHaveLength(2);
+    expect(faltam(pares, meus)).toHaveLength(4);
+    expect(placar(reais, meus)[0]).toEqual({ real: 'slot:126', pontos: 1.5 });
+  });
+  it('recusa resposta, lado ou par inválido', () => {
+    const ok = { alvo: 42, lado1: 'slot:99/solo-cantado/salvo', lado2: 'slot:126/solo-cantado/salvo', escolha: '1' };
+    expect(typeof limparDuelo(ok)).toBe('object');
+    expect(limparDuelo({ ...ok, escolha: '3' })).toMatch(/1, 2 ou não sei/);
+    expect(limparDuelo({ ...ok, lado2: ok.lado1 })).toMatch(/diferentes/);
+    expect(limparDuelo({ ...ok, lado1: '../x' })).toMatch(/inválida/);
+  });
+  it('explica a diferença em palavras simples', () => {
+    expect(emPalavras([-8, -2, -1, 4.5, 9, 3])).toBe('sobra agudo (som ardido); falta corpo (som fino); sobra médio-agudo (som estridente)');
+    expect(emPalavras([0, 1, -1, 2, 0, 3])).toMatch(/bem perto/);
+  });
+});
+
 describe('notas', () => {
   it('recusa versão, alvo ou nota inválidos', () => {
     expect(limparAvaliacao({ alvo: 26, real: '../../etc', nota: 5 })).toMatch(/inválida/);
@@ -98,6 +149,16 @@ describe('API da escuta', () => {
     const r = await chamar('GET', '/api/escuta/manifesto');
     expect(r.json.alvos).toEqual([]);
   });
+  it('o manifesto diz qual áudio está neste PC', async () => {
+    const medidas = path.join(tmp, 'referencias/medidas'), audioDir = path.join(tmp, 'referencias/audio/_bancada');
+    fs.mkdirSync(medidas, { recursive: true });
+    fs.mkdirSync(audioDir, { recursive: true });
+    fs.writeFileSync(path.join(medidas, 'escuta.json'), JSON.stringify({ gerado: 'x', alvos: [ALVO] }));
+    fs.writeFileSync(path.join(audioDir, '075-g90-t50.wav'), '');
+    const { alvos } = (await chamar('GET', '/api/escuta/manifesto')).json;
+    expect(alvos[0].versoes.map((v: { temAudio: boolean }) => v.temAudio)).toEqual([true, false]);
+    expect(alvos[0].atual.temAudio).toBe(false);
+  });
   it('recusa áudio fora da pasta das referências', async () => {
     expect((await chamar('GET', '/api/escuta/audio?arquivo=' + encodeURIComponent('../presets/x.wav'))).status).toBe(400);
     expect((await chamar('GET', '/api/escuta/audio?arquivo=a/b.json')).status).toBe(400);
@@ -110,5 +171,14 @@ describe('API da escuta', () => {
     const dia = await chamar('GET', '/api/escuta/avaliacoes');
     expect(dia.json.avaliacoes[0].nota).toBe(8);
     expect(fs.existsSync(path.join(tmp, 'meus-timbres/avaliacoes', r.json.arquivo.split('/').pop()))).toBe(true);
+  });
+  it('grava o duelo junto das notas e substitui o mesmo par, mesmo com os lados trocados', async () => {
+    const d = { alvo: 26, lado1: 'slot:75', lado2: 'slot:76', escolha: '1' };
+    expect((await chamar('PUT', '/api/escuta/duelo', { ...d, escolha: 'x' })).status).toBe(400);
+    expect((await chamar('PUT', '/api/escuta/duelo', d)).json.total).toBe(1);
+    expect((await chamar('PUT', '/api/escuta/duelo', { ...d, lado1: 'slot:76', lado2: 'slot:75' })).json.total).toBe(1);
+    const dia = (await chamar('GET', '/api/escuta/avaliacoes')).json;
+    expect(dia.duelos).toHaveLength(1);
+    expect(dia.avaliacoes).toHaveLength(1);
   });
 });

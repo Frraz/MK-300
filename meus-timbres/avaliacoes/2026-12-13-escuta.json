@@ -1,0 +1,141 @@
+{
+ "data": "2026-12-13",
+ "avaliacoes": [
+  {
+   "alvo": 42,
+   "real": "slot:99/solo-cantado/g65-t50",
+   "rotulo": "A · 042A BOG_",
+   "cego": false,
+   "nota": 8,
+   "ganho": "certo",
+   "grave": "certo",
+   "medio": "certo",
+   "agudo": "muito",
+   "marcas": [
+    "parece a música",
+    "fino"
+   ],
+   "texto": "Das três opções foi a que eu mais achei parecida",
+   "quando": "2026-12-13T06:51:14.032Z"
+  },
+  {
+   "alvo": 42,
+   "real": "slot:100/solo-cantado/g65-t50",
+   "rotulo": "B · 042B HIGI",
+   "cego": false,
+   "nota": 4,
+   "ganho": null,
+   "grave": "pouco",
+   "medio": "muito",
+   "agudo": "muito",
+   "marcas": [
+    "estridente",
+    "fino"
+   ],
+   "texto": "muito fino, estridente, parece pouco encorpado",
+   "quando": "2026-12-13T06:51:20.290Z"
+  },
+  {
+   "alvo": 42,
+   "real": "slot:101/solo-cantado/g65-t50",
+   "rotulo": "C · 042C EHV5",
+   "cego": false,
+   "nota": 6,
+   "ganho": "certo",
+   "grave": "certo",
+   "medio": "certo",
+   "agudo": "certo",
+   "marcas": [
+    "abafado"
+   ],
+   "texto": "Parece bom mas parece muito abafado, de resto parece ok",
+   "quando": "2026-12-13T06:51:26.441Z"
+  }
+ ],
+ "duelos": [
+  {
+   "alvo": 42,
+   "lado1": "slot:99/solo-cantado/g65-t50",
+   "lado2": "slot:101/solo-cantado/g65-t50",
+   "escolha": "1",
+   "quando": "2026-12-13T07:02:44.477Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:101/solo-cantado/g65-t50",
+   "lado2": "slot:100/solo-cantado/g65-t50",
+   "escolha": "1",
+   "quando": "2026-12-13T07:03:02.711Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:99/solo-cantado/g65-t50",
+   "lado2": "slot:100/solo-cantado/g65-t50",
+   "escolha": "1",
+   "quando": "2026-12-13T07:03:33.571Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:127/solo-cantado/salvo",
+   "lado2": "slot:128/solo-cantado/salvo",
+   "escolha": "1",
+   "quando": "2026-12-13T07:21:19.973Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:126/solo-cantado/salvo",
+   "lado2": "slot:127/solo-cantado/salvo",
+   "escolha": "1",
+   "quando": "2026-12-13T07:21:28.502Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:128/solo-cantado/salvo",
+   "lado2": "slot:99/solo-cantado/salvo",
+   "escolha": "1",
+   "quando": "2026-12-13T07:21:50.524Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:126/solo-cantado/salvo",
+   "lado2": "slot:128/solo-cantado/salvo",
+   "escolha": "1",
+   "quando": "2026-12-13T07:22:02.601Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:127/solo-cantado/salvo",
+   "lado2": "slot:99/solo-cantado/salvo",
+   "escolha": "nao-sei",
+   "quando": "2026-12-13T07:22:15.396Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:126/solo-cantado/salvo",
+   "lado2": "slot:99/solo-cantado/salvo",
+   "escolha": "1",
+   "quando": "2026-12-13T07:22:23.122Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:126/solo-cantado/pres25",
+   "lado2": "slot:126/solo-cantado/treble30",
+   "escolha": "2",
+   "quando": "2026-12-13T07:27:15.289Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:126/solo-cantado/salvo",
+   "lado2": "slot:126/solo-cantado/treble30",
+   "escolha": "1",
+   "quando": "2026-12-13T07:27:32.511Z"
+  },
+  {
+   "alvo": 42,
+   "lado1": "slot:126/solo-cantado/pres25",
+   "lado2": "slot:126/solo-cantado/salvo",
+   "escolha": "2",
+   "quando": "2026-12-13T07:27:52.993Z"
+  }
+ ]
+}

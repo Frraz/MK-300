@@ -1,0 +1,130 @@
+[
+ {
+  "quando": "2026-12-13 04:18",
+  "alvo": 42,
+  "frase": "solo-cantado",
+  "faixas": [
+   "corpo",
+   "médio-grave",
+   "médio",
+   "médio-agudo",
+   "agudo",
+   "chiado"
+  ],
+  "versoes": [
+   {
+    "slot": 99,
+    "nome": "042A BOG_",
+    "nova": 6.6,
+    "antiga": 8.1,
+    "diferenca": [
+     -8.6,
+     -2.8,
+     -1.5,
+     4.8,
+     9.9,
+     7.7
+    ]
+   },
+   {
+    "slot": 126,
+    "nome": "042D BOG_",
+    "nova": 2.8,
+    "antiga": 5.3,
+    "diferenca": [
+     -4.5,
+     -0.4,
+     -0.5,
+     2.8,
+     4.1,
+     1.0
+    ]
+   },
+   {
+    "slot": 127,
+    "nome": "042E BOG_",
+    "nova": 5.4,
+    "antiga": 6.6,
+    "diferenca": [
+     -5.5,
+     -1.9,
+     -1.6,
+     4.7,
+     8.7,
+     6.2
+    ]
+   },
+   {
+    "slot": 128,
+    "nome": "042F EHV5",
+    "nova": 7.3,
+    "antiga": 7.4,
+    "diferenca": [
+     -6.0,
+     3.3,
+     -3.2,
+     -5.7,
+     -6.6,
+     -13.7
+    ]
+   }
+  ]
+ },
+ {
+  "quando": "2026-12-13 04:24",
+  "alvo": 42,
+  "frase": "solo-cantado",
+  "faixas": [
+   "corpo",
+   "médio-grave",
+   "médio",
+   "médio-agudo",
+   "agudo",
+   "chiado"
+  ],
+  "versoes": [
+   {
+    "slot": 126,
+    "nome": "042D BOG_",
+    "nova": 2.8,
+    "antiga": 5.3,
+    "diferenca": [
+     -4.5,
+     -0.4,
+     -0.5,
+     2.8,
+     4.1,
+     1.0
+    ]
+   },
+   {
+    "slot": 126,
+    "nome": "042D BOG_ (treble30)",
+    "nova": 1.9,
+    "antiga": 4.6,
+    "diferenca": [
+     -3.4,
+     0.8,
+     -0.4,
+     0.1,
+     0.3,
+     -3.2
+    ]
+   },
+   {
+    "slot": 126,
+    "nome": "042D BOG_ (pres25)",
+    "nova": 2.0,
+    "antiga": 4.6,
+    "diferenca": [
+     -3.5,
+     0.2,
+     -0.9,
+     1.8,
+     2.5,
+     -1.2
+    ]
+   }
+  ]
+ }
+]

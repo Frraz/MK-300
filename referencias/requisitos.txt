@@ -1,0 +1,13 @@
+# Ambiente de áudio (Python 3.12), igual no Windows e no Ubuntu. Instalação: docs/21.
+numpy
+scipy
+torch
+torchaudio
+demucs
+soundfile
+yt-dlp
+imageio-ffmpeg
+# Só no Windows: som e MIDI da pedaleira. No Ubuntu são o PipeWire e o amidi.
+sounddevice; sys_platform == "win32"
+python-rtmidi; sys_platform == "win32"
+pycaw; sys_platform == "win32"

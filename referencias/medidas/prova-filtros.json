@@ -1,0 +1,106 @@
+{
+ "quando": "2026-12-13 10:37",
+ "contas": {
+  "caixa 1, Low 20, High 3.0K": {
+   "maior_diferenca_db": 0.24,
+   "onde": "amp-001-g25-b0 limpo, chiado",
+   "passou": true
+  },
+  "caixa 2, Low 20, High 4.0K": {
+   "maior_diferenca_db": -0.07,
+   "onde": "amp-093-g50-b1 solo, chiado",
+   "passou": true
+  },
+  "caixa 3, Low 20, High 5.0K": {
+   "maior_diferenca_db": 0.0,
+   "onde": "amp-001-g25-b0 limpo, chiado",
+   "passou": true
+  },
+  "caixa 4, Low 20, High 5.5K": {
+   "maior_diferenca_db": 0.17,
+   "onde": "amp-001-g25-b0 solo, agudo",
+   "passou": true
+  },
+  "caixa 5, Low 20, High 6.5K": {
+   "maior_diferenca_db": -0.07,
+   "onde": "amp-093-g50-b1 solo, chiado",
+   "passou": true
+  },
+  "caixa 6, Low 20, High 7.0K": {
+   "maior_diferenca_db": -0.24,
+   "onde": "amp-001-g25-b0 base-pesada, agudo",
+   "passou": true
+  },
+  "caixa 7, Low 20, High 8.0K": {
+   "maior_diferenca_db": 0.16,
+   "onde": "amp-001-g25-b0 limpo, chiado",
+   "passou": true
+  },
+  "caixa 8, Low 20, High 9.0K": {
+   "maior_diferenca_db": 0.19,
+   "onde": "amp-093-g50-b1 solo, chiado",
+   "passou": true
+  },
+  "caixa 9, Low 20, High 10.0K": {
+   "maior_diferenca_db": -0.18,
+   "onde": "amp-093-g50-b1 solo, chiado",
+   "passou": true
+  },
+  "caixa 10, Low 20, High 12.0K": {
+   "maior_diferenca_db": -1.17,
+   "onde": "amp-001-g25-b0 limpo, chiado",
+   "passou": false
+  },
+  "caixa 11, Low 20, High 15.0K": {
+   "maior_diferenca_db": 0.24,
+   "onde": "amp-001-g25-b0 limpo, chiado",
+   "passou": true
+  },
+  "caixa 12, Low 20, High 18.0K": {
+   "maior_diferenca_db": -1.05,
+   "onde": "amp-001-g25-b0 limpo, chiado",
+   "passou": false
+  },
+  "caixa 13, Low 20, High 19.0K": {
+   "maior_diferenca_db": -0.12,
+   "onde": "amp-001-g25-b0 solo, agudo",
+   "passou": true
+  },
+  "caixa 14, Low 60, High 20.0K": {
+   "maior_diferenca_db": -0.14,
+   "onde": "amp-001-g25-b0 limpo, corpo",
+   "passou": true
+  },
+  "caixa 15, Low 100, High 20.0K": {
+   "maior_diferenca_db": -0.35,
+   "onde": "amp-093-g50-b1 solo, chiado",
+   "passou": true
+  },
+  "caixa 16, Low 150, High 20.0K": {
+   "maior_diferenca_db": -0.11,
+   "onde": "amp-001-g25-b0 solo, agudo",
+   "passou": true
+  },
+  "caixa 17, Low 300, High 20.0K": {
+   "maior_diferenca_db": -0.24,
+   "onde": "amp-093-g50-b1 base-pesada, chiado",
+   "passou": true
+  },
+  "caixa 18, Low 80, High 9.0K": {
+   "maior_diferenca_db": -0.12,
+   "onde": "amp-093-g50-b1 solo, chiado",
+   "passou": true
+  },
+  "caixa 19, Low 100, High 5.5K": {
+   "maior_diferenca_db": 0.24,
+   "onde": "amp-093-g50-b1 solo, agudo",
+   "passou": true
+  },
+  "caixa 20, Low 120, High 7.0K": {
+   "maior_diferenca_db": 0.11,
+   "onde": "amp-093-g50-b1 solo, chiado",
+   "passou": true
+  }
+ },
+ "passou": false
+}

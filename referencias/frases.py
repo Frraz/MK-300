@@ -30,8 +30,8 @@ SR = 44100
 PAUSA = 0.35  # s entre pedaços
 
 
-def lick(nome):
-    return IDMT / "dataset2/audio" / f"{nome}.wav", 0.0, None
+def lick(nome, fim=None):
+    return IDMT / "dataset2/audio" / f"{nome}.wav", 0.0, fim
 
 
 def peca(genero, nome, bpm, compassos):
@@ -47,7 +47,10 @@ FRASES = {
     "base-pesada": [peca("metal", "metal_7", 75, 3), peca("metal", "metal_3", 100, 4)],
     "base-rock": [peca("rock_blues", "rock_3", 100, 4), peca("rock_blues", "rock_7", 100, 4)],
     "limpo": [lick("LP_Lick8_KN")],
+    # curta, com tudo junto, para a biblioteca de sons (biblioteca.py): cada amp toca esta uma vez por ajuste
+    "biblioteca": [lick("LP_Lick6_KHBV"), peca("metal", "metal_3", 100, 2), peca("rock_blues", "rock_7", 100, 2), lick("LP_Lick8_KN", 6.0)],
 }
+PARTES = {"biblioteca": ["solo", "base-pesada", "base-rock", "limpo"]}
 
 
 def aparar(x):
@@ -76,12 +79,18 @@ def main():
             x = aparar(x)
             partes += [x * 10 ** ((alvo - nivel_ativo(x[:, None])) / 20), np.zeros(int(PAUSA * SR))]
         y = np.concatenate(partes[:-1])
+        marcos, t = {}, 0.0
+        for rotulo, som, pausa in zip(PARTES.get(nome, []), partes[::2], partes[1::2]):
+            marcos[rotulo] = [round(t, 3), round(t + len(som) / SR, 3)]
+            t += (len(som) + len(pausa)) / SR
         ganho = min(0.0, 20 * np.log10(0.98 / np.abs(y).max()))
         y = y * 10 ** (ganho / 20)
         wavfile.write(SAIDA / f"{nome}.wav", SR, y.astype(np.float32))
         _, faixas, cent = bandas(y, SR)
         ficha[nome] = {"origem": [p[0].name for p in pedacos], "segundos": round(len(y) / SR, 1),
                        "centroide": round(cent), "faixas": faixas, "abaixoDoAlvo": round(-ganho, 2)}
+        if marcos:
+            ficha[nome]["partes"] = marcos  # segundos: onde começa e acaba cada tipo de som
         print(f"{nome:13} {len(y) / SR:5.1f} s  centróide {cent:4.0f}  nível {nivel_ativo(y[:, None]):.1f} (alvo {alvo:.1f})",
               {k: round(v) for k, v in faixas.items()})
     print("sua guitarra ", "        centróide", round(perfil["centroideHz"]), {k: round(v) for k, v in perfil["faixas"].items()})

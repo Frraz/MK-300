@@ -45,12 +45,30 @@ E pedir para você descrever o que falta não é justo: isso é trabalho do comp
   - fingir que um preset da bancada é a "música", misturar com a banda e separar com o Demucs;
   - ver se o programa acha o preset certo usando **outra** frase.
   - **Passa se** o certo ficar entre os 3 primeiros em pelo menos 80% dos casos.
-- [ ] **Prova com as suas notas:** no 021, A e B na frente de C. No 022, A e C não podem ganhar.
+  - **Em andamento (13/12/2026):** `referencias/prova_busca.py`. A guitarra é um som da biblioteca com uma frase que ela não tocou, misturada com bateria, baixo e voz do [MUSDB18](https://zenodo.org/records/3270814). O computador procura entre os 100 amps, cada um com a sua caixa, no Gain 50.
+  - **Cuidado com vazamento:** metade da `base-pesada` e o começo da `limpo` também estão na frase da biblioteca. A prova usa só os pedaços inéditos (`INEDITO`).
+  - **9 amps para escolher a medida, 9 só para o exame.** A medida (`medida_timbre.py`) foi congelada antes de abrir o exame: de 400 a 9.000 Hz, em sextos de oitava, piso de 60 dB, descontando o que muda só por causa da frase. No desenvolvimento, com a guitarra limpa: solo 89%, base 100%, limpo 89%. Com a guitarra separada pelo becruily: 7 de 7.
+  - **Exame com o becruily (13/12):** solo 100% (**passou**), base pesada 78% e limpo 56% (**não passaram**). Com a guitarra sozinha, sem banda, o certo ficou em 1º nos 27 casos: a medida acerta, quem atrapalha é a separação, que apaga o agudo.
+  - **Separadores** (9 misturas, `medidas/prova-separadores.json`; limpeza em dB, maior é melhor): BS-Roformer-SW 28,3 no solo, 15,4 na base e 15,5 no limpo; becruily 23,0, 9,2 e 10,3; Demucs 20,9, 9,2 e −4,8 (perdeu a guitarra em um dos três limpos). Os três erram acima de 5.500 Hz.
+  - **Segunda tentativa, combinada antes de ver o resultado:** base e limpo com o BS-Roformer-SW. (A) com a medida igual; (B) descontando também o erro que a separação deixa, aprendido **só** nos 9 amps de desenvolvimento. É um segundo olhar no mesmo exame: se só a B passar, o resultado vale menos e precisa de confirmação com casos novos.
+  - **Resultado da segunda tentativa (13/12, `medidas/prova-busca-sw.json` e `prova-busca-sw-separacao.json`):** na (A), base pesada 89% (**passou**) e limpo 78% (não passou). Na (B), base 89% e limpo 89%.
+  - **Conclusão por tipo:** **solo** passou com o becruily. **Base pesada** passou com o SW, mas no segundo separador testado: vale um pouco menos. **Limpo** só passou na (B): o computador só **sugere**, até haver casos novos.
+  - **O que esta prova não garante:** a guitarra dela não tem delay, reverb nem a masterização de um disco, e os amps são os da própria pedaleira.
+- [ ] **Prova com as suas notas, 042 (13/12): não passou.** A `medida_timbre.py` concordou com 6 dos 11 duelos decididos. Pôs a D (a vencedora) na frente de A, E e F, mas a B (nota 4) na frente da A (8) e da C (6), e errou 2 dos 3 ajustes finos da D. Motivo provável: ela olha só de 400 Hz para cima e não vê a falta de corpo ("fina"). As gravações comparadas foram as que existem: A, D, E e F como salvas; B e C no ganho 65.
+  - **Consequência:** ela serve para **sugerir amp e caixa**; o equilíbrio de corpo e agudo vem das 6 faixas (a medida antiga concordou nos 8 duelos grandes e errou os 3 finos); e **quem escolhe é você**, no duelo.
+- [ ] **Prova com as suas notas, 021 e 022: não dá para fazer agora.** A medida antiga erra as duas (põe a 021 C em primeiro e a 022 A e C nos dois primeiros). A nova não foi testada: as gravações dessas versões não estão no Windows, e a biblioteca ocupou os slots delas. Os próximos duelos servem de prova.
 - [ ] **Se não passar:** testar uma medida por rede neural, no estilo do [ST-ITO](https://arxiv.org/abs/2410.21233). Os próprios autores acharam guitarra um caso difícil ❓. Sem medida aprovada, a busca automática não começa.
+
+- [ ] **Prova de ouvido da busca, 017 (13/12): não passou.** A `timbre.py` errou os 3 duelos: você preferiu o preset atual aos 2 candidatos dela, na ordem contrária à prevista. As provas com resposta conhecida usavam sons da própria pedaleira; numa música de verdade isso não bastou. Enquanto não passar, **não rodar em outras músicas**. Pistas na [análise](../meus-timbres/avaliacoes/2026-12-13-analise.md).
 
 ## B3. A busca automática
 - [ ] **Ganho:** varrer pela pedaleira com os KNOBs por MIDI (`referencias/varrer.py`, já funciona). Pelo MIDI só se mexe em 3 knobs por preset e no liga/desliga dos blocos.
-- [ ] **EQ e cortes da caixa:** calcular no computador sobre o áudio já gravado, sem novo Import all. No 042 o Claude fez essa conta com filtros aproximados e achou o caminho (a D venceu). Falta virar um script de `referencias/`.
+- [ ] **EQ e cortes da caixa:** calcular no computador sobre o áudio já gravado, sem novo Import all. No 042 o Claude fez essa conta com filtros aproximados e achou o caminho (a D venceu). Agora é o `referencias/timbre.py`, só para solo (13/12/2026).
+  - **Como procura:** amp, ganho, boost, caixa e High Cut pela `medida_timbre`, com preferência por EQ pequeno; o corpo (100Hz e 200Hz) só nas notas da mesma altura; e dois candidatos que trocam de amp **e** de caixa.
+  - **Prova do som final** (`medidas/prova-timbre.json`): nos 9 solos do exame, o som achado ficou em média a **1,9 dB** do certo (6 faixas). A receita do 042, usada como solo genérico, ficou a 6,8 dB. O pior caso foi 3,7 dB.
+  - **Cuidados:** são os mesmos 9 casos do exame, e a conta do corpo foi corrigida depois de ver a primeira rodada (o erro do corpo caiu de 2,6 para 1,5 dB). Os "certos" usam EQ neutro, Gain 50 e nenhum delay ou reverb.
+  - **Lição do corpo:** acima do Fá#4 (MIDI 66) a nota principal sai da faixa de 150 a 400 Hz. Comparar notas de alturas diferentes inventava falta de corpo e pedia +6 dB em 200 Hz sem precisar.
+  - [ ] **Prova de ouvido:** 3 duelos do 017 com som simulado (montados em 13/12, 19h59).
 - [ ] **Capturas NAM:** rodar as frases pelos arquivos `.nam` no próprio PC e classificar dezenas **antes** de importar. ❓ Falta confirmar uma ferramenta que leia o formato A2 (candidatas: NeuralAmpModelerCore e nam-rs).
 - [ ] Os 2 melhores de cada alvo vão para a bancada num só Import all, e a pedaleira confirma a conta.
 

@@ -77,7 +77,7 @@ O app grava **só o clique** do CtrlA/CtrlB ("MOD liga/desliga", "DS + DLY liga/
 |---|---|---|---|
 | A maioria (0–100) | o próprio número | Gain 55 → 55 | ✔ |
 | EQ (Guitar EQ 6) | **dB × 2** (meio dB por passo) | −1 dB → −2 | ✔ (presets 15–18) |
-| CAB High Cut | centenas de Hz | 6.5K → 65 | ✔ |
+| CAB High Cut | centenas de Hz | 6.5K → 65 | ✔ de 5.0K (50) a 18.0K (180). ⚠️ **Fora disso a pedaleira cai em 5.0K** (medido com 3.0K, 4.0K, 19.0K e 20.0K em 13/12/2026) |
 | CAB Low Cut | Hz | 100 → 100 | ✔ |
 | GATE Detect | Input = 0 | | ✔ (PreGate = 1 provável) |
 | MOD Speed (Chorus) | × 10 | 0.6 → 6 | ✔ |

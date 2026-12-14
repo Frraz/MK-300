@@ -1,0 +1,391 @@
+{
+ "quando": "2026-12-13 19:56",
+ "faixas": [
+  "corpo",
+  "médio-grave",
+  "médio",
+  "médio-agudo",
+  "agudo",
+  "chiado"
+ ],
+ "casos": {
+  "7": {
+   "certo": "7M-VAVE_DS + 7HESS_212DM",
+   "generico": [
+    -0.4,
+    -1.8,
+    -1.0,
+    6.9,
+    10.5,
+    -4.7
+   ],
+   "achados": [
+    {
+     "receita": "2TS8 + 92JHS_TDS Gain 80 + 7HESS_212DM, High Cut 5.5K, EQ 200Hz +1, 400Hz -1, 1.6kHz +1, 3.2kHz -1",
+     "distancia": 0.93,
+     "erro": [
+      0.9,
+      -0.0,
+      -0.3,
+      0.3,
+      -1.1,
+      -2.1
+     ]
+    },
+    {
+     "receita": "2TS8 + 71XC_DS Gain 80 + 76Elctrovoice, High Cut 5.5K, EQ 100Hz +1, 200Hz +3, 400Hz -1, 800Hz +1, 3.2kHz -1",
+     "distancia": 1.55,
+     "erro": [
+      -1.8,
+      0.4,
+      -1.3,
+      2.8,
+      3.0,
+      -3.3
+     ]
+    }
+   ],
+   "erro_medio": [
+    1.0,
+    2.3
+   ],
+   "erro_medio_generico": 5.5
+  },
+  "19": {
+   "certo": "19MT80 CL + 19FD_TW1980",
+   "generico": [
+    5.5,
+    -1.8,
+    -2.4,
+    9.6,
+    15.8,
+    11.3
+   ],
+   "achados": [
+    {
+     "receita": "2TS8 + 96M-VAVE_BST Gain 25 + 19FD_TW1980, High Cut 5.5K, EQ 200Hz +1, 400Hz -1, 800Hz +1, 1.6kHz +1, 3.2kHz -1",
+     "distancia": 1.02,
+     "erro": [
+      -1.0,
+      1.5,
+      -3.5,
+      0.7,
+      -2.1,
+      7.8
+     ]
+    },
+    {
+     "receita": "2TS8 + 48LANY_CH3_DS Gain 50 + 59AC-SeGol, High Cut 10.0K, EQ 800Hz +2",
+     "distancia": 1.24,
+     "erro": [
+      2.2,
+      1.3,
+      -3.8,
+      2.1,
+      3.2,
+      4.9
+     ]
+    }
+   ],
+   "erro_medio": [
+    3.7,
+    3.2
+   ],
+   "erro_medio_generico": 9.2
+  },
+  "31": {
+   "certo": "31VXO_OD2 + 31Marshall_Bo",
+   "generico": [
+    0.7,
+    -3.2,
+    1.8,
+    13.1,
+    15.6,
+    10.7
+   ],
+   "achados": [
+    {
+     "receita": "2TS8 + 89MATTER_DS Gain 80 + 31Marshall_Bo, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 800Hz +1, 1.6kHz -1, 3.2kHz +1",
+     "distancia": 1.39,
+     "erro": [
+      -0.8,
+      0.3,
+      -1.9,
+      3.4,
+      3.5,
+      6.6
+     ]
+    },
+    {
+     "receita": "2TS8 + 67EHV5150_DS Gain 80 + 37FRMAN112, High Cut 10.0K, EQ 200Hz +1, 400Hz -1, 800Hz +1, 1.6kHz +1, 3.2kHz +1",
+     "distancia": 1.44,
+     "erro": [
+      -2.5,
+      0.4,
+      -2.0,
+      1.9,
+      -2.5,
+      -3.8
+     ]
+    }
+   ],
+   "erro_medio": [
+    3.5,
+    2.4
+   ],
+   "erro_medio_generico": 9.5
+  },
+  "43": {
+   "certo": "43M-VAVE_DS4 + 43RE_SUPER_41",
+   "generico": [
+    4.4,
+    -3.3,
+    3.6,
+    5.4,
+    8.8,
+    -0.5
+   ],
+   "achados": [
+    {
+     "receita": "2TS8 + 92JHS_TDS Gain 80 + 43RE_SUPER_41, High Cut 5.5K, EQ 200Hz -1, 400Hz -1",
+     "distancia": 0.99,
+     "erro": [
+      1.9,
+      0.1,
+      -0.5,
+      -1.4,
+      -4.5,
+      -5.7
+     ]
+    },
+    {
+     "receita": "2TS8 + 7M-VAVE_DS Gain 80 + 80WS212_57, High Cut 6.0K, EQ 400Hz -1",
+     "distancia": 1.13,
+     "erro": [
+      1.5,
+      -0.4,
+      1.8,
+      0.1,
+      0.4,
+      -3.7
+     ]
+    }
+   ],
+   "erro_medio": [
+    3.1,
+    1.8
+   ],
+   "erro_medio_generico": 5.0
+  },
+  "55": {
+   "certo": "55JVM_OD_FG + 55VA5153",
+   "generico": [
+    7.8,
+    1.8,
+    6.3,
+    -4.1,
+    1.7,
+    1.1
+   ],
+   "achados": [
+    {
+     "receita": "2TS8 + 56JVM_DS_FG Gain 50 + 43RE_SUPER_41, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 400Hz -1, 800Hz +1, 1.6kHz -2, 3.2kHz +1",
+     "distancia": 1.56,
+     "erro": [
+      -2.9,
+      -0.8,
+      -2.5,
+      0.5,
+      -0.8,
+      0.9
+     ]
+    },
+    {
+     "receita": "2TS8 + 55JVM_OD_FG Gain 80 + 36Recto_112, High Cut 8.0K, EQ 100Hz +1, 200Hz +3, 400Hz -2, 800Hz +1, 3.2kHz +1",
+     "distancia": 1.61,
+     "erro": [
+      -2.5,
+      -0.0,
+      -3.4,
+      0.3,
+      -1.8,
+      1.6
+     ]
+    }
+   ],
+   "erro_medio": [
+    1.7,
+    2.0
+   ],
+   "erro_medio_generico": 4.6
+  },
+  "67": {
+   "certo": "67EHV5150_DS + 67VxAc15",
+   "generico": [
+    2.7,
+    -3.4,
+    2.4,
+    14.1,
+    18.4,
+    11.1
+   ],
+   "achados": [
+    {
+     "receita": "2TS8 + 67EHV5150_DS Gain 80 + 67VxAc15, High Cut 8.0K, EQ 200Hz +1, 800Hz +1, 1.6kHz -1",
+     "distancia": 0.99,
+     "erro": [
+      -1.1,
+      0.1,
+      -0.5,
+      -0.1,
+      1.7,
+      2.7
+     ]
+    },
+    {
+     "receita": "2TS8 + 92JHS_TDS Gain 80 + 42OR_G75_212, High Cut 10.0K, EQ 200Hz -1, 400Hz -1, 800Hz +1, 1.6kHz +1",
+     "distancia": 1.33,
+     "erro": [
+      2.6,
+      -0.0,
+      -2.3,
+      3.8,
+      4.7,
+      5.9
+     ]
+    }
+   ],
+   "erro_medio": [
+    1.4,
+    3.7
+   ],
+   "erro_medio_generico": 10.7
+  },
+  "75": {
+   "certo": "75J2000_TR_FG + 75MarMfour",
+   "generico": [
+    2.7,
+    4.1,
+    3.5,
+    -4.0,
+    -0.6,
+    -1.2
+   ],
+   "achados": [
+    {
+     "receita": "2TS8 + 40AXE Gain 25 + 2JVM_1960_57, High Cut 5.5K, EQ 200Hz +1, 1.6kHz +1",
+     "distancia": 1.43,
+     "erro": [
+      -1.2,
+      -0.2,
+      -2.6,
+      0.4,
+      0.1,
+      1.5
+     ]
+    },
+    {
+     "receita": "2TS8 + 56JVM_DS_FG Gain 25 + 75MarMfour, High Cut 10.0K, EQ 100Hz +1, 200Hz +5, 400Hz -1, 3.2kHz +1",
+     "distancia": 1.41,
+     "erro": [
+      -3.3,
+      0.5,
+      -3.7,
+      0.5,
+      -0.3,
+      -0.6
+     ]
+    }
+   ],
+   "erro_medio": [
+    1.3,
+    2.1
+   ],
+   "erro_medio_generico": 3.0
+  },
+  "87": {
+   "certo": "87BOG_LEAD3 + 7HESS_212DM",
+   "generico": [
+    3.7,
+    0.9,
+    -0.8,
+    -0.7,
+    -0.7,
+    -17.8
+   ],
+   "achados": [
+    {
+     "receita": "2TS8 + 4J900_HV Gain 50 + 7HESS_212DM, High Cut 10.0K, EQ 200Hz +1, 1.6kHz +1",
+     "distancia": 0.78,
+     "erro": [
+      -2.8,
+      -1.5,
+      -0.1,
+      1.2,
+      0.8,
+      -0.2
+     ]
+    },
+    {
+     "receita": "2TS8 + 87BOG_LEAD3 Gain 50 + 76Elctrovoice, High Cut 10.0K, EQ 400Hz -1, 800Hz -1, 1.6kHz +1, 3.2kHz +1",
+     "distancia": 1.51,
+     "erro": [
+      -2.1,
+      -0.1,
+      -1.1,
+      1.0,
+      1.0,
+      -4.9
+     ]
+    }
+   ],
+   "erro_medio": [
+    1.4,
+    2.3
+   ],
+   "erro_medio_generico": 7.4
+  },
+  "99": {
+   "certo": "99MES_CH3_57 + 19FD_TW1980",
+   "generico": [
+    1.4,
+    1.5,
+    4.7,
+    -3.5,
+    2.8,
+    -12.9
+   ],
+   "achados": [
+    {
+     "receita": "2TS8 + 100MES_CH3_AM Gain 50 + 19FD_TW1980, High Cut 5.5K, EQ 100Hz +1, 200Hz +2, 400Hz -1, 1.6kHz +1",
+     "distancia": 1.07,
+     "erro": [
+      -0.8,
+      -0.3,
+      0.4,
+      0.2,
+      0.2,
+      0.3
+     ]
+    },
+    {
+     "receita": "2TS8 + 99MES_CH3_57 Gain 50 + 20FD_TW1988, High Cut 5.5K, EQ 100Hz +1, 200Hz +2, 400Hz -1, 1.6kHz +1, 3.2kHz -1",
+     "distancia": 1.22,
+     "erro": [
+      -0.8,
+      -0.1,
+      0.1,
+      0.1,
+      -0.4,
+      3.4
+     ]
+    }
+   ],
+   "erro_medio": [
+    0.4,
+    1.4
+   ],
+   "erro_medio_generico": 6.0
+  }
+ }
+}

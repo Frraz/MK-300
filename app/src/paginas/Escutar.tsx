@@ -170,7 +170,7 @@ export function Escutar() {
                     );
                   })}
                 </ul>
-                <p className="muted">A "guitarra" foi separada da música por computador (Demucs). Em vídeo ao vivo ela vem com o som da sala: vale como tendência.</p>
+                <p className="muted">A "guitarra" foi separada da música por computador. Em vídeo ao vivo ela vem com o som da sala: vale como tendência.</p>
               </section>
 
               {emDuelos ? (

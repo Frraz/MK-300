@@ -1,0 +1,112 @@
+{
+ "quando": "2026-12-13 10:38",
+ "faixas": [
+  "corpo",
+  "médio-grave",
+  "médio",
+  "médio-agudo",
+  "agudo",
+  "chiado"
+ ],
+ "contas": {
+  "099 solo": {
+   "diferenca_db": [
+    -0.12,
+    -0.11,
+    -0.27,
+    -0.19,
+    -0.07,
+    -0.7
+   ],
+   "passou": true,
+   "faixas_que_nao_contam": []
+  },
+  "126 solo com EQ": {
+   "diferenca_db": [
+    -0.08,
+    -0.12,
+    -0.21,
+    -0.17,
+    -0.33,
+    -0.65
+   ],
+   "passou": true,
+   "faixas_que_nao_contam": []
+  },
+  "083 solo": {
+   "diferenca_db": [
+    0.02,
+    -0.14,
+    -0.62,
+    -0.23,
+    0.07,
+    -0.33
+   ],
+   "passou": true,
+   "faixas_que_nao_contam": []
+  },
+  "069 solo": {
+   "diferenca_db": [
+    0.12,
+    -0.08,
+    -0.53,
+    -0.07,
+    0.27,
+    -0.15
+   ],
+   "passou": true,
+   "faixas_que_nao_contam": []
+  },
+  "100 solo": {
+   "diferenca_db": [
+    0.22,
+    0.06,
+    0.08,
+    0.01,
+    -0.03,
+    -0.06
+   ],
+   "passou": true,
+   "faixas_que_nao_contam": []
+  },
+  "128 solo": {
+   "diferenca_db": [
+    0.26,
+    0.02,
+    -0.16,
+    0.17,
+    0.31,
+    -0.25
+   ],
+   "passou": true,
+   "faixas_que_nao_contam": []
+  },
+  "108 base pesada": {
+   "diferenca_db": [
+    0.64,
+    -0.07,
+    -0.31,
+    -0.55,
+    -0.65,
+    -0.61
+   ],
+   "passou": true,
+   "faixas_que_nao_contam": []
+  },
+  "114 limpo": {
+   "diferenca_db": [
+    0.45,
+    -0.11,
+    0.06,
+    0.12,
+    0.12,
+    -2.97
+   ],
+   "passou": true,
+   "faixas_que_nao_contam": [
+    "chiado"
+   ]
+  }
+ },
+ "passou": true
+}

@@ -20,7 +20,7 @@ Lead melódico e "cantado", com sustain longo, delay e hall. Inspirado no solo h
 | 4 | DS | **ON** | `2TS8` | Gain 10 · Level 90 · Bass 40 · Middle 60 · Treble 45 · Reso 0 · Pres 50 · Bright 90 |
 | 5 | AMP | **ON** | `39JV410_BOOST` | Gain 55 · Level 55 · Bass 45 · Middle 62 · Treble 50 · Reso 10 · Pres 45 · Bright 60 |
 | 6 | CAB | **ON** | `2JVM_1960_57` | Level 80 · Low Cut 100 Hz · High Cut 7.0K |
-| 7 | EQ | **ON** | `Guitar EQ 6` | 100Hz -1.0 dB · 200Hz 0.0 dB · 400Hz 0.0 dB · 800Hz +2.0 dB · 1.6kHz +1.0 dB · 3.2kHz -1.0 dB |
+| 7 | EQ | **ON** | `Guitar EQ 6` | 100Hz +2.0 dB · 200Hz +6.0 dB · 400Hz +4.0 dB · 800Hz +2.0 dB · 1.6kHz +1.0 dB · 3.2kHz -1.0 dB |
 | 8 | MOD | off |  |  |
 | 9 | REV | **ON** | `Hall` | Decay 55 · Mix 20 |
 | 10 | DLY | **ON** | `Analog Stereo` | Time 1/4 · Fb 30 · Mix 22 · Sync On |
@@ -33,12 +33,14 @@ Lead melódico e "cantado", com sustain longo, delay e hall. Inspirado no solo h
 - Marshall JVM com Tube Screamer: as notas longas "florescem" e a palhetada continua clara nas partes rápidas.
 - Delay em 1/4 com Fb 30 dá a cauda das notas longas; o Hall coloca o solo "no palco".
 - Sobre o equipamento: a pesquisa não achou fonte confiável do amp usado nesse show. O timbre é inspirado no som, não uma cópia.
+- Em 13/12/2026 o EQ ganhou corpo (100Hz +2, 200Hz +6, 400Hz +4): não perdeu nenhum duelo e, na guitarra do usuário, soou melhor. Ele considera satisfatório, ainda não 100%.
 
 | Se… | Faça |
 |---|---|
 | Notas rápidas embolando no delay | DLY Mix 15 ou Fb 20 |
 | Mais "violino" | Use o captador do braço e AMP Treble 45 |
 | Quer mais ganho para a fritação | DS Gain 25 (não suba o AMP) |
+| Grave sobrando ou embolado | EQ 200Hz +3 e 400Hz +2 |
 
 **Fontes:** [Vídeo de referência (solo em 4:18–4:48)](https://www.youtube.com/watch?v=yMvuk1NFnnw) · [Kiko Loureiro: equipamento citado pela comunidade (não específico de Rebirth)](https://equipboard.com/kiko-loureiro)
 

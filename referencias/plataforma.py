@@ -73,6 +73,22 @@ def enviar_midi(porta, *bytes_):
         subprocess.run(["amidi", "-p", porta, "-S", " ".join(f"{b:02X}" for b in bytes_)], check=True)
 
 
+# ------------------------------------------------------------------ energia
+def manter_acordado():
+    """Impede o PC de dormir durante uma gravação longa. Devolve a função que desfaz."""
+    if WINDOWS:
+        import ctypes
+        kernel = ctypes.windll.kernel32
+        kernel.SetThreadExecutionState(0x80000001)  # contínuo + sistema ligado (a tela pode apagar)
+        return lambda: kernel.SetThreadExecutionState(0x80000000)
+    try:
+        trava = subprocess.Popen(["systemd-inhibit", "--what=sleep:idle", "--why=Gravando a MK-300", "sleep", "infinity"])
+    except FileNotFoundError:
+        print("⚠️ Não consegui impedir o computador de dormir: confira a configuração de energia.")
+        return lambda: None
+    return trava.terminate
+
+
 # ------------------------------------------------------------------ som
 def audio_mk300():
     """(entrada, saída) da pedaleira, para tocar_gravar()."""
@@ -109,7 +125,10 @@ def volume_saida_100():
 
 
 def tocar_gravar(di, destino, entrada, saida):
-    """Toca o .wav `di` na pedaleira e grava a volta em `destino` (24 bits, estéreo, 44,1 kHz)."""
+    """Toca o .wav `di` na pedaleira e grava a volta em `destino` (24 bits, estéreo, 44,1 kHz).
+
+    Devolve o aviso de falha do sistema de som ("" se não houve). No Ubuntu não há aviso: confira pelas marcas (simular.py).
+    """
     if WINDOWS:
         import numpy as np
         import sounddevice as sd
@@ -121,9 +140,10 @@ def tocar_gravar(di, destino, entrada, saida):
         x = np.vstack([np.zeros((int(0.6 * sr), 2), "float32"), x[:, :2], np.zeros((int(0.8 * sr), 2), "float32")])
         ajuste = sd.WasapiSettings(auto_convert=True)
         y = sd.playrec(x, samplerate=sr, channels=2, dtype="float32", device=(entrada, saida),
+                       latency="high",  # com a folga padrão, às vezes somem 10 ms no meio (13/12/2026)
                        extra_settings=(ajuste, ajuste), blocking=True)
         sf.write(str(destino), y, sr, subtype="PCM_24")
-        return
+        return str(sd.get_status() or "")
     rec = subprocess.Popen(["pw-record", "--target", entrada, "--rate", str(SR), "--channels", "2",
                             "--format", "s24", str(destino)], stderr=subprocess.DEVNULL)
     time.sleep(0.6)
@@ -134,6 +154,7 @@ def tocar_gravar(di, destino, entrada, saida):
         rec.wait(timeout=5)
     except subprocess.TimeoutExpired:
         rec.kill()
+    return ""
 
 
 if __name__ == "__main__":

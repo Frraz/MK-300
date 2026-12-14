@@ -126,5 +126,113 @@
     ]
    }
   ]
+ },
+ {
+  "quando": "2026-12-13 19:59",
+  "alvo": 17,
+  "frase": "simulado",
+  "faixas": [
+   "corpo",
+   "médio-grave",
+   "médio",
+   "médio-agudo",
+   "agudo",
+   "chiado"
+  ],
+  "versoes": [
+   {
+    "slot": 17,
+    "nome": "A 12MT100 LEAD Gain 80 + 17VOX_AC30, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 1.6kHz -1, 3.2kHz +1",
+    "busca": 1.12,
+    "diferenca": [
+     -7.2,
+     2.3,
+     -1.4,
+     0.1,
+     -4.7,
+     1.6
+    ]
+   },
+   {
+    "slot": 17,
+    "nome": "B 2TS8 + 42M-VAVE_DS3 Gain 80 + 75MarMfour, High Cut 5.5K, EQ 200Hz +2, 1.6kHz +1",
+    "busca": 1.3,
+    "diferenca": [
+     -6.2,
+     2.7,
+     -3.6,
+     -0.1,
+     -3.3,
+     3.0
+    ]
+   },
+   {
+    "slot": 17,
+    "nome": "C seu 017 de hoje (aproximado)",
+    "busca": 2.65,
+    "diferenca": [
+     -12.0,
+     -0.8,
+     -5.0,
+     6.3,
+     -3.5,
+     6.3
+    ]
+   }
+  ]
+ },
+ {
+  "quando": "2026-12-13 23:27",
+  "alvo": 17,
+  "frase": "simulado",
+  "faixas": [
+   "corpo",
+   "médio-grave",
+   "médio",
+   "médio-agudo",
+   "agudo",
+   "chiado"
+  ],
+  "versoes": [
+   {
+    "slot": 17,
+    "nome": "C seu 017 de hoje (aproximado)",
+    "busca": 2.65,
+    "diferenca": [
+     -12.0,
+     -0.8,
+     -5.0,
+     6.3,
+     -3.5,
+     6.3
+    ]
+   },
+   {
+    "slot": 17,
+    "nome": "D 2TS8 + 39JV410_BOOST Gain 50 + 2JVM_1960_57, High Cut 7.0K, EQ 100Hz +2, 200Hz +6, 400Hz +4, 800Hz +2, 1.6kHz +1, 3.2kHz -1",
+    "busca": 2.56,
+    "diferenca": [
+     -7.9,
+     -0.4,
+     -5.3,
+     6.1,
+     -3.7,
+     6.1
+    ]
+   },
+   {
+    "slot": 17,
+    "nome": "E 2TS8 + 42M-VAVE_DS3 Gain 80 + 75MarMfour, High Cut 7.0K, EQ 200Hz +2, 800Hz -4, 1.6kHz +2, 3.2kHz +6",
+    "busca": 1.6,
+    "diferenca": [
+     -5.9,
+     0.1,
+     -2.6,
+     2.9,
+     2.9,
+     9.7
+    ]
+   }
+  ]
  }
 ]

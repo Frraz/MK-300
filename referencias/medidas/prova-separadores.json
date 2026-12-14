@@ -1,0 +1,571 @@
+{
+ "quando": "2026-12-13 16:30",
+ "faixas": [
+  "corpo",
+  "médio-grave",
+  "médio",
+  "médio-agudo",
+  "agudo",
+  "chiado"
+ ],
+ "resumo": {
+  "mistura": {
+   "solo-medio": {
+    "si_sdr": 0.3,
+    "erro_medio_db": 8.93,
+    "erro_por_faixa": [
+     4.5,
+     0.3,
+     0.4,
+     0.4,
+     9.7,
+     38.3
+    ]
+   },
+   "base-pesada": {
+    "si_sdr": -2.7,
+    "erro_medio_db": 7.16,
+    "erro_por_faixa": [
+     1.1,
+     1.7,
+     0.8,
+     1.6,
+     8.5,
+     29.2
+    ]
+   },
+   "limpo": {
+    "si_sdr": -5.6,
+    "erro_medio_db": 10.17,
+    "erro_por_faixa": [
+     1.1,
+     1.0,
+     1.4,
+     8.1,
+     13.6,
+     35.9
+    ]
+   }
+  },
+  "demucs": {
+   "solo-medio": {
+    "si_sdr": 20.9,
+    "erro_medio_db": 0.84,
+    "erro_por_faixa": [
+     0.2,
+     0.0,
+     0.0,
+     0.0,
+     1.2,
+     3.7
+    ]
+   },
+   "base-pesada": {
+    "si_sdr": 9.2,
+    "erro_medio_db": 0.81,
+    "erro_por_faixa": [
+     0.1,
+     0.1,
+     0.2,
+     0.1,
+     2.5,
+     1.8
+    ]
+   },
+   "limpo": {
+    "si_sdr": -4.8,
+    "erro_medio_db": 4.39,
+    "erro_por_faixa": [
+     2.1,
+     4.4,
+     6.3,
+     3.2,
+     1.9,
+     8.5
+    ]
+   }
+  },
+  "sw": {
+   "solo-medio": {
+    "si_sdr": 28.3,
+    "erro_medio_db": 1.49,
+    "erro_por_faixa": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.7,
+     8.2
+    ]
+   },
+   "base-pesada": {
+    "si_sdr": 15.4,
+    "erro_medio_db": 1.46,
+    "erro_por_faixa": [
+     0.0,
+     0.0,
+     0.0,
+     0.4,
+     1.7,
+     6.5
+    ]
+   },
+   "limpo": {
+    "si_sdr": 15.5,
+    "erro_medio_db": 2.15,
+    "erro_por_faixa": [
+     0.1,
+     0.1,
+     0.0,
+     1.4,
+     2.5,
+     8.8
+    ]
+   }
+  },
+  "becruily": {
+   "solo-medio": {
+    "si_sdr": 23.0,
+    "erro_medio_db": 0.72,
+    "erro_por_faixa": [
+     0.4,
+     0.0,
+     0.0,
+     0.0,
+     0.9,
+     3.0
+    ]
+   },
+   "base-pesada": {
+    "si_sdr": 9.2,
+    "erro_medio_db": 1.71,
+    "erro_por_faixa": [
+     0.3,
+     0.2,
+     0.3,
+     0.5,
+     2.0,
+     6.9
+    ]
+   },
+   "limpo": {
+    "si_sdr": 10.3,
+    "erro_medio_db": 2.88,
+    "erro_por_faixa": [
+     0.3,
+     0.1,
+     0.1,
+     1.5,
+     2.8,
+     12.4
+    ]
+   }
+  }
+ },
+ "casos": {
+  "mistura": {
+   "real-001-solo-medio": {
+    "si_sdr": 0.3,
+    "erro_por_faixa": [
+     1.4,
+     -0.1,
+     -0.2,
+     0.2,
+     12.6,
+     41.1
+    ]
+   },
+   "real-037-solo-medio": {
+    "si_sdr": 0.2,
+    "erro_por_faixa": [
+     3.1,
+     -0.4,
+     -0.5,
+     -0.5,
+     1.5,
+     23.9
+    ]
+   },
+   "real-081-solo-medio": {
+    "si_sdr": 0.3,
+    "erro_por_faixa": [
+     8.9,
+     -0.5,
+     -0.6,
+     -0.4,
+     14.9,
+     49.9
+    ]
+   },
+   "real-043-base-pesada": {
+    "si_sdr": -2.7,
+    "erro_por_faixa": [
+     -0.5,
+     -0.2,
+     0.6,
+     3.0,
+     5.4,
+     16.6
+    ]
+   },
+   "real-061-base-pesada": {
+    "si_sdr": -2.6,
+    "erro_por_faixa": [
+     -1.4,
+     4.4,
+     0.3,
+     -1.4,
+     11.9,
+     34.8
+    ]
+   },
+   "real-093-base-pesada": {
+    "si_sdr": -2.7,
+    "erro_por_faixa": [
+     1.3,
+     -0.4,
+     -1.5,
+     -0.5,
+     8.3,
+     36.3
+    ]
+   },
+   "real-013-limpo": {
+    "si_sdr": -5.5,
+    "erro_por_faixa": [
+     2.2,
+     -0.5,
+     -1.7,
+     -1.9,
+     5.5,
+     32.2
+    ]
+   },
+   "real-031-limpo": {
+    "si_sdr": -5.6,
+    "erro_por_faixa": [
+     0.2,
+     -1.1,
+     0.1,
+     10.3,
+     18.8,
+     39.0
+    ]
+   },
+   "real-069-limpo": {
+    "si_sdr": -5.6,
+    "erro_por_faixa": [
+     0.8,
+     -1.5,
+     2.3,
+     12.1,
+     16.4,
+     36.4
+    ]
+   }
+  },
+  "demucs": {
+   "real-001-solo-medio": {
+    "si_sdr": 20.7,
+    "erro_por_faixa": [
+     0.2,
+     -0.0,
+     -0.0,
+     0.0,
+     -1.6,
+     2.3
+    ]
+   },
+   "real-037-solo-medio": {
+    "si_sdr": 18.0,
+    "erro_por_faixa": [
+     0.2,
+     0.0,
+     -0.0,
+     -0.1,
+     -0.2,
+     -0.8
+    ]
+   },
+   "real-081-solo-medio": {
+    "si_sdr": 24.1,
+    "erro_por_faixa": [
+     -0.2,
+     -0.0,
+     0.0,
+     0.0,
+     -1.7,
+     7.9
+    ]
+   },
+   "real-043-base-pesada": {
+    "si_sdr": 9.2,
+    "erro_por_faixa": [
+     0.1,
+     -0.1,
+     -0.1,
+     0.1,
+     -1.6,
+     -4.2
+    ]
+   },
+   "real-061-base-pesada": {
+    "si_sdr": 8.3,
+    "erro_por_faixa": [
+     -0.1,
+     -0.1,
+     0.3,
+     0.1,
+     -4.6,
+     -1.1
+    ]
+   },
+   "real-093-base-pesada": {
+    "si_sdr": 10.2,
+    "erro_por_faixa": [
+     -0.2,
+     0.1,
+     0.1,
+     -0.1,
+     -1.4,
+     -0.2
+    ]
+   },
+   "real-013-limpo": {
+    "si_sdr": 10.4,
+    "erro_por_faixa": [
+     -1.4,
+     0.3,
+     0.3,
+     0.1,
+     -1.2,
+     -3.3
+    ]
+   },
+   "real-031-limpo": {
+    "si_sdr": -33.0,
+    "erro_por_faixa": [
+     3.7,
+     -12.4,
+     -18.1,
+     -8.4,
+     -2.7,
+     14.5
+    ]
+   },
+   "real-069-limpo": {
+    "si_sdr": 8.3,
+    "erro_por_faixa": [
+     -1.3,
+     0.4,
+     0.4,
+     -1.1,
+     -1.8,
+     -7.7
+    ]
+   }
+  },
+  "sw": {
+   "real-001-solo-medio": {
+    "si_sdr": 28.9,
+    "erro_por_faixa": [
+     -0.0,
+     0.0,
+     0.0,
+     -0.1,
+     -0.8,
+     -10.5
+    ]
+   },
+   "real-037-solo-medio": {
+    "si_sdr": 26.3,
+    "erro_por_faixa": [
+     -0.0,
+     0.0,
+     0.0,
+     -0.0,
+     -0.1,
+     -1.3
+    ]
+   },
+   "real-081-solo-medio": {
+    "si_sdr": 29.7,
+    "erro_por_faixa": [
+     -0.1,
+     0.0,
+     -0.0,
+     -0.0,
+     -1.1,
+     -12.9
+    ]
+   },
+   "real-043-base-pesada": {
+    "si_sdr": 14.0,
+    "erro_por_faixa": [
+     0.0,
+     0.1,
+     -0.1,
+     -0.9,
+     -1.6,
+     -4.1
+    ]
+   },
+   "real-061-base-pesada": {
+    "si_sdr": 17.1,
+    "erro_por_faixa": [
+     0.0,
+     -0.0,
+     -0.0,
+     -0.1,
+     -1.9,
+     -7.4
+    ]
+   },
+   "real-093-base-pesada": {
+    "si_sdr": 15.0,
+    "erro_por_faixa": [
+     -0.1,
+     0.0,
+     0.0,
+     -0.3,
+     -1.6,
+     -8.0
+    ]
+   },
+   "real-013-limpo": {
+    "si_sdr": 16.5,
+    "erro_por_faixa": [
+     -0.1,
+     0.1,
+     -0.0,
+     -0.3,
+     -1.4,
+     -12.3
+    ]
+   },
+   "real-031-limpo": {
+    "si_sdr": 13.5,
+    "erro_por_faixa": [
+     -0.1,
+     0.1,
+     0.1,
+     -2.6,
+     -4.7,
+     -8.3
+    ]
+   },
+   "real-069-limpo": {
+    "si_sdr": 16.5,
+    "erro_por_faixa": [
+     0.1,
+     -0.0,
+     -0.0,
+     -1.3,
+     -1.5,
+     -5.7
+    ]
+   }
+  },
+  "becruily": {
+   "real-001-solo-medio": {
+    "si_sdr": 23.4,
+    "erro_por_faixa": [
+     -0.2,
+     -0.0,
+     0.0,
+     -0.0,
+     -1.2,
+     -0.8
+    ]
+   },
+   "real-037-solo-medio": {
+    "si_sdr": 20.0,
+    "erro_por_faixa": [
+     -0.4,
+     0.0,
+     0.1,
+     0.0,
+     -0.0,
+     -2.3
+    ]
+   },
+   "real-081-solo-medio": {
+    "si_sdr": 25.5,
+    "erro_por_faixa": [
+     -0.7,
+     0.0,
+     0.0,
+     -0.0,
+     -1.4,
+     -5.8
+    ]
+   },
+   "real-043-base-pesada": {
+    "si_sdr": 10.7,
+    "erro_por_faixa": [
+     -0.0,
+     0.1,
+     -0.0,
+     -0.7,
+     -2.1,
+     -4.4
+    ]
+   },
+   "real-061-base-pesada": {
+    "si_sdr": 5.4,
+    "erro_por_faixa": [
+     -0.5,
+     0.4,
+     0.8,
+     0.7,
+     -2.2,
+     -6.2
+    ]
+   },
+   "real-093-base-pesada": {
+    "si_sdr": 11.4,
+    "erro_por_faixa": [
+     -0.3,
+     0.1,
+     0.2,
+     -0.2,
+     -1.6,
+     -10.2
+    ]
+   },
+   "real-013-limpo": {
+    "si_sdr": 12.4,
+    "erro_por_faixa": [
+     -0.6,
+     0.2,
+     0.1,
+     -0.3,
+     -1.7,
+     -17.3
+    ]
+   },
+   "real-031-limpo": {
+    "si_sdr": 7.0,
+    "erro_por_faixa": [
+     0.1,
+     -0.1,
+     0.2,
+     -3.0,
+     -5.4,
+     -14.0
+    ]
+   },
+   "real-069-limpo": {
+    "si_sdr": 11.5,
+    "erro_por_faixa": [
+     -0.2,
+     0.1,
+     0.1,
+     -1.3,
+     -1.3,
+     -5.8
+    ]
+   }
+  }
+ }
+}

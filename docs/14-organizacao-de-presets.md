@@ -62,7 +62,7 @@ Todos os presets devem ter o **mesmo volume percebido** (exceto o LEAD, que deve
 | **10** | 037–040 | Igreja pentecostal | 037 AD CLEAN · 038 AD BASE · 039 AD PESADO · 040 AD SOLO |
 | **11** | 041–044 | Músicas 3 | 041 FIEL VIDA (Rose Nascimento) · 042 **CV SOLO** (solo de "Coração Valente", escolhido nos duelos de 13/12) · 043–044 livres |
 | **12–15** | 045–060 | Livres | Próximas músicas e presets de verdade |
-| **16–32** | 061–128 | **Bancada de teste** | 061–068 régua de volume (cópias do 013) · 069–125 três versões (A/B/C) de cada preset de música e de igreja · 126–128 rodada 2 do 042 (D, E e F). Medidos sozinhos e escutados na aba **Escutar** ([21](21-escuta-e-referencias.md)). Não são presets finais |
+| **16–32** | 061–128 | **Biblioteca de sons** | um amp e uma caixa por slot, só para o computador gravar ([25](25-biblioteca-de-sons.md)). Não são presets para tocar. Até 13/12/2026 era a bancada de teste |
 | **33–39** | 129–156 | Livres | Estudo, gravação, laboratório de capturas |
 | **40** | 157–160 | Ferramentas | 157–159 livres · **160 CALIBRA**: todos os blocos desligados, usado pela aba **Medir** ([20](20-medicao-dos-presets.md)). Não é para tocar nem mudar |
 

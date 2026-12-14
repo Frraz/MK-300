@@ -136,6 +136,48 @@
    "lado2": "slot:126/solo-cantado/salvo",
    "escolha": "2",
    "quando": "2026-12-13T07:27:52.993Z"
+  },
+  {
+   "alvo": 17,
+   "lado1": "slot:17/simulado/C-20261213-1959",
+   "lado2": "slot:17/simulado/A-20261213-1959",
+   "escolha": "1",
+   "quando": "2026-12-14T02:23:00.741Z"
+  },
+  {
+   "alvo": 17,
+   "lado1": "slot:17/simulado/A-20261213-1959",
+   "lado2": "slot:17/simulado/B-20261213-1959",
+   "escolha": "2",
+   "quando": "2026-12-14T02:23:05.589Z"
+  },
+  {
+   "alvo": 17,
+   "lado1": "slot:17/simulado/C-20261213-1959",
+   "lado2": "slot:17/simulado/B-20261213-1959",
+   "escolha": "1",
+   "quando": "2026-12-14T02:23:18.533Z"
+  },
+  {
+   "alvo": 17,
+   "lado1": "slot:17/simulado/E-20261213-2327",
+   "lado2": "slot:17/simulado/C-20261213-2327",
+   "escolha": "1",
+   "quando": "2026-12-14T02:29:55.725Z"
+  },
+  {
+   "alvo": 17,
+   "lado1": "slot:17/simulado/C-20261213-2327",
+   "lado2": "slot:17/simulado/D-20261213-2327",
+   "escolha": "nao-sei",
+   "quando": "2026-12-14T02:30:11.740Z"
+  },
+  {
+   "alvo": 17,
+   "lado1": "slot:17/simulado/E-20261213-2327",
+   "lado2": "slot:17/simulado/D-20261213-2327",
+   "escolha": "2",
+   "quando": "2026-12-14T02:30:22.913Z"
   }
  ]
 }

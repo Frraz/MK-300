@@ -1,609 +1,614 @@
 {
  "61": {
-  "nome": "REG PV20",
+  "nome": "L069 XC_CL",
   "referencia": null,
   "tags": [
    "bancada",
-   "régua"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "62": {
-  "nome": "REG PV40",
+  "nome": "L070 XC_OD",
   "referencia": null,
   "tags": [
    "bancada",
-   "régua"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "63": {
-  "nome": "REG PV60",
+  "nome": "L071 XC_DS",
   "referencia": null,
   "tags": [
    "bancada",
-   "régua"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "64": {
-  "nome": "REG PV80",
+  "nome": "L072 XC_HV",
   "referencia": null,
   "tags": [
    "bancada",
-   "régua"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "65": {
-  "nome": "REG AL40",
+  "nome": "L073 J2000",
   "referencia": null,
   "tags": [
    "bancada",
-   "régua"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "66": {
-  "nome": "REG AL60",
+  "nome": "L074 J2000",
   "referencia": null,
   "tags": [
    "bancada",
-   "régua"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "67": {
-  "nome": "REG AL80",
+  "nome": "L075 J2000",
   "referencia": null,
   "tags": [
    "bancada",
-   "régua"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "68": {
-  "nome": "REG AL100",
+  "nome": "L076 J2000",
   "referencia": null,
   "tags": [
    "bancada",
-   "régua"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "69": {
-  "nome": "017A HIGI",
-  "referencia": "Angra, Rebirth (OMNI live), 2º solo",
+  "nome": "L077 J900_",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 017",
-   "solo"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "70": {
-  "nome": "017B BOG_",
-  "referencia": "Angra, Rebirth (OMNI live), 2º solo",
+  "nome": "L078 J900_",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 017",
-   "solo"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "71": {
-  "nome": "017C MT10",
-  "referencia": "Angra, Rebirth (OMNI live), 2º solo",
+  "nome": "L079 MAR_M",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 017",
-   "solo"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "72": {
-  "nome": "025A MES_",
-  "referencia": "Slipknot, Before I Forget, solo (Drop B)",
+  "nome": "L080 MAR_H",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 025",
-   "solo"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "73": {
-  "nome": "025B EHV5",
-  "referencia": "Slipknot, Before I Forget, solo (Drop B)",
+  "nome": "L081 WS_JZ",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 025",
-   "solo"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "74": {
-  "nome": "025C HIGI",
-  "referencia": "Slipknot, Before I Forget, solo (Drop B)",
+  "nome": "L082 OR_CL",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 025",
-   "solo"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "75": {
-  "nome": "026A J800",
-  "referencia": "Megadeth, Symphony of Destruction, riff (JCM800 2203)",
+  "nome": "L083 OR_CR",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 026",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "76": {
-  "nome": "026B MAR_",
-  "referencia": "Megadeth, Symphony of Destruction, riff (JCM800 2203)",
+  "nome": "L084 OR_SW",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 026",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "77": {
-  "nome": "026C J900",
-  "referencia": "Megadeth, Symphony of Destruction, riff (JCM800 2203)",
+  "nome": "L085 BOG_L",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 026",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "78": {
-  "nome": "027A MES_",
-  "referencia": "Paramore, Decode, base",
+  "nome": "L086 BOG_L",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 027",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "79": {
-  "nome": "027B UK_D",
-  "referencia": "Paramore, Decode, base",
+  "nome": "L087 BOG_L",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 027",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "80": {
-  "nome": "027C MES_",
-  "referencia": "Paramore, Decode, base",
+  "nome": "L088 BOG_S",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 027",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "81": {
-  "nome": "028A MES_",
-  "referencia": "Paramore, Decode, solo",
+  "nome": "L089 MATTE",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 028",
-   "solo"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "82": {
-  "nome": "028B UK_D",
-  "referencia": "Paramore, Decode, solo",
+  "nome": "L090 UK_DS",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 028",
-   "solo"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "83": {
-  "nome": "028C BOG_",
-  "referencia": "Paramore, Decode, solo",
+  "nome": "L091 JHS_D",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 028",
-   "solo"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "84": {
-  "nome": "029A J900",
-  "referencia": "Mamonas Assassinas, Débil Metal, riff (JCM900 + DS-1 ❓)",
+  "nome": "L092 JHS_T",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 029",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "85": {
-  "nome": "029B J900",
-  "referencia": "Mamonas Assassinas, Débil Metal, riff (JCM900 + DS-1 ❓)",
+  "nome": "L093 M-VAV",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 029",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "86": {
-  "nome": "029C MES_",
-  "referencia": "Mamonas Assassinas, Débil Metal, riff (JCM900 + DS-1 ❓)",
+  "nome": "L094 M-VAV",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 029",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "87": {
-  "nome": "030A OR_C",
-  "referencia": "Slipknot, Snuff (Resurrection Fest 2023)",
+  "nome": "L095 M-VAV",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 030",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "88": {
-  "nome": "030B HIGI",
-  "referencia": "Slipknot, Snuff (Resurrection Fest 2023)",
+  "nome": "L096 M-VAV",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 030",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "89": {
-  "nome": "030C MES_",
-  "referencia": "Slipknot, Snuff (Resurrection Fest 2023)",
+  "nome": "L097 MES_C",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 030",
-   "pesado"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "90": {
-  "nome": "031A J800",
-  "referencia": "Lynyrd Skynyrd, Simple Man (ao vivo 2015)",
+  "nome": "L098 MES_C",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 031",
-   "crunch"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "91": {
-  "nome": "031B J900",
-  "referencia": "Lynyrd Skynyrd, Simple Man (ao vivo 2015)",
+  "nome": "L099 MES_C",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 031",
-   "crunch"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "92": {
-  "nome": "031C JVMc",
-  "referencia": "Lynyrd Skynyrd, Simple Man (ao vivo 2015)",
+  "nome": "L100 MES_C",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 031",
-   "crunch"
+   "biblioteca",
+   "carga 2"
   ]
  },
  "93": {
-  "nome": "032A MES_",
-  "referencia": "Linkin Park, One Step Closer (Dual Rectifier)",
+  "nome": "L033 OR_CL",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 032",
-   "pesado"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "94": {
-  "nome": "032B MES_",
-  "referencia": "Linkin Park, One Step Closer (Dual Rectifier)",
+  "nome": "L034 OR_CR",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 032",
-   "pesado"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "95": {
-  "nome": "032C MES_",
-  "referencia": "Linkin Park, One Step Closer (Dual Rectifier)",
+  "nome": "L035 HIGIA",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 032",
-   "pesado"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "96": {
-  "nome": "041A MES_",
-  "referencia": "Jó, Rose Nascimento (cover Alef Sousa)",
+  "nome": "L036 HIGIA",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 041",
-   "pesado"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "97": {
-  "nome": "041B EHV5",
-  "referencia": "Jó, Rose Nascimento (cover Alef Sousa)",
+  "nome": "L037 COOL_",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 041",
-   "pesado"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "98": {
-  "nome": "041C XC_H",
-  "referencia": "Jó, Rose Nascimento (cover Alef Sousa)",
+  "nome": "L038 JVMcr",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 041",
-   "pesado"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "99": {
-  "nome": "042A BOG_",
-  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "nome": "L039 JV410",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 042",
-   "solo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "100": {
-  "nome": "042B HIGI",
-  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "nome": "L040 AXE",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 042",
-   "solo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "101": {
-  "nome": "042C EHV5",
-  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "nome": "L041 MES_C",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 042",
-   "solo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "102": {
-  "nome": "037A JOHN",
-  "referencia": "igreja pentecostal ao vivo, limpo",
+  "nome": "L042 M-VAV",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 037",
-   "limpo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "103": {
-  "nome": "037B OR_C",
-  "referencia": "igreja pentecostal ao vivo, limpo",
+  "nome": "L043 M-VAV",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 037",
-   "limpo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "104": {
-  "nome": "037C XC_C",
-  "referencia": "igreja pentecostal ao vivo, limpo",
+  "nome": "L044 M-VAV",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 037",
-   "limpo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "105": {
-  "nome": "038A XC_D",
-  "referencia": "igreja pentecostal ao vivo, base",
+  "nome": "L045 LANY_",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 038",
-   "crunch"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "106": {
-  "nome": "038B JVMc",
-  "referencia": "igreja pentecostal ao vivo, base",
+  "nome": "L046 LANY_",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 038",
-   "crunch"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "107": {
-  "nome": "038C MES_",
-  "referencia": "igreja pentecostal ao vivo, base",
+  "nome": "L047 LANY_",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 038",
-   "crunch"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "108": {
-  "nome": "039A MES_",
-  "referencia": "igreja pentecostal ao vivo, pesado",
+  "nome": "L048 LANY_",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 039",
-   "pesado"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "109": {
-  "nome": "039B EHV5",
-  "referencia": "igreja pentecostal ao vivo, pesado",
+  "nome": "L049 ROLAN",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 039",
-   "pesado"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "110": {
-  "nome": "039C XC_H",
-  "referencia": "igreja pentecostal ao vivo, pesado",
+  "nome": "L050 ROLAN",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 039",
-   "pesado"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "111": {
-  "nome": "040A BOG_",
-  "referencia": "igreja pentecostal ao vivo, solo",
+  "nome": "L051 ROLAN",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 040",
-   "solo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "112": {
-  "nome": "040B MES_",
-  "referencia": "igreja pentecostal ao vivo, solo",
+  "nome": "L052 BOOSS",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 040",
-   "solo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "113": {
-  "nome": "040C MT10",
-  "referencia": "igreja pentecostal ao vivo, solo",
+  "nome": "L053 J900_",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 040",
-   "solo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "114": {
-  "nome": "021A FD1_",
-  "referencia": "louvor, limpo",
+  "nome": "L054 J900_",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 021",
-   "limpo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "115": {
-  "nome": "021B VXO_",
-  "referencia": "louvor, limpo",
+  "nome": "L055 JVM_O",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 021",
-   "limpo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "116": {
-  "nome": "021C MT80",
-  "referencia": "louvor, limpo",
+  "nome": "L056 JVM_D",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 021",
-   "limpo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "117": {
-  "nome": "022A VXO_",
-  "referencia": "louvor, crunch",
+  "nome": "L057 RADAL",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 022",
-   "crunch"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "118": {
-  "nome": "022B JVMc",
-  "referencia": "louvor, crunch",
+  "nome": "L058 RADAL",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 022",
-   "crunch"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "119": {
-  "nome": "022C XC_O",
-  "referencia": "louvor, crunch",
+  "nome": "L059 RADAL",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 022",
-   "crunch"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "120": {
-  "nome": "023A JAZZ",
-  "referencia": "louvor, solo",
+  "nome": "L060 RADAL",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 023",
-   "solo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "121": {
-  "nome": "023B BOG_",
-  "referencia": "louvor, solo",
+  "nome": "L061 DUMBL",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 023",
-   "solo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "122": {
-  "nome": "023C HIGI",
-  "referencia": "louvor, solo",
+  "nome": "L062 JAZZ_",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 023",
-   "solo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "123": {
-  "nome": "024A FD_C",
-  "referencia": "louvor, pad/ambiente",
+  "nome": "L063 M-VAV",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 024",
-   "limpo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "124": {
-  "nome": "024B XC_C",
-  "referencia": "louvor, pad/ambiente",
+  "nome": "L064 M-VAV",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 024",
-   "limpo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "125": {
-  "nome": "024C JOHN",
-  "referencia": "louvor, pad/ambiente",
+  "nome": "L065 EHV51",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 024",
-   "limpo"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "126": {
-  "nome": "042D BOG_",
-  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "nome": "L066 EHV51",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 042",
-   "solo",
-   "rodada 2"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "127": {
-  "nome": "042E BOG_",
-  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "nome": "L067 EHV51",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 042",
-   "solo",
-   "rodada 2"
+   "biblioteca",
+   "carga 1"
   ]
  },
  "128": {
-  "nome": "042F EHV5",
-  "referencia": "Coração Valente, solo (cover Paulo Vitor)",
+  "nome": "L068 EHV51",
+  "referencia": null,
   "tags": [
    "bancada",
-   "alvo 042",
-   "solo",
-   "rodada 2"
+   "biblioteca",
+   "carga 1"
   ]
  }
 }

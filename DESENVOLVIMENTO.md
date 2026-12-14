@@ -51,6 +51,16 @@ app/
 | `bancada.py` | monta as versões e grava no app pela API. `--gravar 126 127` grava só esses slots |
 | `varrer.py` | grava as versões pela USB, mede, prevê e prepara a aba Escutar |
 | `medida_notas.py` | a medida nova, por notas (só solo, em prova) |
+| `simular.py` | junta no computador um amp gravado com a caixa e o EQ medidos; põe e confere as marcas que acusam gravação com pedaço perdido |
+| `provas.py` | provas das contas contra a pedaleira (`conta` e `cruzada`, com `gravar` e `calcular`; `biblioteca` e `filtros`, só `calcular`) |
+| `medida_timbre.py` | a medida que procura o timbre na biblioteca, descontando o efeito da frase (em prova) |
+| `prova_busca.py` | prova com resposta conhecida: misturas, placar dos separadores e o exame da busca |
+| `timbre.py` | procura o timbre de um solo na biblioteca e monta os duelos com som simulado (`provar`, `cortar`, `buscar`, `escutar`) |
+| `teste_timbre.py` e `teste_medida_timbre.py` | testes da busca e da medida, com sons inventados |
+| `separadores.py` | separa a guitarra com o BS-Roformer-SW ou o becruily (ambiente próprio, `<ambiente>/separador`) |
+| `biblioteca.py` | grava todos os amps e caixas, uma vez só, em duas cargas ([docs/25](docs/25-biblioteca-de-sons.md)) |
+| `teste_biblioteca.py` | testes do `biblioteca.py` com uma pedaleira de mentira |
+| `teste_simular.py` | testes do `simular.py` com sons inventados |
 | `teste_plataforma.py` | testes do `plataforma.py`, sem pedaleira |
 
 A ordem de uso está no [docs/24](docs/24-da-musica-ao-preset.md).
@@ -71,6 +81,8 @@ A ordem de uso está no [docs/24](docs/24-da-musica-ao-preset.md).
 | `referencias/medidas/escuta.json` | `referencias/varrer.py` (`comparar`, `frase`, `escutar`, `prever`) | o que a aba Escutar toca para cada alvo; os `.wav` ficam em `referencias/audio/` → `<ambiente>/referencias` (`/opt/mk300-audio` no Ubuntu, `C:\mk300-audio` no Windows; fora do git) |
 | `meus-timbres/avaliacoes/AAAA-MM-DD-escuta.json` | app (`PUT /api/escuta/avaliacao` e `/duelo`) | as notas da aba Escutar, uma por versão escutada, e os `duelos`, um por par (a resposta nova substitui a antiga) |
 | `referencias/medidas/bancada-frases.json` | `referencias/varrer.py frase` | medidas de cada versão com uma frase pronta: `{frase: {slot: {ajuste: …}}}` |
+| `referencias/medidas/prova-*.json` (`conta`, `cruzada`, `biblioteca`, `filtros`) | `referencias/provas.py … calcular` | diferença por faixa entre o som calculado e o gravado, e a resposta das caixas e do EQ medidos |
+| `referencias/medidas/biblioteca.json` | `referencias/biblioteca.py` | gravações feitas e refeitas, medidas de cada amp e resposta de cada caixa, filtro e EQ |
 | `referencias/medidas/previsoes.json` | `referencias/varrer.py frase` ou `prever` | a ordem que as medidas preveem, anotada **antes** da escuta; só acrescenta |
 | `medicao/diagnostico/` | app (`registro.ts`) | diário `.jsonl` (um evento por linha: app, usuario, midi, audio, passo, mensagem, erro, teste) e áudios curtos dos testes; o servidor guarda os 10 mais novos; fora do git |
 

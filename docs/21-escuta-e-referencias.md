@@ -42,9 +42,20 @@ uv pip install --python C:\mk300-audio\venv\Scripts\python.exe -r referencias\re
 New-Item -ItemType Directory -Force C:\mk300-audio\referencias
 New-Item -ItemType Junction -Path referencias\audio -Target C:\mk300-audio\referencias
 ```
+**Separador de guitarra mais novo** (usado pela busca, em ambiente próprio para não mexer no outro). No Ubuntu troque `C:/mk300-audio` por `/opt/mk300-audio` e `Scripts` por `bin` ❓ (ainda não testado lá):
+```bash
+uv venv --python 3.12 C:/mk300-audio/separador
+uv pip install --python C:/mk300-audio/separador/Scripts/python.exe audio-separator==0.49.1 audioread
+# BS-Roformer-SW (700 MB)
+C:/mk300-audio/separador/Scripts/audio-separator --download_model_only -m BS-Roformer-SW.ckpt --model_file_dir C:/mk300-audio/separador/modelos
+```
+O becruily (45 MB) são dois arquivos de [huggingface.co/becruily/mel-band-roformer-guitar](https://huggingface.co/becruily/mel-band-roformer-guitar): `becruily_guitar.ckpt` e `config.yaml`, na pasta `C:/mk300-audio/baixados/becruily/`.
+
 Para conferir se a pedaleira aparece, sem tocar nada: `<python do ambiente> -I referencias/plataforma.py`.
 
 ## 2. A bancada (slots 61–128)
+> **Desde 13/12/2026 esses slots são da [biblioteca de sons](25-biblioteca-de-sons.md).** A bancada descrita aqui está no git (commit `ce8a079`), e as gravações dela continuam no PC.
+
 - `referencias/bancada.py` monta tudo pela API do app, que valida e anota no diário:
   - **3 versões de cada preset** de música e de igreja, incluindo o **042 CV SOLO** novo (solo de "Coração Valente");
   - em cada versão, outro amp, outra caixa e outro boost, escolhidos pela pesquisa de equipamento de cada música (fichas em [`meus-timbres/referencias/`](../meus-timbres/referencias/));

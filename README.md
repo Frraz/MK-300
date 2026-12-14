@@ -75,6 +75,7 @@ O app abre em http://127.0.0.1:5300 e tem estas abas:
 | [22 · Plano do timbre automático](docs/22-plano-timbre-automatico.md) | O que falta construir: medida provada e busca automática |
 | [23 · Sessão no Windows](docs/23-sessao-windows-nam.md) | Roteiro do M-EFCS: backup, slots livres, capturas NAM e o que anotar |
 | [24 · Da música ao preset](docs/24-da-musica-ao-preset.md) | **A receita completa**: do link da música ao preset na pedaleira, o que já se sabe e o que falta automatizar |
+| [25 · Biblioteca de sons](docs/25-biblioteca-de-sons.md) | Cada amp e cada caixa gravado uma vez, para o computador procurar o timbre sozinho |
 
 ### Referência
 | Doc | Conteúdo |

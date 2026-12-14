@@ -83,7 +83,9 @@ def preparar_di():
 
 
 def reamp(di, dur, destino, entrada, saida):
-    tocar_gravar(di, destino, entrada, saida)
+    aviso = tocar_gravar(di, destino, entrada, saida)
+    if aviso:
+        print(f"⚠️ {Path(destino).name}: o som do PC falhou durante a gravação ({aviso}). Grave de novo.", flush=True)
     sr, y = ler_wav(destino)
     return sr, y
 

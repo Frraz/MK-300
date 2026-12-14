@@ -57,6 +57,9 @@ export function validarPreset(base: BaseDB, p: Preset): Problema[] {
     const modelo = acharModelo(base, mod, m.modelo);
     if (!modelo) { E(`${mod}: o modelo "${m.modelo}" não existe na V076.`, mod); continue; }
     if (m.on && modelo.ps === 'duvida') A(`${mod} ${modelo.tela}: parâmetros ainda não confirmados na tela.`, mod);
+    const high = parseFloat(String(m.p?.['High Cut']));
+    if (mod === 'CAB' && p.categoria !== 'bancada' && (high < 5 || high > 18))
+      A('High Cut só funciona de 5.0K a 18.0K: fora disso a pedaleira corta como se fosse 5.0K (medido em 13/12/2026).', mod, 'High Cut');
     for (const [param, v] of Object.entries(m.p || {})) {
       const pl = param.toLowerCase();
       // ex.: "Mid" é erro no AMP/DS, mas é o nome da base nos FX A/E/B Boost

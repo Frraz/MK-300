@@ -9,9 +9,10 @@ export type Controle =
 /** Figuras do Time com Sync On, na ordem da tela da V076 (conferido na pedaleira em 08/12/2026).
  *  Não existem 1/1, 1/2 nem 1/4D. A posição na lista é o número gravado no arquivo .dzh. */
 export const FIGURAS = ['1/4', '1/8D', '1/4T', '1/8', '1/16D', '1/8T', '1/16', '1/32D'];
+/** Só 5.0K a 18.0K: fora disso a pedaleira cai em 5.0K (medido em 13/12/2026, docs/25). */
 export const HIGH_CUTS = (() => {
   const l: string[] = [];
-  for (let k = 1; k <= 20; k += 0.5) l.push(k.toFixed(1) + 'K');
+  for (let k = 5; k <= 18; k += 0.5) l.push(k.toFixed(1) + 'K');
   return l;
 })();
 

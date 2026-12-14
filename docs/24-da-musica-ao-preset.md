@@ -10,13 +10,29 @@ Se você é o Claude e recebeu "crie o preset da música X", siga os passos na o
 | 1. Baixar a música e separar a guitarra | **sozinha** | escolher sozinha o vídeo certo |
 | 2. Achar o trecho e o tipo de som | meio a meio: o palpite erra | marcar limpo, base, pesado ou solo com confiança |
 | 3. Pesquisar o equipamento | o Claude faz | nada: é leitura |
-| 4. Montar as versões | o Claude escolhe, o script monta | escolher amp e caixa por medida, entre os 120 amps |
+| 4. Montar as versões | **solo: sozinha** (`timbre.py`, entre 100 amps e 80 caixas). O resto o Claude escolhe | passar na prova de ouvido; base e limpo |
 | 5. Levar para a pedaleira | **[você]** no M-EFCS | controle pela USB ❓ (seção 6 do [23](23-sessao-windows-nam.md)) |
 | 6. Gravar as versões | **sozinha**, depois do seu "pode" | nada |
 | 7. Medir a distância até a música | **sozinha, só para solo** | medida para base e limpo; provas da etapa B2 do [22](22-plano-timbre-automatico.md) |
-| 8. Corrigir o que falta e sobra | conta feita pelo Claude | um script que procure EQ e High Cut sozinho |
+| 8. Corrigir o que falta e sobra | **solo: sozinha**, junto com a busca (EQ e High Cut) | base e limpo |
 | 9. Escolher a melhor | **[você]**, em perguntas "1 ou 2?" | a medida acertar em várias músicas |
 | 10. Criar o preset | o Claude, com a sua aprovação | fica assim de propósito |
+
+## O atalho para solo: a busca (em teste desde 13/12/2026)
+> ⚠️ **Perdeu na primeira música (017, 13/12):** o preset que já existia venceu os 2 candidatos. Não use para trocar preset nem em outras músicas até passar na prova de ouvido ([22](22-plano-timbre-automatico.md), B2). A receita de baixo, com a escuta em rodadas, continua sendo a que funciona.
+
+Troca os passos 3 a 7 da receita abaixo por uma procura na [biblioteca de sons](25-biblioteca-de-sons.md), **sem Import all antes da escuta**. O trecho `solo` tem que estar marcado em `referencias.json` (passo 1), de preferência com 20 s ou mais.
+```
+<python> -I referencias/timbre.py cortar 017-rebirth
+<python do separador> -I referencias/separadores.py becruily <pasta> <arquivo>    # o comando pronto aparece no passo anterior
+<python> -I referencias/timbre.py buscar 017-rebirth
+<python> -I referencias/timbre.py escutar 017-rebirth
+```
+- O `buscar` leva ~2 min e guarda o resultado em `referencias/medidas/timbre-<chave>.json`. O `escutar` monta 3 duelos: 2 candidatos e o preset atual. **Não conte a previsão.**
+- **Outra rodada:** escreva as mudanças em `rodada2`, no mesmo arquivo, e rode `timbre.py escutar <chave> rodada2`. Mude uma coisa por vez.
+- Todos os sons levam o mesmo delay e a mesma sala. O preset atual é **aproximado**: ganho mais perto de 25, 50 ou 80, e os botões de tom do amp no neutro.
+- Só o vencedor vira preset (passo 8), com Import all. Depois compare a gravação da pedaleira com a simulação.
+- O separador muda o resultado: no 017, o becruily e o SW concordaram em parte dos amps e das caixas, não em todos. Confira com os dois quando houver dúvida.
 
 ## A receita
 `<python>` é `C:\mk300-audio\venv\Scripts\python.exe` no Windows e `/opt/mk300-audio/venv/bin/python` no Ubuntu. Rode da pasta do projeto, com o app aberto. A instalação está no [21](21-escuta-e-referencias.md).
@@ -110,9 +126,10 @@ Se você é o Claude e recebeu "crie o preset da música X", siga os passos na o
 ## Músicas feitas
 | Preset | Música | Duelos | Som escolhido | Situação |
 |---|---|---|---|---|
-| **042 CV SOLO** | Coração Valente, solo (cover de Paulo Vitor) | venceu 5 de 5 | `2TS8` (Gain 15) → Bogner Shiva `88BOG_SOLO` (Gain 70) → `5BOG_57`, High Cut 5.5K; EQ com mais corpo e menos 3.2 kHz; delay 1/4 e Hall. Valores na [receita 8 do doc 15](15-guia-criacao-de-timbres.md) | na pedaleira desde 13/12; falta a opinião tocando. [Análise](../meus-timbres/avaliacoes/2026-12-13-analise.md) |
+| **042 CV SOLO** | Coração Valente, solo (cover de Paulo Vitor) | venceu 5 de 5 | `2TS8` (Gain 15) → Bogner Shiva `88BOG_SOLO` (Gain 70) → `5BOG_57`, High Cut 5.5K; EQ com mais corpo e menos 3.2 kHz; delay 1/4 e Hall. Valores na [receita 8 do doc 15](15-guia-criacao-de-timbres.md) | na pedaleira desde 13/12. **Opinião tocando (13/12): "muito bom, bem próximo da referência"**. [Análise](../meus-timbres/avaliacoes/2026-12-13-analise.md) |
+| **017 LD MELODIC** (melhorado) | Angra, "Rebirth" ao vivo, 2º solo | 1 vitória e 1 "não sei" | o preset que já existia, com mais corpo no EQ: 100Hz +2, 200Hz +6, 400Hz +4 | no app desde 13/12; falta salvar na pedaleira. **Opinião tocando:** melhor, "satisfatório", ainda não 100%. Os 2 candidatos da busca perderam. [Análise](../meus-timbres/avaliacoes/2026-12-13-analise.md) |
 
-Próximas, na ordem: **017 Rebirth** → solos de igreja (**023** e **040**) → igreja base e limpo → o resto.
+Próximas, na ordem: corrigir a busca, que aceita som abafado → solos de igreja (**023** e **040**) → igreja base e limpo → o resto.
 
 ## O que já se sabe
 Só entra aqui o que veio de escuta ou medida neste projeto. A coluna da direita diz o quanto confiar.
@@ -126,9 +143,16 @@ Só entra aqui o que veio de escuta ou medida neste projeto. A coluna da direita
 | Som abafado pede **outra caixa**; só o EQ não bastou | conta feita sobre a 101. A versão com a caixa trocada (128) ainda ficou escura |
 | O **ganho** do amp (35 a 90) quase não muda o equilíbrio grave/agudo | medido em 099 e 100 |
 | Pres e Treble do amp mudam o agudo e **também o volume**, até uns 3 dB | medido em 126–128 |
+| **Distância menor na busca não quer dizer som mais parecido para o ouvido.** Sempre incluir o preset atual nos duelos | 017: a busca errou os 3 duelos |
+| **"Abafado" = médio sobrando (630–1250 Hz) e brilho faltando (2,5–5 kHz).** Corrigir os dois no EQ e no High Cut fez o mesmo amp passar de perdedor a vencedor | 017, rodada 2, um amp |
+| Perguntar se há **pedal** (wah, volume) no solo antes de medir: ele muda o brilho no meio da nota | 042 e 017, observação do usuário |
 | A descrição do usuário é boa pista: "fino", "estridente" e "abafado" apareceram nas medidas | 042, três versões |
 | As medidas acham o **caminho** (diferença grande), mas erram no **ajuste fino** (~1 dB) | 042: 4 e 5 acertos em 5 nos duelos grandes; as duas erraram a vencedora no ajuste fino |
 | Gravar a mesma versão duas vezes dá o mesmo resultado (volume até 0,1 dB; distância nova até 0,2) | 099 gravada duas vezes em 13/12 |
+| **Amp e caixa podem ser gravados separados e juntados no computador** (até 0,6 dB por faixa; com EQ, até 0,9 dB) | provas de 13/12: 5 combinações em solo e base, 1 no limpo |
+| Essa conta erra abaixo de 125 Hz (até 3 dB) e de 8 kHz para cima (2 a 18 dB a menos) nos sons com drive. São regiões fracas nesses sons | provas de 13/12 |
+| A caixa se mede com varredura **baixa** (−26 dB). A forte (−9 dB) deu até 6 dB de erro perto de 1 kHz, causa desconhecida ❓ | preset 083, uma gravação |
+| O gravador do Windows pode perder 10 ms no meio do som | 13/12: achado comparando a gravação com a conta |
 
 As regras de volume, chiado e afinação baixa estão em "Calibrado no meu equipamento", no [15](15-guia-criacao-de-timbres.md#calibrado-no-meu-equipamento).
 

@@ -73,7 +73,10 @@ describe('gerar a partir da ficha', () => {
     });
   }
   it('17 gerado = exportação da pedaleira nos blocos montados fielmente (DS, AMP, CAB, EQ, DLY, REV)', () => {
-    const g = presetParaDzh(db, ficha(17), base, moldes, arq.controlesPadrao);
+    const f = ficha(17);
+    // a amostra é de 08/12/2026; em 13/12 o 017 ganhou corpo no EQ. Aqui vale o EQ da época
+    f.modulos.EQ.p = Object.assign({}, f.modulos.EQ.p, { '100Hz': -1, '200Hz': 0, '400Hz': 0 });
+    const g = presetParaDzh(db, f, base, moldes, arq.controlesPadrao);
     const a = lerPreset(g.bytes), b = lerPreset(amostra(17));
     for (const id of [3, 4, 5, 6, 8, 9]) {
       expect(a.modelo[id]).toBe(b.modelo[id]);

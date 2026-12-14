@@ -17,7 +17,7 @@
 - O ranking automático (`varrer.py comparar`) **contrariou o ouvido**. Não use para escolher nada.
 - Ele é iniciante: um passo por vez, dizendo o que deve aparecer na tela.
 
-**Sobre a pedaleira agora:** os slots 9–42 têm os presets dele e os **61–128 têm a bancada de teste**. O backup de 13/12 às 04h33 (`dzh/backup/`) já inclui tudo isso. Os slots **43–60 são livres no projeto, mas ainda têm presets de fábrica** (conferido no backup de 13/12); os **129–159** estão vazios (`USER PRESET`) e servem para teste.
+**Sobre a pedaleira agora:** os slots 9–42 têm os presets dele e os **61–128 têm a bancada de teste** (a [biblioteca de sons](25-biblioteca-de-sons.md) vai entrar no lugar). O backup de 13/12 às 04h33 (`dzh/backup/`) já inclui tudo isso. Os slots **43–60 são livres no projeto, mas ainda têm presets de fábrica** (conferido no backup de 13/12); os **129–159** estão vazios (`USER PRESET`) e servem para teste.
 
 ## 1. Preparar
 - [x] No Ubuntu: `git push` (você).

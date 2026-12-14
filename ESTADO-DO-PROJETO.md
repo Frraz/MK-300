@@ -27,7 +27,7 @@
 | **Aba Medir** (re-amp pela USB, comandado por MIDI) | `app/src/medir/`, `docs/20`, `medicao/` | **usada na pedaleira em 11/12**: MIDI provado (escala 0–127, Dry, Resample), primeira medição completa; volume com freios desde 11/12 |
 | **Referências + bancada + aba Escutar** | `referencias/`, `meus-timbres/referencias/`, `app/src/paginas/Escutar.tsx`, `docs/21` | **primeiro preset feito pela receita inteira: 042 CV SOLO** (13/12). 18 referências separadas, bancada medida. ⚠️ O ranking automático (`comparar`) contrariou a escuta em 12/12: não usar para escolher. A medida nova está em prova e só serve para solo (`docs/22`). Áudio fora do git, em cada PC (`docs/21`) |
 | Formato .dzh: ler e gerar presets, lote seguro | aba **Pedaleira**, `docs/19`, `dzh/` | **provado na pedaleira** (019 RF THRASH no slot 40) |
-| Presets | 1–8 fábrica (consulta) · 9–42 e 160 no `presets.json` com o volume de 08/12 (importado em 12/12) · 61–125 **bancada de teste** (12/12, importada) · 126–128 rodada 2 do 042 · **042 CV SOLO** na pedaleira desde 13/12, 04h33 | `meus-timbres/banco-*`, notas no app |
+| Presets | 1–8 fábrica (consulta) · 9–42 e 160 no `presets.json` com o volume de 08/12 (importado em 12/12) · 61–125 **bancada de teste** (12/12, importada) · 126–128 rodada 2 do 042 · no app, 61–128 já são a **biblioteca de sons**, carga 1 (na pedaleira desde 13/12, 05h20) · **042 CV SOLO** na pedaleira desde 13/12, 04h33 | `meus-timbres/banco-*`, notas no app |
 | Testes automáticos | `app/testes/` (288 unitários, incluindo a análise de áudio conferida com gravações reais e a API da escuta), `npm run teste:pedaleira` (navegador) | passando |
 
 ## Decisões tomadas
@@ -72,6 +72,13 @@
 | 13/12 | **042 CV SOLO, o primeiro preset feito da música ao fim.** A versão D venceu os 5 duelos dela, sem você ver os nomes: a A com High Cut 5.5K e EQ com mais corpo e menos agudo. Nos duelos grandes as medidas acertaram 4 e 5 de 5; no ajuste fino erraram as duas. Preset Vol 26, estimado. Importado e conferido byte a byte às 04h33. |
 | 13/12 | **O repositório tem que bastar sozinho.** O projeto vai criar presets a partir de músicas, então a receita, as lições e o grau de certeza ficam no `docs/24`. Um teste novo (`documentacao`) acusa link quebrado, doc fora do índice e música sem preset. |
 | 13/12 | **Biblioteca de sons: gravar uma vez, procurar no computador.** Você não quer testar centenas de presets por música. Em vez disso, cada amp e cada caixa da pedaleira é gravado **uma vez**, e o computador combina amp, ganho, boost, caixa e EQ e traz os 2 melhores. A sua parte: até 3 perguntas por música e a aprovação. O NAM A2 entra só onde superar os amps da pedaleira, comparado no seu PC (nada da música vai para sites). Cada etapa tem uma prova; se falhar, paramos. |
+| 13/12 | **A conta no computador bate com a pedaleira.** O amp gravado sozinho, somado à caixa medida em outro preset, ficou a até 0,6 dB da gravação real em solo e base pesada (5 combinações) e a até 0,9 dB com EQ e High Cut. No limpo, 5 das 6 faixas bateram em 0,2 dB; o chiado deu 2,9 dB, mas está 70 dB abaixo do resto, no limite dos 24 bits. **A regra mudou depois de ver esse resultado:** faixa mais de 60 dB abaixo da mais forte não conta. Detalhes no [doc 24](docs/24-da-musica-ao-preset.md#o-que-já-se-sabe). |
+| 13/12 | **O gravador do Windows às vezes perde 10 ms** no meio do som. Agora ele usa mais folga de memória e mostra o aviso do sistema. A biblioteca vai levar uma marca no começo e no fim de cada gravação e regravar se a distância mudar (funcionou na carga 1: 3 de 549 refeitas). |
+| 13/12 | **Faixa mais de 60 dB abaixo da mais forte não conta nas provas** (você aprovou). Os slots 61–128 passam a ser da biblioteca de sons; a bancada antiga fica no commit `ce8a079`. |
+| 13/12 | **High Cut 20.0K não abre o filtro:** a pedaleira corta como ~4,7K. O app avisa acima de 18.0K. Nenhum preset seu usa mais de 10K. |
+| 13/12 | **O High Cut só funciona de 5.0K a 18.0K** (carga 2). Fora disso a pedaleira toca como em 5.0K. O app só oferece essa faixa e avisa se um preset sair dela. Os seus usam de 5.5K a 9.0K: nada muda. A busca automática fica em até 10.0K, onde a conta acerta em até 0,35 dB; em 12.0K e 18.0K ela errou 1,1 a 1,2 dB no chiado do limpo e não passou. |
+| 13/12 | **A busca automática já funciona para solo, no computador.** O separador BS-Roformer-SW fez a base pesada passar no exame (89%); o limpo só passou descontando o erro da separação, então ali o computador só sugere. O `timbre.py` procura amp, ganho, boost, caixa, High Cut e EQ: nos 9 solos conhecidos ficou a 1,9 dB do som certo, contra 6,8 de um solo genérico. Falta a prova que vale, o seu ouvido. Ver [doc 22](docs/22-plano-timbre-automatico.md), B2 e B3. |
+| 13/12 | **017 Rebirth: a busca automática perdeu.** Nos 3 duelos você preferiu o preset atual aos 2 candidatos, na ordem contrária à do computador. O 017 ficou com o mesmo amp e a mesma caixa; depois ganhou só mais corpo no EQ, aprovado por você na guitarra. A busca não vai para o 023, o 040 nem outra música antes de entendermos o erro (regra do plano: prova que falha, paramos). Ver a [análise](meus-timbres/avaliacoes/2026-12-13-analise.md). |
 
 ## Pendências
 **Com você (na pedaleira):**
@@ -87,9 +94,20 @@
 - [x] **3 duelos de ajuste fino da D** (13/12): a D **como está** venceu Treble 30 e Pres 25.
 - [x] **042 CV SOLO criado no app** (13/12, com a sua aprovação): a D com Preset Vol 26.
 - [x] **042 na pedaleira** (13/12, 04h33): só o 042 mudou, igual ao arquivo do app.
-- [x] **042 tocado com a sua guitarra** (13/12): as notas longas seguram. O timbre ainda não dá para julgar, porque você está aprendendo o solo: fica como está por enquanto.
+- [x] **042 tocado com a sua guitarra** (13/12): as notas longas seguram. No começo o timbre não dava para julgar; mais tarde, no mesmo dia, a sua opinião foi: "muito bom, bem próximo da referência". Fica como está.
 - [ ] **Volume geral alto:** o seu master fica em 5–6 e ainda está alto. Resolver depois da biblioteca de sons, baixando o mesmo tanto em todos os presets 9–42.
-- [ ] ❓ **Teste do volume no 160 CALIBRA:** em 13/12 o chiado não voltou (silêncio), mas no 099 o som voltava normalmente. Repetir com o 160 conferido na tela (`varrer.py calibra`).
+- [ ] ❓ **Teste do volume no 160 CALIBRA:** em 13/12 o chiado não voltou (silêncio), mas no 099 o som voltava normalmente. Repetido no mesmo dia, depois do preparo com o 160 na tela: **silêncio de novo** (a volta é o silêncio digital do Resample, então o modo estava certo). Testado e descartado: esperar 3,5 s depois de trocar o modo e ligar o bloco VOL (CC 20) não trouxeram o som. Causa ainda desconhecida. Em 11/12 o mesmo 160 funcionou na aba Medir. Não afeta a biblioteca, que mede o próprio caminho; afeta só a aba Medir.
+- [x] **Provas da conta** (13/12): `provas.py conta` e `cruzada` gravadas com a bancada que já estava na pedaleira.
+- [x] **Biblioteca, carga 1 importada** (13/12, 05h20): só 61–128 mudaram, e os 160 slots estão iguais ao arquivo do app.
+- [x] **Biblioteca, carga 1 gravada** (13/12): 549 gravações, 3 refeitas sozinhas. A prova com as caixas dela passou: até 0,64 dB por faixa.
+- [x] **Biblioteca, carga 2** (13/12): importada (só 61–92 mudaram) e gravada, 261 gravações, 1 refeita sozinha.
+- [ ] ❓ **Limites do High Cut na tela:** girar o High Cut do CAB até o mínimo e o máximo. A medida diz 5.0K e 18.0K.
+- [x] **Prova da busca e dos separadores** (13/12): solo e base pesada passaram; limpo só sugere ([doc 22](docs/22-plano-timbre-automatico.md), B2).
+- [x] **017 Rebirth, 3 duelos** (13/12): o preset atual venceu; nada foi para a pedaleira.
+- [x] **017 Rebirth, rodada 2** (13/12): os dois sons que perderam estavam "meio abafados". Com o brilho corrigido, um deles venceu o preset atual. O 017 com mais corpo não perdeu nenhum duelo, mas contra o atual deu "não sei".
+- [x] **017 com mais corpo** (13/12): na sua guitarra ficou melhor; "satisfatório", ainda não 100%. EQ novo no app: 100Hz +2, 200Hz +6, 400Hz +4.
+- [ ] **Salvar o 017 novo na pedaleira:** repetir os três valores no EQ e salvar no 017 (ou ir no próximo Import all).
+- [ ] **Pedal (wah?) no 042 e no 017:** há pedal no solo de Coração Valente (certeza sua) e talvez no Rebirth. Descobrir qual e em que momento, e só então pôr no preset.
 - [ ] Gravar 5 frases curtas na sua guitarra (~10 min): opcional, só para confirmar no fim.
 - [x] Importar 37–41 (foi no lote de 12/12).
 - [x] **160 CALIBRA** já está na pedaleira (conferido no Share all de 13/12, 03h03).
@@ -106,8 +124,9 @@
 - [ ] Glob: TAIL em Auto, PEDAL-1 com A/B Convert ON, calibrar o Pedal 1 (o Painel do app lista).
 
 **Com o Claude (depois dos testes):**
+- [ ] **Corrigir a busca para solo:** ela aceita som com médio demais e brilho de menos. Provar o conserto em música nova, não no 017.
 - [ ] **Timbre automático:** etapas B1 a B5 do [doc 22](docs/22-plano-timbre-automatico.md), pela receita do [doc 24](docs/24-da-musica-ao-preset.md).
-- [ ] **Script do ajuste de EQ e High Cut:** simular sobre a gravação e propor a correção. No 042 a conta foi feita à mão.
+- [x] **Script do ajuste de EQ e High Cut** (13/12): faz parte do `timbre.py`, só para solo.
 - [ ] **Medida para base e limpo:** a nova só serve para solo.
 - [ ] Com o que você conferir na tela, confirmar a ordem dos knobs do MW-808, Dtype, Duck e Shimmer, e tirar os "confira".
 - [ ] Ainda ❓: Pedal 2, o segurar dos footswitches (bytes 4–5) e os delays/reverbs não vistos (Tremolo, Filter, Dual, Lofi, Pattern, Ice, Reverse, Bloom, Cloud, Swell).
@@ -118,10 +137,10 @@
 - [x] Backups enxutos (11/12/2026): 4 Share all antigos, 39 arquivos gerados e 11 cópias inteiras do `presets.json` foram para a Lixeira (continuam no git). `dzh/` caiu de 1,3 MB para 480 KB e `presets/historico/` de 912 KB para quase nada.
 
 ## Próximo passo recomendado
-1. **Provar a conta:** amp sozinho + caixa medida + EQ no computador tem que bater com a gravação real (até 1 dB por faixa).
-2. **Gravar a biblioteca** de amps e caixas (dois Import all, sozinho por algumas horas).
-3. **Provar** o separador de guitarra e a medida, só no PC.
-4. **017, 023 e 040** pela busca automática; dando certo, as outras músicas de uma vez.
+1. ~~Provar a conta~~ (feito em 13/12).
+2. ~~Gravar a biblioteca~~ de amps e caixas ([doc 25](docs/25-biblioteca-de-sons.md)) (feito em 13/12).
+3. ~~Provar o separador e a medida~~ (feito em 13/12: solo e base pesada).
+4. **Corrigir a busca** (aceita som abafado) e provar em música nova; depois **023 e 040** e, dando certo, as outras de uma vez.
 5. **NAM A2** onde a pedaleira não chegar ([doc 23](docs/23-sessao-windows-nam.md)).
 
 ## Relógio do PC (dual boot)

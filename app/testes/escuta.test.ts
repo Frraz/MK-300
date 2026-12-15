@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { Readable } from 'node:stream';
 import { audio, lufs, pico } from '../shared/analise-audio.ts';
-import { candidatos, embaralhar, emPalavras, faltam, ganhoIgualado, montarDuelos, placar, respondidos, LUFS_ESCUTA, pronto, type AlvoEscuta, type Duelo } from '../shared/escuta.ts';
+import { candidatos, eliminatoria, embaralhar, emPalavras, faltam, ganhoIgualado, montarDuelos, placar, proximoAlvo, realDe, respondidos, temDuelos, LUFS_ESCUTA, pronto, type AlvoEscuta, type Duelo } from '../shared/escuta.ts';
 import { criarEscuta, limparAvaliacao, limparDuelo } from '../server/escuta-api.ts';
 
 const seno = (amp: number, seg = 3, sr = 44100) => {
@@ -180,5 +180,40 @@ describe('API da escuta', () => {
     const dia = (await chamar('GET', '/api/escuta/avaliacoes')).json;
     expect(dia.duelos).toHaveLength(1);
     expect(dia.avaliacoes).toHaveLength(1);
+  });
+  it('sem dia pedido, traz os duelos de ontem também; com dia, só os dele', async () => {
+    const ontem = { alvo: 9, lado1: 'slot:9/simulado/A-1', lado2: 'slot:9/simulado/B-1', escolha: '2' };
+    fs.writeFileSync(path.join(tmp, 'meus-timbres/avaliacoes/2020-01-01-escuta.json'), JSON.stringify({ data: '2020-01-01', avaliacoes: [], duelos: [ontem] }));
+    expect((await chamar('GET', '/api/escuta/avaliacoes')).json.duelos[0]).toEqual(ontem);
+    expect((await chamar('GET', '/api/escuta/avaliacoes?dia=2020-01-01')).json.duelos).toEqual([ontem]);
+  });
+});
+
+describe('pergunta de gosto e próximo alvo', () => {
+  const v = (letra: string) => ({ slot: 9, nome: letra, letra, ajuste: `${letra}-1`, distancia: null, crest: 0, arquivo: `_simulado/${letra}.wav`, frase: 'simulado' });
+  const gosto: AlvoEscuta = { slot: 9, nome: 'Limpo', alvoCrest: null, gosto: true, referencias: [], versoes: [v('A'), v('B')], atual: null };
+  it('não precisa de música, mas precisa do áudio', () => {
+    expect([temDuelos(gosto), pronto(gosto), temDuelos({ ...gosto, gosto: false })]).toEqual([true, true, false]);
+    expect(temDuelos({ ...gosto, versoes: [v('A'), { ...v('B'), temAudio: false }] })).toBe(false);
+  });
+  it('vai para o próximo com pergunta em aberto e para quando acaba', () => {
+    const outro = { ...gosto, slot: 13 };
+    const [a, b] = gosto.versoes.map(realDe);
+    const feito = (alvo: number): Duelo => ({ alvo, lado1: a, lado2: b, escolha: '1' });
+    expect(proximoAlvo([gosto, outro], [feito(9)], 9)?.slot).toBe(13);
+    expect(proximoAlvo([gosto, outro], [feito(13)], 13)?.slot).toBe(9);
+    expect(proximoAlvo([gosto, outro], [feito(9), feito(13)], 13)).toBeNull();
+  });
+  it('eliminatória: 3 sons, 2 perguntas; o vencedor segue, e no empate fica o preset de hoje', () => {
+    const alvo: AlvoEscuta = { ...gosto, eliminatoria: true, versoes: [v('A'), v('B'), { ...v('C'), hoje: true }] };
+    const jogar = (escolher: (par: { lado1: string; lado2: string }) => Duelo['escolha']) => {
+      const feitos: Duelo[] = [];
+      for (let e = eliminatoria(alvo, feitos); e.par; e = eliminatoria(alvo, feitos)) feitos.push({ alvo: 9, ...e.par, escolha: escolher(e.par) });
+      return { n: feitos.length, campeao: eliminatoria(alvo, feitos).campeao };
+    };
+    for (const x of alvo.versoes.map(realDe)) {
+      expect(jogar((p) => (p.lado1 === x ? '1' : p.lado2 === x ? '2' : 'nao-sei'))).toEqual({ n: 2, campeao: x });
+    }
+    expect(jogar(() => 'nao-sei').campeao).toBe(realDe(alvo.versoes[2]));
   });
 });

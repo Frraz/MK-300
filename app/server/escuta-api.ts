@@ -1,7 +1,7 @@
 // API da aba Escutar: trechos das referências e da bancada, e as suas notas.
 //   GET /api/escuta/manifesto          referencias/medidas/escuta.json (gerado por referencias/varrer.py), com temAudio: o .wav está neste PC?
 //   GET /api/escuta/audio?arquivo=     um .wav de referencias/audio/ (pasta/arquivo.wav; o áudio fica fora do git)
-//   GET /api/escuta/avaliacoes?dia=    meus-timbres/avaliacoes/AAAA-MM-DD-escuta.json
+//   GET /api/escuta/avaliacoes?dia=    meus-timbres/avaliacoes/AAAA-MM-DD-escuta.json (sem dia: notas de hoje + duelos de todos os dias)
 //   PUT /api/escuta/avaliacao          { alvo, real, ... } → grava no arquivo do dia (substitui a nota da mesma versão)
 //   PUT /api/escuta/duelo              { alvo, lado1, lado2, escolha } → campo `duelos` do arquivo do dia (substitui o mesmo par)
 import fs from 'node:fs';
@@ -70,6 +70,11 @@ export function criarEscuta(raiz: string) {
     return JSON.parse(fs.readFileSync(arquivoDia(dia), 'utf8')); // arquivo estragado dá erro: nunca é trocado por um vazio
   }
 
+  function todosOsDuelos(): Duelo[] {
+    if (!fs.existsSync(AVAL)) return [];
+    return fs.readdirSync(AVAL).filter((f) => /^\d{4}-\d{2}-\d{2}-escuta\.json$/.test(f)).sort().flatMap((f) => lerDia(f.slice(0, 10)).duelos ?? []);
+  }
+
   function gravarDia(dia: string, d: ReturnType<typeof lerDia>) {
     fs.mkdirSync(AVAL, { recursive: true });
     const f = arquivoDia(dia);
@@ -110,7 +115,8 @@ export function criarEscuta(raiz: string) {
       if (req.method === 'GET' && url === '/api/escuta/avaliacoes') {
         const dia = q.get('dia') || hoje();
         if (!DIA.test(dia)) { json(res, 400, { erro: 'Dia inválido.' }); return true; }
-        json(res, 200, lerDia(dia));
+        // sem dia pedido: as notas de hoje e os duelos de todos os dias (pergunta respondida ontem não volta hoje)
+        json(res, 200, q.get('dia') ? lerDia(dia) : { ...lerDia(dia), duelos: todosOsDuelos() });
         return true;
       }
       if (req.method === 'PUT' && url === '/api/escuta/avaliacao') {

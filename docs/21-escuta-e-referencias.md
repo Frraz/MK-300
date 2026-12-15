@@ -114,6 +114,7 @@ Pelo terminal, sem o navegador e sem você clicar em nada:
 
 ## 4. A aba Escutar
 - **"1 ou 2?" (duelos, desde 13/12/2026):** aparece quando as versões tocam a mesma frase. Você ouve a guitarra da música e dois sons sem nome e escolhe o mais parecido, ou "Não sei". No fim vem o placar e o que falta ou sobra em cada um. O botão **1 ou 2?** troca para as notas de 0 a 10.
+- **Pergunta de gosto e eliminatória (desde 14/12/2026):** num alvo de gosto (ex.: "013 · Crunch (gosto)") não há música: a pergunta é "De qual você gosta mais?". Quando há 3 versões, é eliminatória: o vencedor enfrenta a próxima ("Pergunta 1 de 2"), e no fim aparece "Ficou: …". O **preset de hoje** (gravado pelo `atuais.py`) sempre entra e, no "Não sei", fica. O botão **Próximas perguntas** leva ao próximo alvo sem resposta. Os duelos de dias anteriores continuam valendo (a data virar não apaga o que já foi respondido).
 - **A música:** só a guitarra, a música inteira, ou **"Tocar junto"**, que é a banda sem a guitarra para você tocar pelo preset.
 - **As versões:** uma frase pronta, ou o seu DI, passando por cada versão.
   - Tudo no **mesmo volume** (−20 LUFS, sem passar de −1 dBFS de pico), para o mais alto não ganhar só por ser mais alto.

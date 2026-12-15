@@ -2,7 +2,7 @@
 // As notas vão para meus-timbres/avaliacoes/AAAA-MM-DD-escuta.json, que o Claude lê para ajustar os presets.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Square, Repeat, EyeOff, Eye, Save, Headphones } from 'lucide-react';
-import { candidatos, pronto, type AlvoEscuta, type Avaliacao, type Duelo, type Manifesto } from '../../shared/escuta';
+import { candidatos, pronto, proximoAlvo, temDuelos, type AlvoEscuta, type Avaliacao, type Duelo, type Manifesto } from '../../shared/escuta';
 import { carregarTrecho, Tocador, type Saida } from '../escuta/tocador';
 import { Duelos } from '../escuta/Duelos';
 import { pad3 } from '../../shared/formato';
@@ -65,8 +65,9 @@ export function Escutar() {
 
   const alvo: AlvoEscuta | undefined = useMemo(() => manifesto?.alvos.find((a) => a.slot === slot), [manifesto, slot]);
   // duelos só com as versões que tocam a mesma frase, todas gravadas neste PC
-  const temDuelos = !!alvo && alvo.versoes.length > 1 && alvo.versoes.every((v) => v.frase && v.temAudio !== false) && !!alvo.referencias[0] && alvo.referencias[0].temAudio !== false;
-  const emDuelos = temDuelos && modo === 'duelos';
+  const comDuelos = !!alvo && temDuelos(alvo);
+  const proximo = alvo && manifesto ? proximoAlvo(manifesto.alvos, duelos, alvo.slot) : null;
+  const emDuelos = comDuelos && modo === 'duelos';
   const lista = useMemo(() => (alvo ? candidatos(alvo, cego, semente) : []), [alvo, cego, semente]);
 
   async function tocar(id: string, arquivo: string, curto?: { inicio: number; duracao: number }) {
@@ -122,7 +123,7 @@ export function Escutar() {
               </select>
             </label>
             <div className="acoes">
-              {temDuelos && (
+              {comDuelos && (
                 <button type="button" className={'btn' + (emDuelos ? ' ativo' : '')} aria-pressed={emDuelos} onClick={() => { tocador.current?.parar(); setTocando(null); setModo(emDuelos ? 'notas' : 'duelos'); }}>1 ou 2?</button>
               )}
               <button type="button" disabled={emDuelos} className={'btn' + (cego ? ' ativo' : '')} aria-pressed={cego} onClick={() => { tocador.current?.parar(); setCego(!cego); }}>
@@ -151,7 +152,7 @@ export function Escutar() {
 
           {alvo && (
             <>
-              <section className="medir-secao">
+              {!alvo.gosto && <section className="medir-secao">
                 <h2>A música</h2>
                 {!alvo.referencias.length && <p className="muted">Este preset ainda não tem trecho de referência marcado.</p>}
                 <ul className="escutar-refs">
@@ -171,11 +172,12 @@ export function Escutar() {
                   })}
                 </ul>
                 <p className="muted">A "guitarra" foi separada da música por computador. Em vídeo ao vivo ela vem com o som da sala: vale como tendência.</p>
-              </section>
+              </section>}
 
               {emDuelos ? (
                 <Duelos key={alvo.slot} alvo={alvo} duelos={duelos} semente={semente} tocando={tocando} tocar={tocar}
-                  parar={() => { tocador.current?.parar(); setTocando(null); }} aoResponder={(d) => setDuelos((l) => [...l, d])} />
+                  parar={() => { tocador.current?.parar(); setTocando(null); }} aoResponder={(d) => setDuelos((l) => [...l, d])}
+                  proximo={proximo && { nome: `${pad3(proximo.slot)} · ${proximo.nome}`, ir: () => { tocador.current?.parar(); setTocando(null); setSlot(proximo.slot); } }} />
               ) : (
               <section className="medir-secao">
                 <h2>Versões{cego ? ' (às cegas)' : ''}</h2>

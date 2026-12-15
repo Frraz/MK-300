@@ -2,11 +2,15 @@
 import { lufs, pico, type Audio } from './analise-audio.ts';
 
 export interface RefTrecho { chave: string; musica: string; versao: string; trecho: string; crest: number; guitarra: string; mix: string; resto: string; /** pedaço curto (s) para os duelos (varrer.py prever) */ curto?: { inicio: number; duracao: number }; /** o servidor preenche: false = o áudio não está neste PC */ temAudio?: boolean }
-export interface VersaoBancada { slot: number; nome: string; letra: string; ajuste: string; distancia: number | null; crest: number; arquivo: string; /** frase seca tocada (referencias/frases.py); sem ela, é o seu DI */ frase?: string; /** versão menos música, em dB, nas FAIXAS_DUELO (varrer.py prever) */ diferenca?: number[]; temAudio?: boolean }
+export interface VersaoBancada { slot: number; nome: string; letra: string; ajuste: string; distancia: number | null; crest: number; arquivo: string; /** frase seca tocada (referencias/frases.py); sem ela, é o seu DI */ frase?: string; /** versão menos música, em dB, nas FAIXAS_DUELO (varrer.py prever) */ diferenca?: number[]; /** é o preset como está hoje na pedaleira */ hoje?: boolean; temAudio?: boolean }
 export interface AlvoEscuta {
   slot: number;
   nome: string;
   alvoCrest: number | null;
+  /** pergunta de gosto, sem música para comparar: "de qual você gosta mais?" */
+  gosto?: boolean;
+  /** o vencedor enfrenta o próximo (N sons = N−1 perguntas), em vez de todos contra todos. Empate: fica o preset de hoje (`hoje`) */
+  eliminatoria?: boolean;
   referencias: RefTrecho[];
   versoes: VersaoBancada[];
   atual: { slot: number; arquivo: string; crest: number; distancia: number | null; temAudio?: boolean } | null;
@@ -49,7 +53,7 @@ export function ganhoIgualado(a: Audio, alvo = LUFS_ESCUTA): number {
 }
 
 /** O alvo dá para comparar agora? (a guitarra da música e pelo menos uma versão estão neste PC) */
-export const pronto = (a: AlvoEscuta) => a.referencias.some((r) => r.temAudio !== false) && a.versoes.some((v) => v.temAudio !== false);
+export const pronto = (a: AlvoEscuta) => (a.gosto || a.referencias.some((r) => r.temAudio !== false)) && a.versoes.some((v) => v.temAudio !== false);
 
 /** Embaralha de forma repetível (mesma semente → mesma ordem), para o modo às cegas. */
 export function embaralhar<T>(lista: T[], semente: number): T[] {
@@ -98,6 +102,41 @@ export function respondidos(duelos: Duelo[], alvo: number, reais: string[]): Due
 export function faltam(pares: { lado1: string; lado2: string }[], feitos: Duelo[]) {
   const ja = new Set(feitos.map((d) => chavePar(d.lado1, d.lado2)));
   return pares.filter((p) => !ja.has(chavePar(p.lado1, p.lado2)));
+}
+
+/** Dá para fazer os duelos deste alvo? Todas as versões tocam a mesma frase e estão neste PC, e há música (ou é pergunta de gosto). */
+export const temDuelos = (a: AlvoEscuta) => a.versoes.length > 1 && a.versoes.every((v) => v.frase && v.temAudio !== false)
+  && (!!a.gosto || (!!a.referencias[0] && a.referencias[0].temAudio !== false));
+
+/** Eliminatória: a disputa em aberto (null se acabou), quantas já foram e quem está ganhando. A ordem é sorteada, mas fixa por alvo. */
+export function eliminatoria(a: AlvoEscuta, duelos: Duelo[]): { par: { lado1: string; lado2: string } | null; feitas: number; total: number; campeao: string } {
+  const ordem = embaralhar(a.versoes, a.slot * 7919 + 1);
+  let campeao = ordem[0];
+  for (let i = 1; i < ordem.length; i++) {
+    const novo = ordem[i], reais = [realDe(campeao), realDe(novo)];
+    const d = respondidos(duelos, a.slot, reais)[0];
+    if (!d) {
+      const [lado1, lado2] = embaralhar(reais, a.slot * 104729 + i);
+      return { par: { lado1, lado2 }, feitas: i - 1, total: ordem.length - 1, campeao: realDe(campeao) };
+    }
+    const venceu = d.escolha === 'nao-sei' ? (novo.hoje ? reais[1] : reais[0]) : d.escolha === '1' ? d.lado1 : d.lado2;
+    if (venceu === reais[1]) campeao = novo;
+  }
+  return { par: null, feitas: ordem.length - 1, total: ordem.length - 1, campeao: realDe(campeao) };
+}
+
+/** Ainda há pergunta em aberto neste alvo? */
+export function emAberto(a: AlvoEscuta, duelos: Duelo[]): boolean {
+  if (!temDuelos(a)) return false;
+  if (a.eliminatoria) return eliminatoria(a, duelos).par !== null;
+  const reais = a.versoes.map(realDe);
+  return respondidos(duelos, a.slot, reais).length < (reais.length * (reais.length - 1)) / 2;
+}
+
+/** O próximo alvo com pergunta sem resposta, depois do atual (dá a volta na lista). */
+export function proximoAlvo(alvos: AlvoEscuta[], duelos: Duelo[], atual: number): AlvoEscuta | null {
+  const i = alvos.findIndex((a) => a.slot === atual);
+  return [...alvos.slice(i + 1), ...alvos.slice(0, Math.max(i, 0))].find((a) => emAberto(a, duelos)) ?? null;
 }
 
 /** Vitória = 1 ponto, "não sei" = meio para cada lado. Da mais parecida para a menos. */

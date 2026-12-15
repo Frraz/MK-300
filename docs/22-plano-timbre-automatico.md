@@ -61,6 +61,11 @@ E pedir para você descrever o que falta não é justo: isso é trabalho do comp
 
 - [ ] **Prova de ouvido da busca, 017 (13/12): não passou.** A `timbre.py` errou os 3 duelos: você preferiu o preset atual aos 2 candidatos dela, na ordem contrária à prevista. As provas com resposta conhecida usavam sons da própria pedaleira; numa música de verdade isso não bastou. Enquanto não passar, **não rodar em outras músicas**. Pistas na [análise](../meus-timbres/avaliacoes/2026-12-13-analise.md).
 
+- [x] **Segunda prova de ouvido, com a busca corrigida: passou em 14/12, 3 de 3** ([análise](../meus-timbres/avaliacoes/2026-12-14-analise.md)). Vale para trazer candidatos em solo e base pesada, não para escolher entre eles. Como foi (`upgrade.py`): 028 Decode (solo), 029 Débil Metal (base pesada) e 009 limpo (por gosto, sem música), 3 duelos cada. **Passa se** um som novo vencer o preset de hoje em pelo menos 2 dos 3.
+  - **O que mudou:** dois limites, um contra o abafado (630–1250 Hz até 1,5 dB acima da música; 2,5–5 kHz nunca abaixo) e um contra o estridente (2,5–5 kHz até 4 dB acima); correção de 400Hz, 800Hz, 1.6kHz e 3.2kHz; e o preset de hoje é a gravação real (`atuais.py`), não uma conta.
+  - **De onde vieram os limites:** das respostas do 017 e do 042. Um alvo fixo de "mais brilho que a música" acertou 12 dos 16 duelos decididos, contra 10 sem ele: pouco para virar regra, e testado nos mesmos casos em que foi ajustado.
+  - **Referência do 029:** de 1:48 a 1:55 a guitarra toca sozinha, então não precisou de separador.
+
 ## B3. A busca automática
 - [ ] **Ganho:** varrer pela pedaleira com os KNOBs por MIDI (`referencias/varrer.py`, já funciona). Pelo MIDI só se mexe em 3 knobs por preset e no liga/desliga dos blocos.
 - [ ] **EQ e cortes da caixa:** calcular no computador sobre o áudio já gravado, sem novo Import all. No 042 o Claude fez essa conta com filtros aproximados e achou o caminho (a D venceu). Agora é o `referencias/timbre.py`, só para solo (13/12/2026).

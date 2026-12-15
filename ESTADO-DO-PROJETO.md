@@ -1,6 +1,6 @@
 # Estado do projeto MK-300
 
-*Atualizado em 13/12/2026. Leia isto primeiro ao voltar ao projeto.*
+*Atualizado em 15/12/2026. Leia isto primeiro ao voltar ao projeto.*
 
 **Para onde vamos (sua decisão de 13/12/2026):** você manda uma música e o projeto cria o preset sozinho. O que já anda sozinho e o que falta está no [doc 24](docs/24-da-musica-ao-preset.md).
 
@@ -28,7 +28,7 @@
 | **Referências + bancada + aba Escutar** | `referencias/`, `meus-timbres/referencias/`, `app/src/paginas/Escutar.tsx`, `docs/21` | **primeiro preset feito pela receita inteira: 042 CV SOLO** (13/12). 18 referências separadas, bancada medida. ⚠️ O ranking automático (`comparar`) contrariou a escuta em 12/12: não usar para escolher. A medida nova está em prova e só serve para solo (`docs/22`). Áudio fora do git, em cada PC (`docs/21`) |
 | Formato .dzh: ler e gerar presets, lote seguro | aba **Pedaleira**, `docs/19`, `dzh/` | **provado na pedaleira** (019 RF THRASH no slot 40) |
 | Presets | 1–8 fábrica (consulta) · 9–42 e 160 no `presets.json` com o volume de 08/12 (importado em 12/12) · 61–125 **bancada de teste** (12/12, importada) · 126–128 rodada 2 do 042 · no app, 61–128 já são a **biblioteca de sons**, carga 1 (na pedaleira desde 13/12, 05h20) · **042 CV SOLO** na pedaleira desde 13/12, 04h33 | `meus-timbres/banco-*`, notas no app |
-| Testes automáticos | `app/testes/` (288 unitários, incluindo a análise de áudio conferida com gravações reais e a API da escuta), `npm run teste:pedaleira` (navegador) | passando |
+| Testes automáticos | `app/testes/` (292 unitários, incluindo a análise de áudio conferida com gravações reais e a API da escuta), `npm run teste:pedaleira` (navegador) | passando |
 
 ## Decisões tomadas
 | Data | Decisão |
@@ -79,8 +79,25 @@
 | 13/12 | **O High Cut só funciona de 5.0K a 18.0K** (carga 2). Fora disso a pedaleira toca como em 5.0K. O app só oferece essa faixa e avisa se um preset sair dela. Os seus usam de 5.5K a 9.0K: nada muda. A busca automática fica em até 10.0K, onde a conta acerta em até 0,35 dB; em 12.0K e 18.0K ela errou 1,1 a 1,2 dB no chiado do limpo e não passou. |
 | 13/12 | **A busca automática já funciona para solo, no computador.** O separador BS-Roformer-SW fez a base pesada passar no exame (89%); o limpo só passou descontando o erro da separação, então ali o computador só sugere. O `timbre.py` procura amp, ganho, boost, caixa, High Cut e EQ: nos 9 solos conhecidos ficou a 1,9 dB do som certo, contra 6,8 de um solo genérico. Falta a prova que vale, o seu ouvido. Ver [doc 22](docs/22-plano-timbre-automatico.md), B2 e B3. |
 | 13/12 | **017 Rebirth: a busca automática perdeu.** Nos 3 duelos você preferiu o preset atual aos 2 candidatos, na ordem contrária à do computador. O 017 ficou com o mesmo amp e a mesma caixa; depois ganhou só mais corpo no EQ, aprovado por você na guitarra. A busca não vai para o 023, o 040 nem outra música antes de entendermos o erro (regra do plano: prova que falha, paramos). Ver a [análise](meus-timbres/avaliacoes/2026-12-13-analise.md). |
+| 13/12 | **Upgrade geral dos presets 9–42** (plano aprovado). Você acha bons só o 042 e o 017 (~90%), o 029 está em ~70%, e os outros estão ruins no fone KZ: estridentes ou finos, abafados ou embolados, e não parecem a música. Decisões: escolher **por família** (limpo, crunch, pesado, solo); o preset de hoje só sai se perder; a busca corrigida tem que vencer em 2 de 3 provas (028, 029 e 009) antes de ir para os outros; as versões novas entram em **número + 60** para você comparar na pedaleira. O limpo que você quer: estilo Fender Twin, leve ganho, nada estridente. O Global EQ não muda até o fim. |
+| 14/12 | **A busca corrigida (`upgrade.py`) passou na prova de ouvido, 3 de 3** (028, 029 e 009): ela pode trazer candidatos para os outros presets, mas quem escolhe continua sendo você. Ela acertou contra o preset de hoje, mas não entre os próprios 2 candidatos. A aba Escutar ganhou a pergunta de gosto (sem música) e a eliminatória (o vencedor enfrenta o próximo). Ver a [análise](meus-timbres/avaliacoes/2026-12-14-analise.md). |
 
 ## Pendências
+**Upgrade geral (em andamento):**
+- [x] Commit local de tudo (13/12).
+- [x] **Presets 9–42 gravados como estão** (14/12): 69 gravações, nenhuma muda ou estourada; o 009 repetido no fim bateu em 0,03 dB. Em 4 (016, 025, 030 e 032 com efeitos) o Pitch shifter escondeu as marcas, e o alinhamento foi pelo volume (~5 ms). Global EQ desligado.
+  - **O que apareceu:** o 009, o 012, o 021 e o 024 têm ~10 dB a menos de brilho (2,5–5 kHz) que o limpo nota 9 de 12/12 (`9FD1_BR`). O 023, o 039 e o 041 também são escuros; o 027 e o 028, os mais brilhantes. O volume entre os presets varia muito.
+- [x] Busca corrigida (`upgrade.py`, 14/12): limites contra abafado e estridente, base pesada e o preset de hoje gravado de verdade.
+- [x] **Prova da busca: passou, 3 de 3** (14/12): sons novos venceram o 028, o 029 e o 009 de hoje. Ver a [análise](meus-timbres/avaliacoes/2026-12-14-analise.md).
+- [ ] Mapa do gosto por família: crunch, pesado e solo, 2 perguntas cada (eliminatória: o vencedor enfrenta o próximo).
+- [x] Músicas: 7 guitarras separadas e 2 candidatos para cada (025, 026, 027, 030, 031, 032 e 041) na aba Escutar (14/12).
+- [ ] **Com você: 20 perguntas na aba Escutar** (3 famílias e 7 músicas, 2 cada; podem ser em duas sessões).
+  - ⚠️ **Faça no Windows.** Os sons destas perguntas ficam fora do git, em `C:\mk300-audio\referencias` (`_simulado`, `_atuais`, `_cortes` e `upgrade-*`, ~220 MB). No Ubuntu a aba Escutar abre, mas sem esses sons. Para responder no Ubuntu, copie essas pastas para `/opt/mk300-audio/referencias` (mesmos nomes); as respostas vêm pelo git, em `meus-timbres/avaliacoes/`.
+  - **Para o Claude, ao voltar:** leia os duelos com a lógica de eliminatória (`app/shared/escuta.ts`, `eliminatoria`) e escreva a análise em `meus-timbres/avaliacoes/`. As previsões ficam em `referencias/medidas/previsoes.json` e não se contam antes dos duelos.
+- [ ] Igreja (021–024 e 037–040), pelas famílias.
+- [ ] Testar na pedaleira em número + 60 e trocar só os aprovados.
+- [ ] Violões (033–036), volume geral e, se preciso, NAM.
+
 **Com você (na pedaleira):**
 - [x] Share all → app → Pedaleira → lote **9–41 e 61–125** (o volume de 08/12 + a bancada) → Import all (feito em 12/12).
 - [x] **Medição da bancada** (12/12): 83 slots medidos pelo `varrer.py` (MIDI por `amidi`, KNOB1 mexendo no ganho), 18 referências medidas, `comparar` feito. A régua 61–68 saiu coerente (Preset Vol e AMP Level sobem o volume em todos os passos).

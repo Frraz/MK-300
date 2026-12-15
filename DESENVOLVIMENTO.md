@@ -55,6 +55,8 @@ app/
 | `provas.py` | provas das contas contra a pedaleira (`conta` e `cruzada`, com `gravar` e `calcular`; `biblioteca` e `filtros`, só `calcular`) |
 | `medida_timbre.py` | a medida que procura o timbre na biblioteca, descontando o efeito da frase (em prova) |
 | `prova_busca.py` | prova com resposta conhecida: misturas, placar dos separadores e o exame da busca |
+| `atuais.py` e `teste_atuais.py` | grava os presets 9–42 como estão, para disputarem com os sons novos (pede o "pode" antes) |
+| `upgrade.py`, `upgrade.json` e `teste_upgrade.py` | a busca corrigida (solo e base, com limites de abafado e estridente), as receitas por gosto e os duelos contra o preset de hoje gravado |
 | `timbre.py` | procura o timbre de um solo na biblioteca e monta os duelos com som simulado (`provar`, `cortar`, `buscar`, `escutar`) |
 | `teste_timbre.py` e `teste_medida_timbre.py` | testes da busca e da medida, com sons inventados |
 | `separadores.py` | separa a guitarra com o BS-Roformer-SW ou o becruily (ambiente próprio, `<ambiente>/separador`) |

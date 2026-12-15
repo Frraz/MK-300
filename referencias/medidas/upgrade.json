@@ -1,0 +1,4250 @@
+{
+ "29": {
+  "quando": "2026-12-14 00:49",
+  "faixas": [
+   [
+    80,
+    160
+   ],
+   [
+    160,
+    315
+   ],
+   [
+    315,
+    630
+   ],
+   [
+    630,
+    1250
+   ],
+   [
+    1250,
+    2500
+   ],
+   [
+    2500,
+    5000
+   ],
+   [
+    5000,
+    10000
+   ]
+  ],
+  "candidatos": [
+   {
+    "amp": 80,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 67,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": -3.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 3.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.36,
+    "guarda": 0.0,
+    "partes": [
+     0.3,
+     2.2,
+     3.4,
+     -2.2,
+     -0.5,
+     0.1,
+     4.4
+    ],
+    "nota": 1.53,
+    "receita": "2TS8 + 80MAR_HV Gain 80 + 67VxAc15, High Cut 10.0K, EQ 100Hz -1, 200Hz -3, 400Hz -1, 1.6kHz +3, 3.2kHz +2"
+   },
+   {
+    "amp": 76,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 4,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -5.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.33,
+    "guarda": 0.0,
+    "partes": [
+     1.0,
+     4.3,
+     2.7,
+     -2.2,
+     -0.2,
+     0.0,
+     3.2
+    ],
+    "nota": 1.639,
+    "receita": "76J2000_DS_FG Gain 80 + 4DELUXE REV, High Cut 10.0K, EQ 100Hz -2, 200Hz -5, 800Hz +1, 3.2kHz +4"
+   }
+  ],
+  "outros": [
+   {
+    "amp": 98,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 18,
+    "high": 8000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 0.0,
+     "400Hz": -3.0,
+     "800Hz": 0.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.62,
+    "guarda": 0.0,
+    "partes": [
+     -1.9,
+     0.5,
+     3.1,
+     -2.8,
+     -0.2,
+     0.0,
+     6.2
+    ],
+    "nota": 1.694,
+    "receita": "2TS8 + 98MES_CH2_AMP Gain 80 + 18FD_TW1971, High Cut 8.0K, EQ 100Hz +1, 400Hz -3, 1.6kHz +1, 3.2kHz +1"
+   },
+   {
+    "amp": 39,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 14,
+    "high": 7000,
+    "low": 100,
+    "eq": {
+     "100Hz": -4.0,
+     "200Hz": -1.0,
+     "400Hz": -4.0,
+     "800Hz": -2.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 6.0
+    },
+    "distancia": 1.26,
+    "guarda": 0.0,
+    "partes": [
+     4.1,
+     -0.3,
+     3.0,
+     -0.4,
+     -0.5,
+     -0.0,
+     7.1
+    ],
+    "nota": 1.777,
+    "receita": "2TS8 + 39JV410_BOOST Gain 80 + 14WANGS212_EC, High Cut 7.0K, EQ 100Hz -4, 200Hz -1, 400Hz -4, 800Hz -2, 1.6kHz +1, 3.2kHz +6"
+   },
+   {
+    "amp": 76,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 59,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -5.0,
+     "400Hz": -5.0,
+     "800Hz": 0.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.34,
+    "guarda": 0.0,
+    "partes": [
+     1.0,
+     4.4,
+     1.0,
+     -1.5,
+     0.1,
+     -0.0,
+     2.3
+    ],
+    "nota": 1.795,
+    "receita": "2TS8 + 76J2000_DS_FG Gain 80 + 59AC-SeGol, High Cut 10.0K, EQ 100Hz -2, 200Hz -5, 400Hz -5, 1.6kHz +1, 3.2kHz +4"
+   },
+   {
+    "amp": 38,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 4,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": -2.0,
+     "400Hz": -5.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 6.0
+    },
+    "distancia": 1.33,
+    "guarda": 0.1,
+    "partes": [
+     -2.7,
+     -0.0,
+     3.9,
+     -2.4,
+     -0.4,
+     -0.1,
+     8.3
+    ],
+    "nota": 1.811,
+    "receita": "38JVMcrunch Gain 80 + 4DELUXE REV, High Cut 10.0K, EQ 100Hz +1, 200Hz -2, 400Hz -5, 3.2kHz +6"
+   },
+   {
+    "amp": 79,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 67,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -5.0,
+     "400Hz": -4.0,
+     "800Hz": -1.0,
+     "1.6kHz": 4.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.31,
+    "guarda": 0.0,
+    "partes": [
+     1.8,
+     4.5,
+     3.3,
+     -2.5,
+     -0.4,
+     0.1,
+     4.8
+    ],
+    "nota": 1.84,
+    "receita": "79MAR_METEL Gain 80 + 67VxAc15, High Cut 10.0K, EQ 100Hz -3, 200Hz -5, 400Hz -4, 800Hz -1, 1.6kHz +4, 3.2kHz +4"
+   },
+   {
+    "amp": 35,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 14,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -1.0,
+     "400Hz": -4.0,
+     "800Hz": -5.0,
+     "1.6kHz": 3.0,
+     "3.2kHz": 6.0
+    },
+    "distancia": 1.25,
+    "guarda": 0.0,
+    "partes": [
+     1.1,
+     0.1,
+     3.1,
+     -0.0,
+     -0.6,
+     -0.0,
+     9.4
+    ],
+    "nota": 1.89,
+    "receita": "2TS8 + 35HIGIAN Gain 80 + 14WANGS212_EC, High Cut 5.5K, EQ 100Hz -3, 200Hz -1, 400Hz -4, 800Hz -5, 1.6kHz +3, 3.2kHz +6"
+   },
+   {
+    "amp": 4,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": 0.0,
+     "400Hz": -6.0,
+     "800Hz": -5.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 6.0
+    },
+    "distancia": 1.18,
+    "guarda": 0.1,
+    "partes": [
+     2.2,
+     -1.4,
+     1.6,
+     0.7,
+     -0.4,
+     -0.1,
+     7.8
+    ],
+    "nota": 1.899,
+    "receita": "2TS8 + 4J900_HV Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz -3, 400Hz -6, 800Hz -5, 3.2kHz +6"
+   },
+   {
+    "amp": 35,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 13,
+    "high": 9000,
+    "low": 100,
+    "eq": {
+     "100Hz": 2.0,
+     "200Hz": 0.0,
+     "400Hz": -6.0,
+     "800Hz": -5.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 6.0
+    },
+    "distancia": 1.28,
+    "guarda": 0.0,
+    "partes": [
+     -3.5,
+     -0.4,
+     3.0,
+     0.5,
+     -0.9,
+     0.1,
+     10.2
+    ],
+    "nota": 1.919,
+    "receita": "2TS8 + 35HIGIAN Gain 80 + 13WANGS112_EC, High Cut 9.0K, EQ 100Hz +2, 400Hz -6, 800Hz -5, 1.6kHz +1, 3.2kHz +6"
+   },
+   {
+    "amp": 76,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 67,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -6.0,
+     "400Hz": -6.0,
+     "800Hz": -2.0,
+     "1.6kHz": 4.0,
+     "3.2kHz": 3.0
+    },
+    "distancia": 1.25,
+    "guarda": 0.0,
+    "partes": [
+     1.9,
+     5.2,
+     3.7,
+     -1.1,
+     -0.7,
+     0.0,
+     5.2
+    ],
+    "nota": 1.942,
+    "receita": "2TS8 + 76J2000_DS_FG Gain 50 + 67VxAc15, High Cut 10.0K, EQ 100Hz -3, 200Hz -6, 400Hz -6, 800Hz -2, 1.6kHz +4, 3.2kHz +3"
+   },
+   {
+    "amp": 78,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 67,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -2.0,
+     "400Hz": -6.0,
+     "800Hz": -1.0,
+     "1.6kHz": 3.0,
+     "3.2kHz": 5.0
+    },
+    "distancia": 1.44,
+    "guarda": 0.0,
+    "partes": [
+     2.3,
+     0.9,
+     3.4,
+     -1.4,
+     -0.5,
+     -0.0,
+     3.5
+    ],
+    "nota": 1.952,
+    "receita": "2TS8 + 78J900_DS_57 Gain 80 + 67VxAc15, High Cut 10.0K, EQ 100Hz -3, 200Hz -2, 400Hz -6, 800Hz -1, 1.6kHz +3, 3.2kHz +5"
+   },
+   {
+    "amp": 88,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 3,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -2.0,
+     "400Hz": -5.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 5.0
+    },
+    "distancia": 1.66,
+    "guarda": 0.0,
+    "partes": [
+     0.8,
+     1.3,
+     2.0,
+     -2.4,
+     -0.1,
+     0.1,
+     8.0
+    ],
+    "nota": 1.98,
+    "receita": "2TS8 + 88BOG_SOLO Gain 50 + 3JVM_G12_ECM, High Cut 5.5K, EQ 100Hz -2, 200Hz -2, 400Hz -5, 3.2kHz +5"
+   },
+   {
+    "amp": 90,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 3,
+    "high": 9000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 2.0,
+     "400Hz": -5.0,
+     "800Hz": 0.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 6.0
+    },
+    "distancia": 1.61,
+    "guarda": 0.2,
+    "partes": [
+     -0.7,
+     -2.5,
+     3.2,
+     -2.3,
+     -0.1,
+     -0.2,
+     5.7
+    ],
+    "nota": 2.063,
+    "receita": "2TS8 + 90UK_DS Gain 80 + 3JVM_G12_ECM, High Cut 9.0K, EQ 100Hz +1, 200Hz +2, 400Hz -5, 1.6kHz -1, 3.2kHz +6"
+   },
+   {
+    "amp": 36,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 3,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": 2.0,
+     "200Hz": -1.0,
+     "400Hz": -5.0,
+     "800Hz": 0.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 5.0
+    },
+    "distancia": 1.68,
+    "guarda": 0.2,
+    "partes": [
+     -3.1,
+     -0.6,
+     3.0,
+     -2.3,
+     -0.1,
+     -0.2,
+     7.6
+    ],
+    "nota": 2.065,
+    "receita": "2TS8 + 36HIGIAN_RED Gain 80 + 3JVM_G12_ECM, High Cut 5.5K, EQ 100Hz +2, 200Hz -1, 400Hz -5, 1.6kHz +1, 3.2kHz +5"
+   }
+  ]
+ },
+ "28": {
+  "quando": "2026-12-14 00:48",
+  "faixas": [
+   [
+    80,
+    160
+   ],
+   [
+    160,
+    315
+   ],
+   [
+    315,
+    630
+   ],
+   [
+    630,
+    1250
+   ],
+   [
+    1250,
+    2500
+   ],
+   [
+    2500,
+    5000
+   ],
+   [
+    5000,
+    10000
+   ]
+  ],
+  "candidatos": [
+   {
+    "amp": 39,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": -1.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.27,
+    "guarda": 0.0,
+    "partes": [
+     -12.1,
+     -8.4,
+     -6.1,
+     1.5,
+     -4.1,
+     2.3,
+     4.6
+    ],
+    "nota": 1.341,
+    "receita": "39JV410_BOOST Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 200Hz -1, 800Hz +1, 1.6kHz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 35,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 25,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 2.0,
+     "400Hz": -1.0,
+     "800Hz": -2.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.27,
+    "guarda": 0.0,
+    "partes": [
+     -5.6,
+     -7.7,
+     -5.2,
+     1.0,
+     -1.9,
+     1.6,
+     4.4
+    ],
+    "nota": 1.357,
+    "receita": "35HIGIAN Gain 80 + 25Chug_R, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 400Hz -1, 800Hz -2, 1.6kHz -1, 3.2kHz +1"
+   }
+  ],
+  "outros": [
+   {
+    "amp": 86,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 3.0,
+     "400Hz": 0.0,
+     "800Hz": -3.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.22,
+    "guarda": 0.0,
+    "partes": [
+     -9.0,
+     -4.4,
+     -3.1,
+     1.4,
+     -2.8,
+     1.7,
+     5.7
+    ],
+    "nota": 1.397,
+    "receita": "86BOG_LEAD2 Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 100Hz +1, 200Hz +3, 800Hz -3, 3.2kHz +2"
+   },
+   {
+    "amp": 88,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 3.0,
+     "400Hz": 0.0,
+     "800Hz": -2.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.33,
+    "guarda": 0.0,
+    "partes": [
+     -4.0,
+     -6.7,
+     -4.1,
+     1.0,
+     -3.1,
+     2.0,
+     5.7
+    ],
+    "nota": 1.438,
+    "receita": "88BOG_SOLO Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 100Hz +1, 200Hz +3, 800Hz -2, 3.2kHz +1"
+   },
+   {
+    "amp": 4,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 4.0,
+     "400Hz": 1.0,
+     "800Hz": -2.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.25,
+    "guarda": 0.0,
+    "partes": [
+     -8.4,
+     -7.5,
+     -6.2,
+     1.1,
+     -3.6,
+     2.2,
+     4.3
+    ],
+    "nota": 1.45,
+    "receita": "4J900_HV Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 100Hz +1, 200Hz +4, 400Hz +1, 800Hz -2, 1.6kHz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 87,
+    "ganho": 50,
+    "boost": 0,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 2.0,
+     "400Hz": -1.0,
+     "800Hz": -4.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.27,
+    "guarda": 0.0,
+    "partes": [
+     -9.5,
+     -4.4,
+     -4.2,
+     0.9,
+     -1.8,
+     1.6,
+     5.8
+    ],
+    "nota": 1.457,
+    "receita": "87BOG_LEAD3 Gain 50 + 2JVM_1960_57, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 400Hz -1, 800Hz -4, 3.2kHz +2"
+   },
+   {
+    "amp": 36,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 10,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 2.0,
+     "200Hz": 5.0,
+     "400Hz": 0.0,
+     "800Hz": -2.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.2,
+    "guarda": 0.0,
+    "partes": [
+     -11.5,
+     -9.8,
+     -6.2,
+     1.4,
+     -1.5,
+     1.3,
+     1.4
+    ],
+    "nota": 1.467,
+    "receita": "36HIGIAN_RED Gain 80 + 10MAR1960_412, High Cut 10.0K, EQ 100Hz +2, 200Hz +5, 800Hz -2, 1.6kHz +1, 3.2kHz +1"
+   },
+   {
+    "amp": 85,
+    "ganho": 25,
+    "boost": 0,
+    "caixa": 10,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 2.0,
+     "400Hz": 0.0,
+     "800Hz": -4.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.32,
+    "guarda": 0.0,
+    "partes": [
+     -7.7,
+     -11.2,
+     -5.8,
+     1.3,
+     -0.7,
+     0.9,
+     -0.3
+    ],
+    "nota": 1.481,
+    "receita": "85BOG_LEAD Gain 25 + 10MAR1960_412, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 800Hz -4, 3.2kHz +1"
+   },
+   {
+    "amp": 86,
+    "ganho": 25,
+    "boost": 0,
+    "caixa": 10,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 4.0,
+     "400Hz": 1.0,
+     "800Hz": -3.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.29,
+    "guarda": 0.0,
+    "partes": [
+     -7.9,
+     -11.9,
+     -6.8,
+     0.3,
+     -0.6,
+     1.2,
+     0.8
+    ],
+    "nota": 1.496,
+    "receita": "86BOG_LEAD2 Gain 25 + 10MAR1960_412, High Cut 10.0K, EQ 100Hz +1, 200Hz +4, 400Hz +1, 800Hz -3, 3.2kHz +1"
+   },
+   {
+    "amp": 87,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 25,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 3.0,
+     "400Hz": 0.0,
+     "800Hz": -5.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.24,
+    "guarda": 0.0,
+    "partes": [
+     -8.5,
+     -7.9,
+     -5.7,
+     0.5,
+     -1.4,
+     1.5,
+     2.9
+    ],
+    "nota": 1.527,
+    "receita": "2TS8 + 87BOG_LEAD3 Gain 80 + 25Chug_R, High Cut 10.0K, EQ 100Hz +1, 200Hz +3, 800Hz -5, 1.6kHz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 85,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": -5.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.24,
+    "guarda": 0.0,
+    "partes": [
+     -8.9,
+     -5.1,
+     -3.5,
+     1.1,
+     -2.7,
+     1.8,
+     5.9
+    ],
+    "nota": 1.54,
+    "receita": "85BOG_LEAD Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 400Hz -1, 800Hz -5, 3.2kHz +4"
+   },
+   {
+    "amp": 38,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 25,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 2.0,
+     "200Hz": 6.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.24,
+    "guarda": 0.0,
+    "partes": [
+     -10.6,
+     -12.0,
+     -7.7,
+     0.4,
+     -4.9,
+     2.7,
+     3.9
+    ],
+    "nota": 1.548,
+    "receita": "2TS8 + 38JVMcrunch Gain 80 + 25Chug_R, High Cut 10.0K, EQ 100Hz +2, 200Hz +6, 800Hz +1, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 36,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 5.0,
+     "400Hz": -1.0,
+     "800Hz": -5.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.14,
+    "guarda": 0.0,
+    "partes": [
+     -10.5,
+     -4.4,
+     -3.7,
+     0.4,
+     -3.8,
+     2.3,
+     5.4
+    ],
+    "nota": 1.564,
+    "receita": "36HIGIAN_RED Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 100Hz +1, 200Hz +5, 400Hz -1, 800Hz -5, 1.6kHz +1, 3.2kHz +2"
+   },
+   {
+    "amp": 86,
+    "ganho": 50,
+    "boost": 0,
+    "caixa": 1,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 3.0,
+     "400Hz": -1.0,
+     "800Hz": -4.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.35,
+    "guarda": 0.1,
+    "partes": [
+     -9.2,
+     -5.1,
+     -4.7,
+     1.6,
+     -1.8,
+     1.4,
+     0.5
+    ],
+    "nota": 1.569,
+    "receita": "86BOG_LEAD2 Gain 50 + 1AC-SeVin, High Cut 10.0K, EQ 100Hz +1, 200Hz +3, 400Hz -1, 800Hz -4, 3.2kHz +1"
+   },
+   {
+    "amp": 16,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": -2.0,
+     "400Hz": -1.0,
+     "800Hz": -5.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.25,
+    "guarda": 0.0,
+    "partes": [
+     -6.5,
+     -3.2,
+     -3.1,
+     1.5,
+     -2.3,
+     1.5,
+     6.2
+    ],
+    "nota": 1.574,
+    "receita": "16MES_RED Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 200Hz -2, 400Hz -1, 800Hz -5, 3.2kHz +4"
+   }
+  ]
+ },
+ "25": {
+  "quando": "2026-12-14 22:48",
+  "faixas": [
+   [
+    80,
+    160
+   ],
+   [
+    160,
+    315
+   ],
+   [
+    315,
+    630
+   ],
+   [
+    630,
+    1250
+   ],
+   [
+    1250,
+    2500
+   ],
+   [
+    2500,
+    5000
+   ],
+   [
+    5000,
+    10000
+   ]
+  ],
+  "candidatos": [
+   {
+    "amp": 16,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.34,
+    "guarda": 0.0,
+    "partes": [
+     -6.6,
+     -7.6,
+     -6.0,
+     1.4,
+     -1.4,
+     2.3,
+     7.1
+    ],
+    "nota": 1.365,
+    "receita": "2TS8 + 16MES_RED Gain 50 + 2JVM_1960_57, High Cut 10.0K, EQ 800Hz +1, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 39,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 67,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": -2.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.35,
+    "guarda": 0.0,
+    "partes": [
+     -14.7,
+     -8.6,
+     -5.5,
+     0.9,
+     -2.7,
+     3.2,
+     5.4
+    ],
+    "nota": 1.404,
+    "receita": "2TS8 + 39JV410_BOOST Gain 80 + 67VxAc15, High Cut 10.0K, EQ 400Hz -1, 800Hz -2, 1.6kHz -1, 3.2kHz +1"
+   }
+  ],
+  "outros": [
+   {
+    "amp": 85,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.34,
+    "guarda": 0.0,
+    "partes": [
+     -7.0,
+     -4.3,
+     -5.9,
+     1.0,
+     -1.8,
+     2.9,
+     6.9
+    ],
+    "nota": 1.365,
+    "receita": "85BOG_LEAD Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 800Hz +1, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 52,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": -2.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.33,
+    "guarda": 0.0,
+    "partes": [
+     -6.4,
+     -1.6,
+     -4.4,
+     0.9,
+     -1.8,
+     2.7,
+     6.9
+    ],
+    "nota": 1.4,
+    "receita": "52BOOSS_METEL Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 400Hz -1, 800Hz -2, 1.6kHz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 36,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.4,
+    "guarda": 0.0,
+    "partes": [
+     -12.0,
+     -9.6,
+     -6.6,
+     0.3,
+     -3.4,
+     4.0,
+     8.1
+    ],
+    "nota": 1.413,
+    "receita": "2TS8 + 36HIGIAN_RED Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 800Hz +1, 3.2kHz +1"
+   },
+   {
+    "amp": 87,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": 0.0,
+     "800Hz": 2.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.38,
+    "guarda": 0.0,
+    "partes": [
+     -10.9,
+     -10.1,
+     -7.3,
+     0.9,
+     -1.3,
+     3.0,
+     7.8
+    ],
+    "nota": 1.417,
+    "receita": "2TS8 + 87BOG_LEAD3 Gain 50 + 2JVM_1960_57, High Cut 10.0K, EQ 800Hz +2, 1.6kHz -1"
+   },
+   {
+    "amp": 44,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.39,
+    "guarda": 0.0,
+    "partes": [
+     -5.5,
+     -6.8,
+     -5.2,
+     1.4,
+     -2.7,
+     2.7,
+     7.1
+    ],
+    "nota": 1.418,
+    "receita": "2TS8 + 44M-VAVE LEAD Gain 25 + 2JVM_1960_57, High Cut 10.0K, EQ 400Hz -1, 800Hz +1, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 12,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.39,
+    "guarda": 0.0,
+    "partes": [
+     -4.7,
+     -5.9,
+     -4.5,
+     1.4,
+     -2.7,
+     2.5,
+     7.1
+    ],
+    "nota": 1.43,
+    "receita": "2TS8 + 12MT100 LEAD Gain 25 + 2JVM_1960_57, High Cut 10.0K, EQ 400Hz -1, 1.6kHz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 4,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 69,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.42,
+    "guarda": 0.0,
+    "partes": [
+     -13.2,
+     -6.5,
+     -5.5,
+     1.3,
+     -2.4,
+     2.8,
+     6.0
+    ],
+    "nota": 1.444,
+    "receita": "4J900_HV Gain 80 + 69FenDeluX, High Cut 10.0K, EQ 400Hz -1, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 86,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": 2.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.43,
+    "guarda": 0.0,
+    "partes": [
+     -10.8,
+     -10.3,
+     -7.3,
+     0.4,
+     -2.3,
+     3.7,
+     8.7
+    ],
+    "nota": 1.474,
+    "receita": "2TS8 + 86BOG_LEAD2 Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 400Hz -1, 800Hz +2, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 4,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 40,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": -3.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.38,
+    "guarda": 0.0,
+    "partes": [
+     -10.8,
+     -3.7,
+     -5.0,
+     1.0,
+     -1.9,
+     2.7,
+     13.6
+    ],
+    "nota": 1.482,
+    "receita": "2TS8 + 4J900_HV Gain 80 + 40Ranll_412, High Cut 10.0K, EQ 400Hz -1, 800Hz -3, 3.2kHz +2"
+   },
+   {
+    "amp": 39,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 40,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": -2.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.44,
+    "guarda": 0.0,
+    "partes": [
+     -9.6,
+     -2.6,
+     -4.2,
+     0.9,
+     -1.9,
+     2.7,
+     13.3
+    ],
+    "nota": 1.485,
+    "receita": "2TS8 + 39JV410_BOOST Gain 80 + 40Ranll_412, High Cut 10.0K, EQ 400Hz -1, 800Hz -2, 3.2kHz +1"
+   },
+   {
+    "amp": 43,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 57,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": -3.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.42,
+    "guarda": 0.0,
+    "partes": [
+     -6.5,
+     -3.5,
+     -2.7,
+     0.9,
+     0.4,
+     0.4,
+     4.8
+    ],
+    "nota": 1.492,
+    "receita": "43M-VAVE_DS4 Gain 80 + 57AC-Se210, High Cut 10.0K, EQ 800Hz +1, 1.6kHz -3, 3.2kHz +1"
+   },
+   {
+    "amp": 86,
+    "ganho": 50,
+    "boost": 0,
+    "caixa": 69,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -2.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.48,
+    "guarda": 0.0,
+    "partes": [
+     -13.2,
+     -4.0,
+     -3.3,
+     1.4,
+     -2.2,
+     2.0,
+     7.4
+    ],
+    "nota": 1.514,
+    "receita": "86BOG_LEAD2 Gain 50 + 69FenDeluX, High Cut 10.0K, EQ 400Hz -2, 3.2kHz +1"
+   },
+   {
+    "amp": 72,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 2,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.47,
+    "guarda": 0.0,
+    "partes": [
+     -6.2,
+     -3.2,
+     -4.3,
+     1.3,
+     -2.2,
+     2.4,
+     6.5
+    ],
+    "nota": 1.519,
+    "receita": "2TS8 + 72XC_HV Gain 80 + 2JVM_1960_57, High Cut 10.0K, EQ 400Hz -1, 800Hz +1, 1.6kHz -1, 3.2kHz +2"
+   }
+  ]
+ },
+ "26": {
+  "quando": "2026-12-14 22:50",
+  "faixas": [
+   [
+    80,
+    160
+   ],
+   [
+    160,
+    315
+   ],
+   [
+    315,
+    630
+   ],
+   [
+    630,
+    1250
+   ],
+   [
+    1250,
+    2500
+   ],
+   [
+    2500,
+    5000
+   ],
+   [
+    5000,
+    10000
+   ]
+  ],
+  "candidatos": [
+   {
+    "amp": 39,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 2.0,
+     "400Hz": -2.0,
+     "800Hz": 0.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 6.0
+    },
+    "distancia": 1.19,
+    "guarda": 0.0,
+    "partes": [
+     -0.9,
+     -2.5,
+     0.9,
+     -2.6,
+     0.7,
+     -0.0,
+     -2.6
+    ],
+    "nota": 1.552,
+    "receita": "2TS8 + 39JV410_BOOST Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 400Hz -2, 1.6kHz -1, 3.2kHz +6"
+   },
+   {
+    "amp": 88,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 9,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 4.0,
+     "200Hz": 3.0,
+     "400Hz": -1.0,
+     "800Hz": -1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.25,
+    "guarda": 0.0,
+    "partes": [
+     -10.9,
+     -4.7,
+     2.4,
+     -3.0,
+     -0.4,
+     -0.0,
+     4.8
+    ],
+    "nota": 1.555,
+    "receita": "2TS8 + 88BOG_SOLO Gain 80 + 9HIW412SWF, High Cut 10.0K, EQ 100Hz +4, 200Hz +3, 400Hz -1, 800Hz -1, 3.2kHz +4"
+   }
+  ],
+  "outros": [
+   {
+    "amp": 39,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 9,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 4.0,
+     "200Hz": 5.0,
+     "400Hz": -3.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.15,
+    "guarda": 0.0,
+    "partes": [
+     -11.1,
+     -5.3,
+     1.5,
+     -4.4,
+     0.6,
+     0.0,
+     2.7
+    ],
+    "nota": 1.553,
+    "receita": "2TS8 + 39JV410_BOOST Gain 80 + 9HIW412SWF, High Cut 10.0K, EQ 100Hz +4, 200Hz +5, 400Hz -3, 3.2kHz +2"
+   },
+   {
+    "amp": 38,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 2.0,
+     "200Hz": -2.0,
+     "400Hz": -5.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.24,
+    "guarda": 0.0,
+    "partes": [
+     -2.3,
+     2.4,
+     2.8,
+     -5.3,
+     -0.2,
+     0.0,
+     -3.6
+    ],
+    "nota": 1.596,
+    "receita": "38JVMcrunch Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz +2, 200Hz -2, 400Hz -5, 800Hz +1, 1.6kHz -1, 3.2kHz +4"
+   },
+   {
+    "amp": 35,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 9,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 4.0,
+     "200Hz": 6.0,
+     "400Hz": -3.0,
+     "800Hz": -1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.17,
+    "guarda": 0.0,
+    "partes": [
+     -15.5,
+     -7.1,
+     2.3,
+     -4.1,
+     -0.5,
+     0.2,
+     4.7
+    ],
+    "nota": 1.637,
+    "receita": "2TS8 + 35HIGIAN Gain 25 + 9HIW412SWF, High Cut 10.0K, EQ 100Hz +4, 200Hz +6, 400Hz -3, 800Hz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 55,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 79,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": -2.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.5,
+    "guarda": 0.0,
+    "partes": [
+     -3.4,
+     2.1,
+     0.7,
+     -5.8,
+     1.2,
+     0.1,
+     2.7
+    ],
+    "nota": 1.644,
+    "receita": "55JVM_OD_FG Gain 80 + 79Mar60AV, High Cut 10.0K, EQ 100Hz +1, 200Hz -2, 800Hz +1, 1.6kHz -1, 3.2kHz +4"
+   },
+   {
+    "amp": 79,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 79,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 3.0,
+     "200Hz": 1.0,
+     "400Hz": 2.0,
+     "800Hz": 2.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.5,
+    "guarda": 0.0,
+    "partes": [
+     -3.6,
+     -0.0,
+     -1.5,
+     -5.1,
+     2.1,
+     -0.0,
+     4.0
+    ],
+    "nota": 1.645,
+    "receita": "2TS8 + 79MAR_METEL Gain 80 + 79Mar60AV, High Cut 10.0K, EQ 100Hz +3, 200Hz +1, 400Hz +2, 800Hz +2, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 38,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 71,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": -3.0,
+     "400Hz": -5.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.26,
+    "guarda": 0.1,
+    "partes": [
+     -1.8,
+     3.1,
+     2.9,
+     -5.0,
+     -0.2,
+     -0.1,
+     -0.2
+    ],
+    "nota": 1.646,
+    "receita": "38JVMcrunch Gain 80 + 71Alton212, High Cut 10.0K, EQ 200Hz -3, 400Hz -5, 800Hz +1, 3.2kHz +4"
+   },
+   {
+    "amp": 80,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 67,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 4.0,
+     "200Hz": 0.0,
+     "400Hz": 1.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.5,
+    "guarda": 0.0,
+    "partes": [
+     -5.4,
+     0.5,
+     1.9,
+     -4.6,
+     0.5,
+     -0.0,
+     -5.7
+    ],
+    "nota": 1.648,
+    "receita": "2TS8 + 80MAR_HV Gain 80 + 67VxAc15, High Cut 10.0K, EQ 100Hz +4, 400Hz +1, 800Hz +1, 1.6kHz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 35,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 3.0,
+     "200Hz": 2.0,
+     "400Hz": -4.0,
+     "800Hz": -1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 5.0
+    },
+    "distancia": 1.3,
+    "guarda": 0.0,
+    "partes": [
+     -3.7,
+     -2.0,
+     0.3,
+     -1.2,
+     0.4,
+     0.1,
+     -0.1
+    ],
+    "nota": 1.674,
+    "receita": "2TS8 + 35HIGIAN Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz +3, 200Hz +2, 400Hz -4, 800Hz -1, 3.2kHz +5"
+   },
+   {
+    "amp": 4,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 9,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 4.0,
+     "200Hz": 6.0,
+     "400Hz": -1.0,
+     "800Hz": -1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 5.0
+    },
+    "distancia": 1.11,
+    "guarda": 0.0,
+    "partes": [
+     -13.9,
+     -7.2,
+     1.4,
+     -3.1,
+     0.2,
+     0.2,
+     3.8
+    ],
+    "nota": 1.68,
+    "receita": "2TS8 + 4J900_HV Gain 80 + 9HIW412SWF, High Cut 10.0K, EQ 100Hz +4, 200Hz +6, 400Hz -1, 800Hz -1, 3.2kHz +5"
+   },
+   {
+    "amp": 38,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 25,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": -3.0,
+     "400Hz": -4.0,
+     "800Hz": 2.0,
+     "1.6kHz": -2.0,
+     "3.2kHz": 5.0
+    },
+    "distancia": 1.28,
+    "guarda": 0.0,
+    "partes": [
+     -3.3,
+     2.0,
+     2.4,
+     -5.8,
+     -0.2,
+     0.2,
+     -0.3
+    ],
+    "nota": 1.682,
+    "receita": "38JVMcrunch Gain 80 + 25Chug_R, High Cut 5.5K, EQ 100Hz +1, 200Hz -3, 400Hz -4, 800Hz +2, 1.6kHz -2, 3.2kHz +5"
+   },
+   {
+    "amp": 79,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 67,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 4.0,
+     "200Hz": 0.0,
+     "400Hz": -2.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.48,
+    "guarda": 0.0,
+    "partes": [
+     -5.8,
+     0.1,
+     1.2,
+     -3.9,
+     0.5,
+     0.1,
+     -5.1
+    ],
+    "nota": 1.711,
+    "receita": "2TS8 + 79MAR_METEL Gain 80 + 67VxAc15, High Cut 10.0K, EQ 100Hz +4, 400Hz -2, 800Hz +1, 3.2kHz +4"
+   },
+   {
+    "amp": 56,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 79,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 2.0,
+     "200Hz": -1.0,
+     "400Hz": 1.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 6.0
+    },
+    "distancia": 1.46,
+    "guarda": 0.0,
+    "partes": [
+     -4.9,
+     0.1,
+     -1.0,
+     -4.3,
+     1.6,
+     0.2,
+     2.9
+    ],
+    "nota": 1.74,
+    "receita": "2TS8 + 56JVM_DS_FG Gain 80 + 79Mar60AV, High Cut 10.0K, EQ 100Hz +2, 200Hz -1, 400Hz +1, 800Hz +1, 1.6kHz -1, 3.2kHz +6"
+   },
+   {
+    "amp": 80,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 69,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 4.0,
+     "200Hz": 1.0,
+     "400Hz": -1.0,
+     "800Hz": 2.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.62,
+    "guarda": 0.0,
+    "partes": [
+     -6.2,
+     -0.5,
+     0.1,
+     -5.3,
+     1.4,
+     0.1,
+     -4.4
+    ],
+    "nota": 1.752,
+    "receita": "2TS8 + 80MAR_HV Gain 80 + 69FenDeluX, High Cut 10.0K, EQ 100Hz +4, 200Hz +1, 400Hz -1, 800Hz +2, 3.2kHz +1"
+   }
+  ]
+ },
+ "27": {
+  "quando": "2026-12-14 22:51",
+  "faixas": [
+   [
+    80,
+    160
+   ],
+   [
+    160,
+    315
+   ],
+   [
+    315,
+    630
+   ],
+   [
+    630,
+    1250
+   ],
+   [
+    1250,
+    2500
+   ],
+   [
+    2500,
+    5000
+   ],
+   [
+    5000,
+    10000
+   ]
+  ],
+  "candidatos": [
+   {
+    "amp": 35,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 25,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -3.0,
+     "400Hz": 0.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 0.71,
+    "guarda": 0.0,
+    "partes": [
+     1.4,
+     3.2,
+     1.4,
+     -1.7,
+     -1.2,
+     1.7,
+     8.5
+    ],
+    "nota": 0.873,
+    "receita": "2TS8 + 35HIGIAN Gain 25 + 25Chug_R, High Cut 5.5K, EQ 100Hz -2, 200Hz -3"
+   },
+   {
+    "amp": 90,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 1,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 0.81,
+    "guarda": 0.0,
+    "partes": [
+     1.7,
+     0.2,
+     2.2,
+     -0.7,
+     -1.2,
+     0.2,
+     3.4
+    ],
+    "nota": 0.877,
+    "receita": "2TS8 + 90UK_DS Gain 80 + 1AC-SeVin, High Cut 10.0K, EQ 100Hz -2, 400Hz -1, 3.2kHz +1"
+   }
+  ],
+  "outros": [
+   {
+    "amp": 90,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 25,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -2.0,
+     "400Hz": -2.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 0.71,
+    "guarda": 0.0,
+    "partes": [
+     3.5,
+     1.9,
+     1.5,
+     -0.3,
+     -0.6,
+     -0.0,
+     4.2
+    ],
+    "nota": 0.941,
+    "receita": "2TS8 + 90UK_DS Gain 80 + 25Chug_R, High Cut 10.0K, EQ 100Hz -3, 200Hz -2, 400Hz -2, 3.2kHz +1"
+   },
+   {
+    "amp": 4,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 25,
+    "high": 8000,
+    "low": 100,
+    "eq": {
+     "100Hz": -4.0,
+     "200Hz": -3.0,
+     "400Hz": 0.0,
+     "800Hz": 0.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 0.64,
+    "guarda": 0.0,
+    "partes": [
+     2.8,
+     3.7,
+     0.9,
+     -0.6,
+     -0.9,
+     1.1,
+     6.1
+    ],
+    "nota": 0.963,
+    "receita": "2TS8 + 4J900_HV Gain 50 + 25Chug_R, High Cut 8.0K, EQ 100Hz -4, 200Hz -3, 1.6kHz -1"
+   },
+   {
+    "amp": 54,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 1,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": 0.0,
+     "400Hz": -2.0,
+     "800Hz": 0.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 0.89,
+    "guarda": 0.0,
+    "partes": [
+     2.3,
+     0.5,
+     2.3,
+     -1.6,
+     -0.8,
+     0.2,
+     4.0
+    ],
+    "nota": 0.964,
+    "receita": "2TS8 + 54J900_CH2 Gain 80 + 1AC-SeVin, High Cut 10.0K, EQ 100Hz -1, 400Hz -2, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 87,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 25,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -4.0,
+     "400Hz": -2.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 0.67,
+    "guarda": 0.0,
+    "partes": [
+     3.3,
+     4.7,
+     1.4,
+     -0.3,
+     -0.7,
+     0.1,
+     6.1
+    ],
+    "nota": 1.018,
+    "receita": "2TS8 + 87BOG_LEAD3 Gain 50 + 25Chug_R, High Cut 5.5K, EQ 100Hz -3, 200Hz -4, 400Hz -2"
+   },
+   {
+    "amp": 68,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 1,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 0.0,
+     "400Hz": -3.0,
+     "800Hz": -1.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 3.0
+    },
+    "distancia": 0.79,
+    "guarda": 0.0,
+    "partes": [
+     -1.9,
+     -0.7,
+     1.8,
+     -0.4,
+     -1.0,
+     0.3,
+     4.0
+    ],
+    "nota": 1.024,
+    "receita": "2TS8 + 68EHV5150_MT Gain 50 + 1AC-SeVin, High Cut 10.0K, EQ 100Hz +1, 400Hz -3, 800Hz -1, 1.6kHz +1, 3.2kHz +3"
+   },
+   {
+    "amp": 39,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 25,
+    "high": 6000,
+    "low": 100,
+    "eq": {
+     "100Hz": -4.0,
+     "200Hz": -4.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 0.66,
+    "guarda": 0.0,
+    "partes": [
+     6.3,
+     3.4,
+     2.0,
+     -2.9,
+     -0.9,
+     1.3,
+     5.2
+    ],
+    "nota": 1.044,
+    "receita": "2TS8 + 39JV410_BOOST Gain 50 + 25Chug_R, High Cut 6.0K, EQ 100Hz -4, 200Hz -4, 800Hz +1"
+   },
+   {
+    "amp": 88,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 25,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -5.0,
+     "400Hz": 0.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 0.67,
+    "guarda": 0.0,
+    "partes": [
+     2.7,
+     4.5,
+     2.5,
+     -0.9,
+     -1.3,
+     0.1,
+     6.2
+    ],
+    "nota": 1.06,
+    "receita": "2TS8 + 88BOG_SOLO Gain 25 + 25Chug_R, High Cut 5.5K, EQ 100Hz -3, 200Hz -5"
+   },
+   {
+    "amp": 88,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 1,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -3.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": -1.0
+    },
+    "distancia": 0.91,
+    "guarda": 0.0,
+    "partes": [
+     2.3,
+     3.3,
+     2.4,
+     -0.9,
+     -1.5,
+     0.5,
+     4.9
+    ],
+    "nota": 1.06,
+    "receita": "2TS8 + 88BOG_SOLO Gain 25 + 1AC-SeVin, High Cut 5.5K, EQ 100Hz -2, 200Hz -3, 400Hz -1, 3.2kHz -1"
+   },
+   {
+    "amp": 68,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 25,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": -2.0,
+     "400Hz": -3.0,
+     "800Hz": -1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 0.73,
+    "guarda": 0.0,
+    "partes": [
+     -0.1,
+     1.4,
+     1.7,
+     -0.2,
+     -1.1,
+     0.3,
+     5.6
+    ],
+    "nota": 1.064,
+    "receita": "2TS8 + 68EHV5150_MT Gain 50 + 25Chug_R, High Cut 10.0K, EQ 200Hz -2, 400Hz -3, 800Hz -1, 3.2kHz +4"
+   },
+   {
+    "amp": 54,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 25,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -1.0,
+     "400Hz": -4.0,
+     "800Hz": 0.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 0.86,
+    "guarda": 0.0,
+    "partes": [
+     2.7,
+     1.9,
+     1.1,
+     -1.1,
+     -0.1,
+     0.1,
+     5.0
+    ],
+    "nota": 1.093,
+    "receita": "2TS8 + 54J900_CH2 Gain 80 + 25Chug_R, High Cut 10.0K, EQ 100Hz -2, 200Hz -1, 400Hz -4, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 86,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 25,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -4.0,
+     "200Hz": -5.0,
+     "400Hz": 0.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 0.66,
+    "guarda": 0.0,
+    "partes": [
+     6.7,
+     4.8,
+     2.5,
+     -0.9,
+     -1.3,
+     0.0,
+     6.0
+    ],
+    "nota": 1.12,
+    "receita": "2TS8 + 86BOG_LEAD2 Gain 80 + 25Chug_R, High Cut 5.5K, EQ 100Hz -4, 200Hz -5"
+   },
+   {
+    "amp": 24,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 1,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -2.0,
+     "400Hz": -3.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 0.92,
+    "guarda": 0.0,
+    "partes": [
+     2.3,
+     2.1,
+     3.2,
+     -2.1,
+     -1.5,
+     0.1,
+     4.0
+    ],
+    "nota": 1.126,
+    "receita": "2TS8 + 24J800_DS Gain 80 + 1AC-SeVin, High Cut 10.0K, EQ 100Hz -2, 200Hz -2, 400Hz -3, 3.2kHz +2"
+   },
+   {
+    "amp": 4,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 30,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -5.0,
+     "400Hz": -1.0,
+     "800Hz": -1.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 0.78,
+    "guarda": 0.0,
+    "partes": [
+     1.3,
+     5.6,
+     1.2,
+     0.8,
+     -1.2,
+     0.1,
+     2.4
+    ],
+    "nota": 1.127,
+    "receita": "2TS8 + 4J900_HV Gain 80 + 30G12-EVH_m16, High Cut 10.0K, EQ 100Hz -2, 200Hz -5, 400Hz -1, 800Hz -1, 1.6kHz +1, 3.2kHz +1"
+   }
+  ]
+ },
+ "30": {
+  "quando": "2026-12-14 22:53",
+  "faixas": [
+   [
+    80,
+    160
+   ],
+   [
+    160,
+    315
+   ],
+   [
+    315,
+    630
+   ],
+   [
+    630,
+    1250
+   ],
+   [
+    1250,
+    2500
+   ],
+   [
+    2500,
+    5000
+   ],
+   [
+    5000,
+    10000
+   ]
+  ],
+  "candidatos": [
+   {
+    "amp": 90,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 39,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -1.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.26,
+    "guarda": 0.0,
+    "partes": [
+     2.6,
+     0.9,
+     2.4,
+     -2.5,
+     0.6,
+     0.2,
+     -5.3
+    ],
+    "nota": 1.311,
+    "receita": "2TS8 + 90UK_DS Gain 50 + 39HIFI_OK, High Cut 10.0K, EQ 100Hz -2, 200Hz -1, 800Hz +1, 1.6kHz -1"
+   },
+   {
+    "amp": 4,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 43,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -4.0,
+     "200Hz": -6.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.17,
+    "guarda": 0.0,
+    "partes": [
+     6.5,
+     7.5,
+     -0.3,
+     -1.3,
+     1.0,
+     1.5,
+     0.4
+    ],
+    "nota": 1.557,
+    "receita": "2TS8 + 4J900_HV Gain 80 + 43RE_SUPER_41, High Cut 5.5K, EQ 100Hz -4, 200Hz -6, 800Hz +1"
+   }
+  ],
+  "outros": [
+   {
+    "amp": 68,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 39,
+    "high": 6000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": -2.0,
+     "400Hz": 0.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.3,
+    "guarda": 0.0,
+    "partes": [
+     -2.5,
+     1.2,
+     3.0,
+     -2.9,
+     0.2,
+     0.2,
+     -3.9
+    ],
+    "nota": 1.37,
+    "receita": "2TS8 + 68EHV5150_MT Gain 25 + 39HIFI_OK, High Cut 6.0K, EQ 100Hz +1, 200Hz -2, 3.2kHz +2"
+   },
+   {
+    "amp": 60,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 39,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": 4.0,
+     "200Hz": -1.0,
+     "400Hz": -2.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.27,
+    "guarda": 0.0,
+    "partes": [
+     -5.5,
+     1.3,
+     1.0,
+     -1.4,
+     0.9,
+     0.1,
+     -3.6
+    ],
+    "nota": 1.456,
+    "receita": "2TS8 + 60RADAL_HDS Gain 80 + 39HIFI_OK, High Cut 5.5K, EQ 100Hz +4, 200Hz -1, 400Hz -2, 3.2kHz +2"
+   },
+   {
+    "amp": 95,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 39,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": -4.0,
+     "400Hz": -3.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 3.0
+    },
+    "distancia": 1.27,
+    "guarda": 0.0,
+    "partes": [
+     -2.0,
+     3.6,
+     1.5,
+     -1.7,
+     0.8,
+     0.1,
+     -3.6
+    ],
+    "nota": 1.521,
+    "receita": "2TS8 + 95M-VAVE_MT Gain 80 + 39HIFI_OK, High Cut 10.0K, EQ 100Hz +1, 200Hz -4, 400Hz -3, 3.2kHz +3"
+   },
+   {
+    "amp": 91,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 39,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -3.0,
+     "400Hz": -3.0,
+     "800Hz": -1.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 3.0
+    },
+    "distancia": 1.3,
+    "guarda": 0.0,
+    "partes": [
+     1.6,
+     2.4,
+     3.3,
+     -3.1,
+     -0.1,
+     0.2,
+     -3.6
+    ],
+    "nota": 1.536,
+    "receita": "2TS8 + 91JHS_DS Gain 50 + 39HIFI_OK, High Cut 10.0K, EQ 100Hz -2, 200Hz -3, 400Hz -3, 800Hz -1, 1.6kHz +1, 3.2kHz +3"
+   },
+   {
+    "amp": 58,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 39,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": -4.0,
+     "400Hz": -5.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.24,
+    "guarda": 0.0,
+    "partes": [
+     -3.1,
+     5.1,
+     1.1,
+     -1.7,
+     1.1,
+     0.1,
+     -4.0
+    ],
+    "nota": 1.544,
+    "receita": "58RADAL_DS Gain 80 + 39HIFI_OK, High Cut 5.5K, EQ 100Hz +1, 200Hz -4, 400Hz -5"
+   },
+   {
+    "amp": 14,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 39,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": -3.0,
+     "400Hz": -2.0,
+     "800Hz": 0.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.38,
+    "guarda": 0.0,
+    "partes": [
+     -1.8,
+     3.2,
+     2.6,
+     -2.8,
+     0.7,
+     0.1,
+     -2.3
+    ],
+    "nota": 1.579,
+    "receita": "2TS8 + 14RAT_CR Gain 50 + 39HIFI_OK, High Cut 5.5K, EQ 200Hz -3, 400Hz -2, 1.6kHz -1, 3.2kHz +4"
+   },
+   {
+    "amp": 60,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 43,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": -3.0,
+     "400Hz": -3.0,
+     "800Hz": -1.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 5.0
+    },
+    "distancia": 1.24,
+    "guarda": 0.0,
+    "partes": [
+     -1.7,
+     3.0,
+     0.4,
+     -0.9,
+     0.9,
+     -0.0,
+     0.1
+    ],
+    "nota": 1.581,
+    "receita": "2TS8 + 60RADAL_HDS Gain 80 + 43RE_SUPER_41, High Cut 10.0K, EQ 100Hz +1, 200Hz -3, 400Hz -3, 800Hz -1, 1.6kHz +1, 3.2kHz +5"
+   },
+   {
+    "amp": 16,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 75,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -4.0,
+     "200Hz": -6.0,
+     "400Hz": 0.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.21,
+    "guarda": 0.0,
+    "partes": [
+     11.9,
+     15.1,
+     3.3,
+     -2.5,
+     -0.5,
+     0.2,
+     2.4
+    ],
+    "nota": 1.586,
+    "receita": "2TS8 + 16MES_RED Gain 80 + 75MarMfour, High Cut 5.5K, EQ 100Hz -4, 200Hz -6, 3.2kHz +1"
+   },
+   {
+    "amp": 8,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 39,
+    "high": 9000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -4.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.33,
+    "guarda": 0.0,
+    "partes": [
+     0.5,
+     3.0,
+     2.8,
+     -3.1,
+     0.5,
+     0.2,
+     -3.1
+    ],
+    "nota": 1.588,
+    "receita": "2TS8 + 8ROOM40 Gain 25 + 39HIFI_OK, High Cut 9.0K, EQ 100Hz -2, 200Hz -4, 400Hz -1, 3.2kHz +4"
+   },
+   {
+    "amp": 35,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 80,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -6.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.28,
+    "guarda": 0.0,
+    "partes": [
+     1.0,
+     6.1,
+     1.5,
+     -3.1,
+     0.5,
+     2.6,
+     0.8
+    ],
+    "nota": 1.596,
+    "receita": "2TS8 + 35HIGIAN Gain 25 + 80WS212_57, High Cut 5.5K, EQ 100Hz -3, 200Hz -6, 800Hz +1"
+   },
+   {
+    "amp": 96,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 1,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -3.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 5.0
+    },
+    "distancia": 1.33,
+    "guarda": 0.0,
+    "partes": [
+     1.1,
+     2.1,
+     2.6,
+     -2.1,
+     0.1,
+     0.1,
+     -4.5
+    ],
+    "nota": 1.599,
+    "receita": "2TS8 + 96M-VAVE_BST Gain 25 + 1AC-SeVin, High Cut 10.0K, EQ 100Hz -2, 200Hz -3, 400Hz -1, 3.2kHz +5"
+   },
+   {
+    "amp": 58,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 75,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -6.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.22,
+    "guarda": 0.0,
+    "partes": [
+     2.4,
+     9.4,
+     2.8,
+     -1.8,
+     -0.3,
+     -0.0,
+     0.6
+    ],
+    "nota": 1.603,
+    "receita": "58RADAL_DS Gain 80 + 75MarMfour, High Cut 10.0K, EQ 100Hz -3, 200Hz -6, 400Hz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 60,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 75,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -6.0,
+     "400Hz": -3.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.19,
+    "guarda": 0.0,
+    "partes": [
+     2.6,
+     8.9,
+     2.2,
+     -1.7,
+     0.2,
+     0.2,
+     0.5
+    ],
+    "nota": 1.604,
+    "receita": "60RADAL_HDS Gain 80 + 75MarMfour, High Cut 10.0K, EQ 100Hz -3, 200Hz -6, 400Hz -3, 3.2kHz +2"
+   }
+  ]
+ },
+ "31": {
+  "quando": "2026-12-14 23:09",
+  "faixas": [
+   [
+    80,
+    160
+   ],
+   [
+    160,
+    315
+   ],
+   [
+    315,
+    630
+   ],
+   [
+    630,
+    1250
+   ],
+   [
+    1250,
+    2500
+   ],
+   [
+    2500,
+    5000
+   ],
+   [
+    5000,
+    10000
+   ]
+  ],
+  "candidatos": [
+   {
+    "amp": 88,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 78,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": 1.0,
+     "400Hz": 2.0,
+     "800Hz": 2.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": -2.0
+    },
+    "distancia": 1.37,
+    "guarda": 0.0,
+    "partes": [
+     5.3,
+     -1.1,
+     -2.4,
+     1.5,
+     1.8,
+     3.7,
+     10.9
+    ],
+    "nota": 1.527,
+    "receita": "2TS8 + 88BOG_SOLO Gain 50 + 78MessOS, High Cut 5.5K, EQ 100Hz -3, 200Hz +1, 400Hz +2, 800Hz +2, 1.6kHz -1, 3.2kHz -2"
+   },
+   {
+    "amp": 74,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 20,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": -1.0,
+     "400Hz": -1.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.61,
+    "guarda": 0.0,
+    "partes": [
+     3.9,
+     2.8,
+     -0.9,
+     1.5,
+     -0.1,
+     2.5,
+     3.5
+    ],
+    "nota": 1.673,
+    "receita": "2TS8 + 74J2000_CR_FG Gain 80 + 20FD_TW1988, High Cut 10.0K, EQ 100Hz -1, 200Hz -1, 400Hz -1, 800Hz +1, 3.2kHz +2"
+   }
+  ],
+  "outros": [
+   {
+    "amp": 74,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 19,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": -1.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.64,
+    "guarda": 0.0,
+    "partes": [
+     4.1,
+     3.1,
+     -0.9,
+     1.2,
+     -0.2,
+     3.1,
+     -1.2
+    ],
+    "nota": 1.685,
+    "receita": "2TS8 + 74J2000_CR_FG Gain 80 + 19FD_TW1980, High Cut 10.0K, EQ 100Hz -1, 200Hz -1, 400Hz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 35,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 78,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": 2.0,
+     "400Hz": 2.0,
+     "800Hz": 2.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": -2.0
+    },
+    "distancia": 1.49,
+    "guarda": 0.1,
+    "partes": [
+     5.5,
+     -2.0,
+     -2.9,
+     1.1,
+     2.5,
+     4.1,
+     12.2
+    ],
+    "nota": 1.696,
+    "receita": "2TS8 + 35HIGIAN Gain 25 + 78MessOS, High Cut 5.5K, EQ 100Hz -3, 200Hz +2, 400Hz +2, 800Hz +2, 1.6kHz +1, 3.2kHz -2"
+   },
+   {
+    "amp": 38,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 69,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -1.0,
+     "400Hz": 1.0,
+     "800Hz": 2.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": -2.0
+    },
+    "distancia": 1.6,
+    "guarda": 0.1,
+    "partes": [
+     4.3,
+     3.4,
+     -0.3,
+     -1.1,
+     -0.9,
+     4.1,
+     9.3
+    ],
+    "nota": 1.733,
+    "receita": "38JVMcrunch Gain 80 + 69FenDeluX, High Cut 5.5K, EQ 100Hz -2, 200Hz -1, 400Hz +1, 800Hz +2, 3.2kHz -2"
+   },
+   {
+    "amp": 35,
+    "ganho": 25,
+    "boost": 0,
+    "caixa": 36,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": 0.0,
+     "400Hz": 1.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": -1.0
+    },
+    "distancia": 1.6,
+    "guarda": 0.2,
+    "partes": [
+     0.2,
+     0.0,
+     -1.3,
+     1.7,
+     -0.7,
+     3.9,
+     12.6
+    ],
+    "nota": 1.746,
+    "receita": "35HIGIAN Gain 25 + 36Recto_112, High Cut 5.5K, EQ 100Hz -1, 400Hz +1, 800Hz +1, 3.2kHz -1"
+   },
+   {
+    "amp": 74,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 21,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -4.0,
+     "200Hz": -3.0,
+     "400Hz": -2.0,
+     "800Hz": -2.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.56,
+    "guarda": 0.0,
+    "partes": [
+     5.0,
+     4.1,
+     -0.3,
+     1.0,
+     -0.5,
+     1.2,
+     1.8
+    ],
+    "nota": 1.791,
+    "receita": "2TS8 + 74J2000_CR_FG Gain 80 + 21FD_TW2000, High Cut 10.0K, EQ 100Hz -4, 200Hz -3, 400Hz -2, 800Hz -2, 1.6kHz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 19,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 78,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 2.0,
+     "200Hz": -1.0,
+     "400Hz": -3.0,
+     "800Hz": 1.0,
+     "1.6kHz": -2.0,
+     "3.2kHz": 6.0
+    },
+    "distancia": 1.46,
+    "guarda": 0.0,
+    "partes": [
+     -0.2,
+     3.0,
+     -1.1,
+     0.0,
+     2.3,
+     0.4,
+     4.8
+    ],
+    "nota": 1.798,
+    "receita": "19MT80 CL Gain 80 + 78MessOS, High Cut 10.0K, EQ 100Hz +2, 200Hz -1, 400Hz -3, 800Hz +1, 1.6kHz -2, 3.2kHz +6"
+   },
+   {
+    "amp": 40,
+    "ganho": 25,
+    "boost": 1,
+    "caixa": 19,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 1.0,
+     "400Hz": 2.0,
+     "800Hz": -1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.77,
+    "guarda": 0.0,
+    "partes": [
+     1.5,
+     -1.1,
+     -1.6,
+     1.5,
+     1.2,
+     2.8,
+     3.0
+    ],
+    "nota": 1.824,
+    "receita": "2TS8 + 40AXE Gain 25 + 19FD_TW1980, High Cut 5.5K, EQ 200Hz +1, 400Hz +2, 800Hz -1, 1.6kHz -1"
+   },
+   {
+    "amp": 75,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 21,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -4.0,
+     "200Hz": -2.0,
+     "400Hz": 2.0,
+     "800Hz": 2.0,
+     "1.6kHz": -2.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.65,
+    "guarda": 0.0,
+    "partes": [
+     7.1,
+     2.8,
+     -1.1,
+     1.2,
+     -0.1,
+     3.6,
+     5.4
+    ],
+    "nota": 1.835,
+    "receita": "2TS8 + 75J2000_TR_FG Gain 80 + 21FD_TW2000, High Cut 10.0K, EQ 100Hz -4, 200Hz -2, 400Hz +2, 800Hz +2, 1.6kHz -2"
+   },
+   {
+    "amp": 75,
+    "ganho": 50,
+    "boost": 1,
+    "caixa": 20,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": 0.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": -2.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.79,
+    "guarda": 0.0,
+    "partes": [
+     3.2,
+     1.8,
+     -1.6,
+     1.2,
+     0.7,
+     3.8,
+     3.0
+    ],
+    "nota": 1.849,
+    "receita": "2TS8 + 75J2000_TR_FG Gain 50 + 20FD_TW1988, High Cut 10.0K, EQ 100Hz -1, 800Hz +1, 1.6kHz -2, 3.2kHz +2"
+   },
+   {
+    "amp": 38,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 18,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -3.0,
+     "400Hz": 0.0,
+     "800Hz": 2.0,
+     "1.6kHz": -2.0,
+     "3.2kHz": -1.0
+    },
+    "distancia": 1.73,
+    "guarda": 0.0,
+    "partes": [
+     1.5,
+     4.2,
+     -0.6,
+     -1.1,
+     0.9,
+     2.9,
+     3.9
+    ],
+    "nota": 1.85,
+    "receita": "38JVMcrunch Gain 80 + 18FD_TW1971, High Cut 5.5K, EQ 100Hz -2, 200Hz -3, 800Hz +2, 1.6kHz -2, 3.2kHz -1"
+   },
+   {
+    "amp": 40,
+    "ganho": 25,
+    "boost": 0,
+    "caixa": 20,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -1.0,
+     "400Hz": -1.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": -1.0
+    },
+    "distancia": 1.81,
+    "guarda": 0.0,
+    "partes": [
+     1.7,
+     1.2,
+     -1.4,
+     1.5,
+     1.3,
+     1.6,
+     5.5
+    ],
+    "nota": 1.855,
+    "receita": "40AXE Gain 25 + 20FD_TW1988, High Cut 5.5K, EQ 100Hz -2, 200Hz -1, 400Hz -1, 800Hz +1, 1.6kHz -1, 3.2kHz -1"
+   },
+   {
+    "amp": 19,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 36,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 4.0,
+     "200Hz": -1.0,
+     "400Hz": -1.0,
+     "800Hz": -4.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.62,
+    "guarda": 0.0,
+    "partes": [
+     -3.2,
+     4.0,
+     0.0,
+     -0.1,
+     0.1,
+     -0.0,
+     1.6
+    ],
+    "nota": 1.864,
+    "receita": "19MT80 CL Gain 80 + 36Recto_112, High Cut 10.0K, EQ 100Hz +4, 200Hz -1, 400Hz -1, 800Hz -4, 1.6kHz -1, 3.2kHz +2"
+   },
+   {
+    "amp": 83,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 20,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 2.0,
+     "200Hz": 0.0,
+     "400Hz": 2.0,
+     "800Hz": 2.0,
+     "1.6kHz": -2.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.69,
+    "guarda": 0.1,
+    "partes": [
+     -2.4,
+     -0.4,
+     -1.4,
+     -0.1,
+     1.3,
+     4.1,
+     -1.2
+    ],
+    "nota": 1.881,
+    "receita": "2TS8 + 83OR_CRUNCH Gain 80 + 20FD_TW1988, High Cut 10.0K, EQ 100Hz +2, 400Hz +2, 800Hz +2, 1.6kHz -2, 3.2kHz +2"
+   }
+  ]
+ },
+ "32": {
+  "quando": "2026-12-14 22:57",
+  "faixas": [
+   [
+    80,
+    160
+   ],
+   [
+    160,
+    315
+   ],
+   [
+    315,
+    630
+   ],
+   [
+    630,
+    1250
+   ],
+   [
+    1250,
+    2500
+   ],
+   [
+    2500,
+    5000
+   ],
+   [
+    5000,
+    10000
+   ]
+  ],
+  "candidatos": [
+   {
+    "amp": 39,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 13,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": -3.0,
+     "400Hz": -1.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.25,
+    "guarda": 0.0,
+    "partes": [
+     -2.3,
+     2.7,
+     0.4,
+     -1.5,
+     0.4,
+     0.1,
+     -3.6
+    ],
+    "nota": 1.46,
+    "receita": "2TS8 + 39JV410_BOOST Gain 80 + 13WANGS112_EC, High Cut 5.5K, EQ 100Hz +1, 200Hz -3, 400Hz -1, 800Hz +1, 3.2kHz +4"
+   },
+   {
+    "amp": 97,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 67,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": -6.0,
+     "400Hz": -1.0,
+     "800Hz": 2.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.26,
+    "guarda": 0.0,
+    "partes": [
+     -1.6,
+     5.5,
+     -1.2,
+     -4.1,
+     -1.0,
+     2.5,
+     3.4
+    ],
+    "nota": 1.558,
+    "receita": "2TS8 + 97MES_CH2_57 Gain 80 + 67VxAc15, High Cut 5.5K, EQ 200Hz -6, 400Hz -1, 800Hz +2, 1.6kHz +1"
+   }
+  ],
+  "outros": [
+   {
+    "amp": 35,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 13,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": 3.0,
+     "200Hz": -3.0,
+     "400Hz": -3.0,
+     "800Hz": 0.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 3.0
+    },
+    "distancia": 1.2,
+    "guarda": 0.0,
+    "partes": [
+     -4.0,
+     2.9,
+     -0.3,
+     -0.2,
+     0.2,
+     0.1,
+     -1.0
+    ],
+    "nota": 1.474,
+    "receita": "2TS8 + 35HIGIAN Gain 80 + 13WANGS112_EC, High Cut 5.5K, EQ 100Hz +3, 200Hz -3, 400Hz -3, 1.6kHz +1, 3.2kHz +3"
+   },
+   {
+    "amp": 98,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 67,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": -6.0,
+     "400Hz": -1.0,
+     "800Hz": 2.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.27,
+    "guarda": 0.0,
+    "partes": [
+     -1.5,
+     5.5,
+     -1.4,
+     -4.2,
+     -1.0,
+     2.5,
+     3.6
+    ],
+    "nota": 1.565,
+    "receita": "2TS8 + 98MES_CH2_AMP Gain 80 + 67VxAc15, High Cut 5.5K, EQ 200Hz -6, 400Hz -1, 800Hz +2, 1.6kHz +1"
+   },
+   {
+    "amp": 4,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 13,
+    "high": 9000,
+    "low": 100,
+    "eq": {
+     "100Hz": 3.0,
+     "200Hz": -2.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 6.0
+    },
+    "distancia": 1.26,
+    "guarda": 0.0,
+    "partes": [
+     -4.5,
+     1.2,
+     -0.9,
+     -0.3,
+     0.4,
+     0.3,
+     -1.6
+    ],
+    "nota": 1.611,
+    "receita": "2TS8 + 4J900_HV Gain 80 + 13WANGS112_EC, High Cut 9.0K, EQ 100Hz +3, 200Hz -2, 400Hz -1, 3.2kHz +6"
+   },
+   {
+    "amp": 76,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 67,
+    "high": 7000,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": -6.0,
+     "400Hz": -1.0,
+     "800Hz": 2.0,
+     "1.6kHz": 2.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.23,
+    "guarda": 0.0,
+    "partes": [
+     2.2,
+     10.9,
+     1.4,
+     -2.4,
+     -0.6,
+     0.6,
+     -4.9
+    ],
+    "nota": 1.612,
+    "receita": "2TS8 + 76J2000_DS_FG Gain 80 + 67VxAc15, High Cut 7.0K, EQ 100Hz -3, 200Hz -6, 400Hz -1, 800Hz +2, 1.6kHz +2"
+   },
+   {
+    "amp": 39,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 12,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": -4.0,
+     "400Hz": -2.0,
+     "800Hz": 0.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.4,
+    "guarda": 0.0,
+    "partes": [
+     -0.5,
+     3.2,
+     -0.1,
+     -0.4,
+     -0.2,
+     0.5,
+     1.9
+    ],
+    "nota": 1.646,
+    "receita": "2TS8 + 39JV410_BOOST Gain 80 + 12MESA_412_EC, High Cut 5.5K, EQ 100Hz -1, 200Hz -4, 400Hz -2, 1.6kHz +1, 3.2kHz +4"
+   },
+   {
+    "amp": 75,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 67,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -6.0,
+     "400Hz": -4.0,
+     "800Hz": 1.0,
+     "1.6kHz": 2.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.23,
+    "guarda": 0.0,
+    "partes": [
+     0.5,
+     9.5,
+     2.2,
+     -3.1,
+     -0.6,
+     0.0,
+     -6.5
+    ],
+    "nota": 1.656,
+    "receita": "2TS8 + 75J2000_TR_FG Gain 80 + 67VxAc15, High Cut 10.0K, EQ 100Hz -2, 200Hz -6, 400Hz -4, 800Hz +1, 1.6kHz +2, 3.2kHz +1"
+   },
+   {
+    "amp": 40,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 11,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": -6.0,
+     "400Hz": -1.0,
+     "800Hz": 2.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": -1.0
+    },
+    "distancia": 1.38,
+    "guarda": 0.0,
+    "partes": [
+     -3.9,
+     6.1,
+     0.4,
+     -1.6,
+     -0.3,
+     0.8,
+     4.5
+    ],
+    "nota": 1.662,
+    "receita": "2TS8 + 40AXE Gain 80 + 11MESA_412_57, High Cut 10.0K, EQ 100Hz +1, 200Hz -6, 400Hz -1, 800Hz +2, 3.2kHz -1"
+   },
+   {
+    "amp": 97,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 43,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -5.0,
+     "400Hz": 0.0,
+     "800Hz": 4.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.37,
+    "guarda": 0.0,
+    "partes": [
+     0.3,
+     4.2,
+     -4.9,
+     -4.3,
+     0.1,
+     2.7,
+     4.9
+    ],
+    "nota": 1.671,
+    "receita": "2TS8 + 97MES_CH2_57 Gain 80 + 43RE_SUPER_41, High Cut 5.5K, EQ 100Hz -2, 200Hz -5, 800Hz +4, 1.6kHz -1"
+   },
+   {
+    "amp": 76,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 35,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -6.0,
+     "400Hz": -1.0,
+     "800Hz": 2.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.37,
+    "guarda": 0.0,
+    "partes": [
+     1.1,
+     10.5,
+     0.6,
+     -2.2,
+     0.7,
+     -0.0,
+     -2.0
+    ],
+    "nota": 1.672,
+    "receita": "2TS8 + 76J2000_DS_FG Gain 80 + 35MESA_HS, High Cut 10.0K, EQ 100Hz -2, 200Hz -6, 400Hz -1, 800Hz +2, 1.6kHz +1"
+   },
+   {
+    "amp": 98,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 43,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": -5.0,
+     "400Hz": 0.0,
+     "800Hz": 4.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.39,
+    "guarda": 0.0,
+    "partes": [
+     0.4,
+     4.2,
+     -5.1,
+     -4.4,
+     0.1,
+     2.7,
+     5.0
+    ],
+    "nota": 1.686,
+    "receita": "2TS8 + 98MES_CH2_AMP Gain 80 + 43RE_SUPER_41, High Cut 5.5K, EQ 100Hz -2, 200Hz -5, 800Hz +4, 1.6kHz -1"
+   },
+   {
+    "amp": 76,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 50,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 2.0,
+     "200Hz": -6.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 2.0,
+     "3.2kHz": 2.0
+    },
+    "distancia": 1.35,
+    "guarda": 0.0,
+    "partes": [
+     -5.5,
+     5.5,
+     -0.1,
+     1.5,
+     -1.4,
+     -0.0,
+     4.4
+    ],
+    "nota": 1.696,
+    "receita": "2TS8 + 76J2000_DS_FG Gain 80 + 50SoldHor, High Cut 10.0K, EQ 100Hz +2, 200Hz -6, 400Hz -1, 1.6kHz +2, 3.2kHz +2"
+   },
+   {
+    "amp": 100,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 43,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -4.0,
+     "200Hz": -6.0,
+     "400Hz": 0.0,
+     "800Hz": 3.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": -1.0
+    },
+    "distancia": 1.29,
+    "guarda": 0.0,
+    "partes": [
+     3.8,
+     7.6,
+     -0.8,
+     -3.0,
+     -0.0,
+     1.6,
+     5.4
+    ],
+    "nota": 1.703,
+    "receita": "2TS8 + 100MES_CH3_AM Gain 80 + 43RE_SUPER_41, High Cut 10.0K, EQ 100Hz -4, 200Hz -6, 800Hz +3, 3.2kHz -1"
+   },
+   {
+    "amp": 35,
+    "ganho": 80,
+    "boost": 1,
+    "caixa": 17,
+    "high": 6000,
+    "low": 100,
+    "eq": {
+     "100Hz": 4.0,
+     "200Hz": -1.0,
+     "400Hz": 0.0,
+     "800Hz": 1.0,
+     "1.6kHz": -3.0,
+     "3.2kHz": 4.0
+    },
+    "distancia": 1.43,
+    "guarda": 0.0,
+    "partes": [
+     -9.5,
+     0.5,
+     -1.1,
+     0.6,
+     0.1,
+     0.2,
+     4.6
+    ],
+    "nota": 1.703,
+    "receita": "2TS8 + 35HIGIAN Gain 80 + 17VOX_AC30, High Cut 6.0K, EQ 100Hz +4, 200Hz -1, 800Hz +1, 1.6kHz -3, 3.2kHz +4"
+   }
+  ]
+ },
+ "41": {
+  "quando": "2026-12-14 22:59",
+  "faixas": [
+   [
+    80,
+    160
+   ],
+   [
+    160,
+    315
+   ],
+   [
+    315,
+    630
+   ],
+   [
+    630,
+    1250
+   ],
+   [
+    1250,
+    2500
+   ],
+   [
+    2500,
+    5000
+   ],
+   [
+    5000,
+    10000
+   ]
+  ],
+  "candidatos": [
+   {
+    "amp": 93,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 2.0,
+     "400Hz": 1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.17,
+    "guarda": 0.0,
+    "partes": [
+     -1.3,
+     -2.3,
+     0.3,
+     -1.5,
+     -0.4,
+     0.4,
+     9.1
+    ],
+    "nota": 1.224,
+    "receita": "93M-VAVE_HOT Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 400Hz +1, 3.2kHz +1"
+   },
+   {
+    "amp": 3,
+    "ganho": 50,
+    "boost": 0,
+    "caixa": 30,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 0.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": -1.0
+    },
+    "distancia": 1.26,
+    "guarda": 0.0,
+    "partes": [
+     1.0,
+     1.0,
+     0.5,
+     -1.4,
+     -1.8,
+     0.3,
+     10.2
+    ],
+    "nota": 1.285,
+    "receita": "3J900_DS Gain 50 + 30G12-EVH_m16, High Cut 10.0K, EQ 400Hz -1, 800Hz +1, 3.2kHz -1"
+   }
+  ],
+  "outros": [
+   {
+    "amp": 72,
+    "ganho": 25,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": 1.0,
+     "400Hz": -1.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.16,
+    "guarda": 0.0,
+    "partes": [
+     2.7,
+     0.5,
+     0.8,
+     -3.6,
+     -1.9,
+     -0.0,
+     9.5
+    ],
+    "nota": 1.225,
+    "receita": "72XC_HV Gain 25 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz -2, 200Hz +1, 400Hz -1, 800Hz +1"
+   },
+   {
+    "amp": 94,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 2.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.2,
+    "guarda": 0.0,
+    "partes": [
+     0.5,
+     -1.3,
+     0.3,
+     -1.4,
+     -0.3,
+     0.0,
+     8.8
+    ],
+    "nota": 1.254,
+    "receita": "94M-VAVE_RED Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 400Hz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 13,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": 2.0,
+     "400Hz": 1.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.19,
+    "guarda": 0.0,
+    "partes": [
+     1.6,
+     -1.4,
+     0.5,
+     -2.3,
+     -0.7,
+     0.8,
+     11.2
+    ],
+    "nota": 1.257,
+    "receita": "13RAT_CL Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz -1, 200Hz +2, 400Hz +1, 800Hz +1, 1.6kHz -1"
+   },
+   {
+    "amp": 28,
+    "ganho": 50,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": 1.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.22,
+    "guarda": 0.0,
+    "partes": [
+     2.6,
+     0.5,
+     0.4,
+     -1.6,
+     -0.7,
+     -0.0,
+     10.8
+    ],
+    "nota": 1.261,
+    "receita": "28DARK_DS Gain 50 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz -1, 200Hz +1, 400Hz -1, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 51,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": 1.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.23,
+    "guarda": 0.0,
+    "partes": [
+     1.6,
+     -0.8,
+     0.5,
+     -2.0,
+     -1.3,
+     0.8,
+     10.3
+    ],
+    "nota": 1.263,
+    "receita": "51ROLANS_TDS Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz -1, 200Hz +1, 400Hz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 34,
+    "ganho": 50,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 2.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.22,
+    "guarda": 0.0,
+    "partes": [
+     -0.1,
+     -1.1,
+     0.5,
+     -1.8,
+     -1.2,
+     0.8,
+     12.0
+    ],
+    "nota": 1.266,
+    "receita": "34OR_CRUNCH Gain 50 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 400Hz -1"
+   },
+   {
+    "amp": 14,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 14,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": 1.0,
+     "400Hz": 1.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": -1.0
+    },
+    "distancia": 1.21,
+    "guarda": 0.0,
+    "partes": [
+     1.5,
+     -0.8,
+     0.5,
+     -2.3,
+     -1.0,
+     0.4,
+     11.6
+    ],
+    "nota": 1.278,
+    "receita": "14RAT_CR Gain 80 + 14WANGS212_EC, High Cut 5.5K, EQ 100Hz -2, 200Hz +1, 400Hz +1, 800Hz +1, 3.2kHz -1"
+   },
+   {
+    "amp": 24,
+    "ganho": 50,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": 1.0,
+     "200Hz": 2.0,
+     "400Hz": -1.0,
+     "800Hz": 1.0,
+     "1.6kHz": -1.0,
+     "3.2kHz": 1.0
+    },
+    "distancia": 1.21,
+    "guarda": 0.0,
+    "partes": [
+     0.2,
+     -1.4,
+     0.7,
+     -3.6,
+     -1.3,
+     0.6,
+     10.3
+    ],
+    "nota": 1.284,
+    "receita": "24J800_DS Gain 50 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz +1, 200Hz +2, 400Hz -1, 800Hz +1, 1.6kHz -1, 3.2kHz +1"
+   },
+   {
+    "amp": 42,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": 0.0,
+     "400Hz": 0.0,
+     "800Hz": 0.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.28,
+    "guarda": 0.0,
+    "partes": [
+     2.8,
+     0.1,
+     0.7,
+     -3.0,
+     -2.5,
+     1.2,
+     11.8
+    ],
+    "nota": 1.315,
+    "receita": "42M-VAVE_DS3 Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz -2, 1.6kHz +1"
+   },
+   {
+    "amp": 70,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": 0.0,
+     "400Hz": 1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 1.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.23,
+    "guarda": 0.0,
+    "partes": [
+     3.1,
+     -0.1,
+     0.8,
+     -4.0,
+     -2.8,
+     0.5,
+     11.7
+    ],
+    "nota": 1.318,
+    "receita": "70XC_OD Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz -3, 400Hz +1, 1.6kHz +1"
+   },
+   {
+    "amp": 8,
+    "ganho": 50,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -2.0,
+     "200Hz": 2.0,
+     "400Hz": 1.0,
+     "800Hz": 1.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.25,
+    "guarda": 0.0,
+    "partes": [
+     2.1,
+     -1.9,
+     0.2,
+     -1.3,
+     -0.1,
+     1.8,
+     11.9
+    ],
+    "nota": 1.325,
+    "receita": "8ROOM40 Gain 50 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz -2, 200Hz +2, 400Hz +1, 800Hz +1"
+   },
+   {
+    "amp": 52,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 14,
+    "high": 5500,
+    "low": 100,
+    "eq": {
+     "100Hz": -1.0,
+     "200Hz": 1.0,
+     "400Hz": 1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": -1.0
+    },
+    "distancia": 1.3,
+    "guarda": 0.0,
+    "partes": [
+     1.2,
+     -1.0,
+     0.1,
+     -0.7,
+     -0.3,
+     2.5,
+     14.0
+    ],
+    "nota": 1.329,
+    "receita": "52BOOSS_METEL Gain 80 + 14WANGS212_EC, High Cut 5.5K, EQ 100Hz -1, 200Hz +1, 400Hz +1, 3.2kHz -1"
+   },
+   {
+    "amp": 89,
+    "ganho": 80,
+    "boost": 0,
+    "caixa": 14,
+    "high": 10000,
+    "low": 100,
+    "eq": {
+     "100Hz": -3.0,
+     "200Hz": 0.0,
+     "400Hz": -1.0,
+     "800Hz": 0.0,
+     "1.6kHz": 0.0,
+     "3.2kHz": 0.0
+    },
+    "distancia": 1.27,
+    "guarda": 0.0,
+    "partes": [
+     3.6,
+     0.7,
+     0.4,
+     -1.2,
+     -0.9,
+     0.1,
+     11.4
+    ],
+    "nota": 1.347,
+    "receita": "89MATTER_DS Gain 80 + 14WANGS212_EC, High Cut 10.0K, EQ 100Hz -3, 400Hz -1"
+   }
+  ]
+ }
+}

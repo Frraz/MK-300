@@ -64,9 +64,10 @@ def fase_minima(db, n=32768):
 
 
 class Biblioteca:
-    """Respostas das caixas e do EQ, e os sons dos amps tocando o solo."""
+    """Respostas das caixas e do EQ, e os sons dos amps tocando uma parte da frase (solo, base-pesada, base-rock ou limpo)."""
 
-    def __init__(self):
+    def __init__(self, tipo="solo"):
+        self.tipo = tipo
         enviado = varredura()
         caminhos = {c: resposta(enviado, ler(f"caminho-{c}")) for c in (1, 2)}
         fatias = {x["n"]: (carga, x) for carga, xs in plano().items() for x in xs}
@@ -87,7 +88,7 @@ class Biblioteca:
                 curvas.append(d / g)
             self.eq[b] = np.mean(curvas, axis=0)
         self.f = f
-        a, b = partes()["solo"]
+        a, b = partes()[tipo]
         self.corte = slice(int((0.3 + a) * SR), int((0.3 + b) * SR))
         self._secos, self._espectros = {}, {}
         self.curva_eq = np.array([self._sexto_db(self.eq[b]) for b in BANDAS_TIMBRE])
@@ -149,7 +150,7 @@ def aprender_frases():
     return aprender([c[a] - c[b] for c in candidatos().values() for a, b in PARES])
 
 
-def procurar(bib, matriz, musica, por_amp=3, guardar=90):
+def procurar(bib, matriz, musica, por_amp=3, guardar=90, crest_max=CREST_SOLO, crest_min=0.0):
     """As melhores receitas para o som `musica` (guitarra já separada), da mais perto para a mais longe."""
     alvo, notas, corpo = espectro_timbre(musica), perfil(musica, SR), corpo_por_altura(musica)
     medidas = json.loads((MEDIDAS / "biblioteca.json").read_text(encoding="utf-8"))["amps"]
@@ -164,7 +165,7 @@ def procurar(bib, matriz, musica, por_amp=3, guardar=90):
     for n in bib.amps:
         for g in GANHOS:
             for b in (0, 1):
-                if medidas[f"amp-{n:03d}-g{g}-b{b}"]["solo"]["crest"] > CREST_SOLO:
+                if not crest_min <= medidas[f"amp-{n:03d}-g{g}-b{b}"][bib.tipo]["crest"] <= crest_max:
                     continue
                 D = centro(bib.espectro_seco(n, g, b) + C) - alvo
                 q = np.clip(np.round(-D @ K.T), -EQ_MAX, EQ_MAX)

@@ -1,0 +1,69 @@
+{
+ "data": "2026-12-14",
+ "avaliacoes": [],
+ "duelos": [
+  {
+   "alvo": 28,
+   "lado1": "slot:28/simulado/B-20261214-0050",
+   "lado2": "slot:28/simulado/C-20261214-0050",
+   "escolha": "1",
+   "quando": "2026-12-15T00:49:50.246Z"
+  },
+  {
+   "alvo": 28,
+   "lado1": "slot:28/simulado/C-20261214-0050",
+   "lado2": "slot:28/simulado/A-20261214-0050",
+   "escolha": "2",
+   "quando": "2026-12-15T00:49:56.579Z"
+  },
+  {
+   "alvo": 28,
+   "lado1": "slot:28/simulado/A-20261214-0050",
+   "lado2": "slot:28/simulado/B-20261214-0050",
+   "escolha": "2",
+   "quando": "2026-12-15T00:50:06.831Z"
+  },
+  {
+   "alvo": 29,
+   "lado1": "slot:29/simulado/B-20261214-0050",
+   "lado2": "slot:29/simulado/C-20261214-0050",
+   "escolha": "1",
+   "quando": "2026-12-15T00:50:23.452Z"
+  },
+  {
+   "alvo": 29,
+   "lado1": "slot:29/simulado/C-20261214-0050",
+   "lado2": "slot:29/simulado/A-20261214-0050",
+   "escolha": "2",
+   "quando": "2026-12-15T00:50:32.808Z"
+  },
+  {
+   "alvo": 29,
+   "lado1": "slot:29/simulado/A-20261214-0050",
+   "lado2": "slot:29/simulado/B-20261214-0050",
+   "escolha": "nao-sei",
+   "quando": "2026-12-15T00:50:38.752Z"
+  },
+  {
+   "alvo": 9,
+   "lado1": "slot:9/simulado/B-20261214-0050",
+   "lado2": "slot:9/simulado/C-20261214-0050",
+   "escolha": "nao-sei",
+   "quando": "2026-12-15T00:50:56.855Z"
+  },
+  {
+   "alvo": 9,
+   "lado1": "slot:9/simulado/C-20261214-0050",
+   "lado2": "slot:9/simulado/A-20261214-0050",
+   "escolha": "2",
+   "quando": "2026-12-15T00:51:03.709Z"
+  },
+  {
+   "alvo": 9,
+   "lado1": "slot:9/simulado/A-20261214-0050",
+   "lado2": "slot:9/simulado/B-20261214-0050",
+   "escolha": "2",
+   "quando": "2026-12-15T00:51:08.318Z"
+  }
+ ]
+}

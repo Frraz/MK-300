@@ -19,7 +19,7 @@ Se você é o Claude e recebeu "crie o preset da música X", siga os passos na o
 | 10. Criar o preset | o Claude, com a sua aprovação | fica assim de propósito |
 
 ## O atalho para solo: a busca (em teste desde 13/12/2026)
-> ⚠️ **Perdeu na primeira música (017, 13/12):** o preset que já existia venceu os 2 candidatos. Não use para trocar preset nem em outras músicas até passar na prova de ouvido ([22](22-plano-timbre-automatico.md), B2). A receita de baixo, com a escuta em rodadas, continua sendo a que funciona.
+> **A primeira versão (`timbre.py`) perdeu no 017 (13/12); a corrigida (`upgrade.py`) passou na prova em 14/12, 3 de 3** ([22](22-plano-timbre-automatico.md), B2). Use a corrigida: ponha o alvo em `referencias/upgrade.json` (trecho, tipo, separador), grave os presets de hoje (`atuais.py`) e rode `upgrade.py buscar <slot>` e `upgrade.py escutar <slot>`. O preset de hoje sempre entra na disputa. A receita de baixo, com a escuta em rodadas, continua sendo a que funciona.
 
 Troca os passos 3 a 7 da receita abaixo por uma procura na [biblioteca de sons](25-biblioteca-de-sons.md), **sem Import all antes da escuta**. O trecho `solo` tem que estar marcado em `referencias.json` (passo 1), de preferência com 20 s ou mais.
 ```
@@ -146,6 +146,8 @@ Só entra aqui o que veio de escuta ou medida neste projeto. A coluna da direita
 | **Distância menor na busca não quer dizer som mais parecido para o ouvido.** Sempre incluir o preset atual nos duelos | 017: a busca errou os 3 duelos |
 | **"Abafado" = médio sobrando (630–1250 Hz) e brilho faltando (2,5–5 kHz).** Corrigir os dois no EQ e no High Cut fez o mesmo amp passar de perdedor a vencedor | 017, rodada 2, um amp |
 | Perguntar se há **pedal** (wah, volume) no solo antes de medir: ele muda o brilho no meio da nota | 042 e 017, observação do usuário |
+| A busca precisa de limite **dos dois lados** da distorção (`crest_max` e `crest_min`): sem o mínimo, trouxe amp de metal para uma música de crunch | 031 Simple Man, 14/12 |
+| Onde a guitarra toca sozinha na gravação (introdução, parada), **não separe**: use a própria gravação | 029 Débil Metal, 1:48 a 1:55 |
 | A descrição do usuário é boa pista: "fino", "estridente" e "abafado" apareceram nas medidas | 042, três versões |
 | As medidas acham o **caminho** (diferença grande), mas erram no **ajuste fino** (~1 dB) | 042: 4 e 5 acertos em 5 nos duelos grandes; as duas erraram a vencedora no ajuste fino |
 | Gravar a mesma versão duas vezes dá o mesmo resultado (volume até 0,1 dB; distância nova até 0,2) | 099 gravada duas vezes em 13/12 |
